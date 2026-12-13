@@ -232,16 +232,14 @@
     return `
     <section class="wrap hero" aria-labelledby="intro-title">
       <div class="hero-text">
-        <h1 id="intro-title">${esc(S.name)}</h1>
-        ${S.role ? `<p class="hero-role">${rich(S.role)}</p>` : ""}
+        <h1 id="intro-title" class="hero-role"><span class="visually-hidden">${esc(S.name)}, </span>${rich(S.role || S.name)}</h1>
         ${list(S.summary).map((t) => `<p class="hero-summary">${rich(t)}</p>`).join("")}
         ${S.email ? `<p class="hero-contact">${esc(S.mediaNote || "For speaking and media requests, email")} ${mail}.</p>` : ""}
-        <p class="hero-links">${arrow("biography.html", "Biography")} ${arrow("research.html", "Research")} ${arrow("cv.html", "CV")}</p>
       </div>
       ${S.headshot ? `<figure class="hero-photo"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}">${S.photoCredit ? `<figcaption>${esc(S.photoCredit)}</figcaption>` : ""}</figure>` : ""}
     </section>
     ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
-      <h2 class="sec-title" id="s-events">Coming up</h2>
+      <h2 class="sec-title" id="s-events">Upcoming events</h2>
       <ul class="grid g3">${upcoming.slice(0, 3).map(newsCard).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
     </section>` : ""}

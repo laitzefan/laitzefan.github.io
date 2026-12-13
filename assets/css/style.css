@@ -355,12 +355,11 @@ a.chip:hover { background: var(--ink); color: var(--paper); }
 
 /* Home: name, summary, and headshot */
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3rem); }
-.hero h1 { font-family: var(--display); font-variation-settings: "SOFT" 100; font-weight: 400; font-size: clamp(2.8rem, 7.5vw, 7rem); line-height: 0.98; letter-spacing: -0.02em; }
-.hero-role { font-weight: 600; font-size: clamp(1.1rem, 1.6vw, 1.35rem); margin-top: 1.25rem; max-width: 40rem; }
-.hero-summary { font-size: clamp(1.1rem, 1.6vw, 1.35rem); max-width: 40rem; margin-top: 1rem; }
+.hero h1.hero-role { font-family: var(--display); font-variation-settings: "SOFT" 100; font-weight: 400; font-size: clamp(2.2rem, 5.2vw, 4.6rem); line-height: 1.04; letter-spacing: -0.02em; max-width: 16ch; }
+.hero h1.hero-role a { text-decoration: none; }
+.hero-summary { font-size: clamp(1.1rem, 1.6vw, 1.35rem); max-width: 40rem; margin-top: 1.5rem; }
 .hero-contact { margin-top: 1.25rem; color: var(--grey); max-width: 40rem; }
 .hero-contact a { color: var(--ink); }
-.hero-links { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
 .hero-photo { margin: 0; }
 .hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; background: var(--pale); }
 .hero-photo figcaption { font-size: 0.85rem; color: var(--grey); margin-top: 0.4rem; }
@@ -430,3 +429,6 @@ a.chip:hover { background: var(--ink); color: var(--paper); }
   .cv-url { white-space: normal; }
   a { text-decoration: none !important; }
 }
+
+/* Footer: the name is smaller here than in the U&AI Lab footer, so it doesn’t overpower the links. */
+.ft .ft-logo { font-size: clamp(1.4rem, 2.2vw, 1.8rem); }
