@@ -24,6 +24,14 @@ SITE.biography = {
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
   pronunciation: { text: "“Ly Chee”", audio: "assets/audio/lai-tze-fan-name.mp3", url: "https://www.name-coach.com/lai-tze-fan" },
+  /* Appointments in the left column: title on the first line, place on a smaller second line. */
+  appointments: [
+    { title: "Canada Research Chair (Tier 2)", place: "Technology and Social Change, University of Waterloo" },
+    { title: "Associate Professor", place: "Social, Political and Historical Research; Critical and Creative Humanities, University of Waterloo" },
+    { title: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen" },
+    { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
+    { title: "Co-Director", place: "TRuST Network" }
+  ],
 
   teaching: {
     statement: [

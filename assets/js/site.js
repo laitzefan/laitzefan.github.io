@@ -281,6 +281,7 @@
           ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
           ${pron ? `<p class="pronounce">${pron}${P.text ? ` <span class="pron-say">${esc(P.text)}</span>` : ""}</p>` : ""}
           ${contact}
+          ${list(B.appointments).length ? `<h2 class="appt-head">Appointments</h2><ul class="appt-list">${B.appointments.map((a) => `<li>${rich(a.title)}${a.place ? `<span class="appt-place">${rich(a.place)}</span>` : ""}</li>`).join("")}</ul>` : ""}
         </div>
         <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div></div>
       </div></section>` +
