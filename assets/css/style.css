@@ -450,3 +450,9 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-variation-settings: "
 .pron-pill:hover, .pron-pill.is-playing { background: var(--ink); color: var(--paper); }
 .pron-pill:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
 .pron-say { color: var(--grey); font-size: .95rem; }
+
+/* Biography sidebar: bulleted appointments and roles, and the contact line under the pronunciation button. */
+.facts .fact-list { list-style: disc; padding-left: 1.1rem; margin: 0.25rem 0 0; }
+.facts .fact-list li { margin: 0 0 0.4rem; padding-left: 0.15rem; }
+.facts .fact-list li::marker { color: var(--grey); }
+.bio-contact { margin: 1rem 0 0; font-size: 0.95rem; }

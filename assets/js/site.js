@@ -269,8 +269,8 @@
     const B = D.biography;
     const T = B.teaching || {};
     const facts = [
-      ["Appointments", list(B.appointments).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
-      [esc(B.editorialTitle || "Editorial roles"), list(B.editorial).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")]
+      ["Appointments", list(B.appointments).length ? `<ul class="fact-list">${B.appointments.map((a) => `<li>${rich(a)}</li>`).join("")}</ul>` : ""],
+      [esc(B.editorialTitle || "Editorial roles"), list(B.editorial).length ? `<ul class="fact-list">${B.editorial.map((a) => `<li>${rich(a)}</li>`).join("")}</ul>` : ""]
     ].filter(([, v]) => v);
     /* Pronunciation: plays the site’s own recording in place (like the U&AI Lab site); falls back to a link. */
     const P = B.pronunciation || {};
@@ -278,13 +278,14 @@
     const pron = P.audio
       ? `<button type="button" class="pron-pill" data-audio="${esc(P.audio)}">${speaker}Pronunciation<span class="visually-hidden">: play how to say ${esc(S.name)}</span></button>`
       : P.url ? `<a class="pron-pill" href="${esc(P.url)}" target="_blank" rel="noopener">${speaker}Pronunciation<span class="visually-hidden"> of ${esc(S.name)} (opens in a new tab)</span></a>` : "";
-    const contact = S.email ? `<p class="lede">${esc(S.mediaNote || "For inquiries, email")} ${mail}.</p>` : "";
+    const contact = S.email ? `<p class="bio-contact">${esc(S.mediaNote || "For inquiries, email")} ${mail}.</p>` : "";
     const bios = list(B.bios);
-    return head("Biography", "", "", contact) +
+    return head("Biography") +
       `<section class="wrap"><div class="split">
         <div>
           ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
           ${pron ? `<p class="pronounce">${pron}${P.text ? ` <span class="pron-say">${esc(P.text)}</span>` : ""}</p>` : ""}
+          ${contact}
           <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
         </div>
         <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div></div>
