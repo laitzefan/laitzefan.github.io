@@ -67,9 +67,9 @@ assets/css/style.css   design (from the U&AI Lab site, plus additions at the end
 assets/js/site.js      builds every page from the data files
 assets/js/art.js       generated placeholder artwork
 assets/img/            images and favicon
-assets/fonts/          Fraunces and Public Sans (SIL Open Font License)
+assets/fonts/          Fraunces and Inter (SIL Open Font License)
 ```
 
 ## Copyright
 
-© Lai-Tze Fan. The Fraunces and Public Sans fonts are licensed separately under the SIL Open Font License (`assets/fonts/`). Project images are from Dr. Fan’s earlier website.
+© Lai-Tze Fan. The Fraunces and Inter fonts are licensed separately under the SIL Open Font License (`assets/fonts/`). Project images are from Dr. Fan’s earlier website.

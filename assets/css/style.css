@@ -1,5 +1,5 @@
 /* Lai-Tze Fan: site styles, adapted from the U&AI Lab website.
-   Black and white, Fraunces (soft serif) headings over Public Sans text, image-led card grids;
+   Black and white, Fraunces (soft serif) for every heading over Inter text, image-led card grids;
    colour lives only in the images. Black on white throughout meets WCAG 2.1 AA contrast.
    Fonts are self-hosted (SIL Open Font License): see assets/fonts/. */
 
@@ -18,15 +18,15 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Public Sans";
-  src: url("../fonts/public-sans-latin-normal.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-normal.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Public Sans";
-  src: url("../fonts/public-sans-latin-italic.woff2") format("woff2");
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-italic.woff2") format("woff2");
   font-weight: 100 900;
   font-style: italic;
   font-display: swap;
@@ -41,7 +41,7 @@
   --panel: #000;
   --panel-ink: #fff;
   color-scheme: light dark;
-  --font: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --font: "Inter", "Helvetica Neue", Arial, sans-serif;
   --display: "Fraunces", Georgia, "Times New Roman", serif;
   --pad: clamp(1rem, 2.6vw, 2rem);
 }
@@ -432,3 +432,6 @@ a.chip:hover { background: var(--ink); color: var(--paper); }
 
 /* Footer: the name is smaller here than in the U&AI Lab footer, so it doesn’t overpower the links. */
 .ft .ft-logo { font-size: clamp(1.4rem, 2.2vw, 1.8rem); }
+
+/* Every heading uses Fraunces, including the small labels (footer columns, Biography and CV headings). */
+h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-variation-settings: "SOFT" 100; }
