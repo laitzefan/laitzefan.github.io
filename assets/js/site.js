@@ -1,0 +1,540 @@
+/* Lai-Tze Fan: site script.
+   Builds the header, footer, and every page from the content files in data/
+   (home.js, biography.js, research.js, cv.js, resources.js, news.js).
+   You shouldn't need to edit this file to change content. */
+(function () {
+  "use strict";
+
+  const D = window.SITE || (window.SITE = {});
+  const main = document.getElementById("main");
+  if (!main) return;
+
+  /* If a content file is missing or has a typo, show that section as empty instead of breaking every page. */
+  const missing = [];
+  const need = (key, empty) => { if (D[key] == null) { D[key] = empty; missing.push(key); } };
+  need("site", { name: "Lai-Tze Fan" });
+  need("biography", {});
+  need("researchIntro", "");
+  need("researchGroups", []);
+  need("projects", []);
+  need("cv", { text: "" });
+  need("resources", {});
+  need("news", []);
+  need("media", []);
+  if (missing.length) console.error("Site: content missing for " + missing.join(", ") + ". Check the matching file in data/ for a typo.");
+  /* Drafts: anything marked hidden: true stays in the data files but appears nowhere on the site. */
+  let drafts = 0;
+  const keep = (x) => !(x && x.hidden && ++drafts);
+  D.projects = (Array.isArray(D.projects) ? D.projects : []).filter(keep);
+  D.news = (Array.isArray(D.news) ? D.news : []).filter(keep);
+  D.media = (Array.isArray(D.media) ? D.media : []).filter(keep);
+  ["tools", "teaching"].forEach((k) => { if (Array.isArray(D.resources[k])) D.resources[k] = D.resources[k].filter(keep); });
+  if (drafts) console.info(`Site: ${drafts} hidden item(s) in the data files are not shown. Search the data files for "hidden: true" to find them.`);
+
+  /* Contributors type an em dash as "--". Show it as "—" in all text, but leave links, ids, and file paths alone. */
+  const RAW_KEYS = /^(id|url|email|photo|image|headshot|src|group|date|endDate|kind|transcript)$/;
+  const dashes = (v, key) => {
+    if (typeof v === "string") return RAW_KEYS.test(key) ? v : v.replace(/(^|[^-])--(?!-)/g, "$1—");
+    if (Array.isArray(v)) return v.map((x) => dashes(x, key));
+    if (v && typeof v === "object") { for (const k of Object.keys(v)) v[k] = dashes(v[k], k); }
+    return v;
+  };
+  for (const k of Object.keys(D)) D[k] = dashes(D[k], k);
+  const S = D.site;
+  S.name = S.name || "Lai-Tze Fan";
+  const page = document.body.dataset.page || "home";
+
+  /* ---------- helpers ---------- */
+
+  const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const emph = (v) => esc(v).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  /* Text can include links written as [text](https://...) and *italics* (MLA titles). */
+  const LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|[a-z0-9-]+\.html(?:[?#][^)\s]*)?|assets\/docs\/[a-z0-9-]+\.pdf)\)/g;
+  const ITAL = /\*([^*]+)\*/g;
+  const rich = (v) => esc(v).replace(LINK, (m, t, u) => (/\.pdf$/.test(u) ? `<a class="inline-link" href="${u}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>` : `<a class="inline-link" href="${u}">${t}</a>`)).replace(ITAL, "<em>$1</em>");
+  const plain = (v) => String(v == null ? "" : v).replace(LINK, "$1").replace(ITAL, "$1");
+  const unlink = (v) => String(v == null ? "" : v).replace(LINK, "$1");
+  const list = (v) => (Array.isArray(v) ? v.filter((x) => x !== "" && x != null) : v ? [v] : []);
+  const paras = (v) => list(v).map((t) => `<p>${rich(t)}</p>`).join("");
+  const param = (k) => new URLSearchParams(location.search).get(k);
+  const parseDate = (s) => { const [y, m, d] = String(s).split("-").map(Number); return new Date(y, (m || 1) - 1, d || 1); };
+  const fmtDate = (s) => {
+    if (!s) return "";
+    const n = String(s).split("-").length;
+    const opts = n === 1 ? { year: "numeric" } : n === 2 ? { year: "numeric", month: "long" } : { year: "numeric", month: "long", day: "numeric" };
+    return parseDate(s).toLocaleDateString("en-CA", opts);
+  };
+  const timeTag = (s) => (s ? `<time datetime="${esc(s)}">${fmtDate(s)}</time>` : "");
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const lastDay = (n) => {
+    const s = String(n.endDate || n.date), parts = s.split("-").length;
+    if (parts === 3) return parseDate(s);
+    if (parts === 2) { const d = parseDate(s); return new Date(d.getFullYear(), d.getMonth() + 1, 0); }
+    return null;
+  };
+  const isUpcoming = (n) => n.kind === "event" && lastDay(n) !== null && lastDay(n) >= today;
+  const dateRange = (n) => {
+    if (!n.endDate || String(n.date).split("-").length !== 3) return timeTag(n.date);
+    const a = parseDate(n.date), b = parseDate(n.endDate), M = (d) => d.toLocaleDateString("en-CA", { month: "long" });
+    const text = a.getFullYear() !== b.getFullYear() ? `${fmtDate(n.date)} – ${fmtDate(n.endDate)}`
+      : a.getMonth() !== b.getMonth() ? `${M(a)} ${a.getDate()} – ${M(b)} ${b.getDate()}, ${b.getFullYear()}`
+      : `${M(a)} ${a.getDate()}–${b.getDate()}, ${b.getFullYear()}`;
+    return `<time datetime="${esc(n.date)}">${esc(text)}</time>`;
+  };
+  const byDateDesc = (a, b) => String(b.date).localeCompare(String(a.date));
+  const link = (url, text) => (url ? `<a class="inline-link" href="${esc(url)}">${text}</a>` : text);
+  const PAL = ["#ff4f2e", "#1e9e5a", "#ff9ed2", "#2a44ff", "#000000", "#f2f2f2", "#ffd400"];
+  const art = (seed) => (window.makeArt ? window.makeArt(seed, PAL) : "");
+  const visual = (src, seed, alt) => (src ? `<img src="${esc(src)}" alt="${esc(alt || "")}" loading="lazy">` : art(seed));
+  const arrow = (href, text) => `<a class="arrow" href="${href}"><span aria-hidden="true">➝</span> ${esc(text)}</a>`;
+  const mail = S.email ? `<a class="inline-link" href="mailto:${esc(S.email)}">${esc(S.email)}</a>` : "";
+  const slug = (t) => String(t).toLowerCase().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+  /* Click-to-load players: turns a recording's url into an embeddable player address, or null if the site has none.
+     The players load only when a visitor clicks “Play here”. Each host must also be listed in frame-src in every .html file. */
+  const playerFor = (url) => {
+    const u = String(url || ""); let m;
+    if ((m = u.match(/youtube\.com\/watch\?v=([\w-]{6,})/) || u.match(/youtu\.be\/([\w-]{6,})/))) return { src: `https://www.youtube-nocookie.com/embed/${m[1]}`, host: "YouTube", h: "video" };
+    if ((m = u.match(/vimeo\.com\/(\d+)/))) return { src: `https://player.vimeo.com/video/${m[1]}?dnt=1`, host: "Vimeo", h: "video" };
+    if ((m = u.match(/open\.spotify\.com\/episode\/(\w+)/))) return { src: `https://open.spotify.com/embed/episode/${m[1]}`, host: "Spotify", h: "audio" };
+    if ((m = u.match(/creators\.spotify\.com\/pod\/profile\/([\w-]+)\/episodes\/([\w-]+)/))) return { src: `https://creators.spotify.com/pod/profile/${m[1]}/embed/episodes/${m[2]}`, host: "Spotify", h: "audio" };
+    if (/^https:\/\/soundcloud\.com\//.test(u)) return { src: `https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&visual=false`, host: "SoundCloud", h: "audio" };
+    if ((m = u.match(/^https:\/\/echo360\.ca\/media\/([\w-]+)\/public/))) return { src: `https://echo360.ca/media/${m[1]}/public`, host: "Echo360", h: "video" };
+    return null;
+  };
+  const playerHtml = (url, title) => { const pl = playerFor(url); return pl ? `<div class="player player-${pl.h}" data-src="${esc(pl.src)}" data-title="${esc(plain(title))}"><button type="button" class="play-btn"><span aria-hidden="true">▶</span> Play here<span class="visually-hidden">: ${esc(plain(title))}</span></button><p class="player-note">Loads the ${esc(pl.host)} player, which may set cookies.</p></div>` : ""; };
+  /* A link to an outside site: opens in a new tab, followed by a ↗ that is not part of the link. */
+  const extLink = (url, label, title) => `<a class="inline-link" href="${esc(url)}" target="_blank" rel="noopener">${label}<span class="visually-hidden">: ${esc(plain(title))} (opens in a new tab)</span></a><span class="ext-mark" aria-hidden="true"> ↗</span>`;
+
+  const projects = new Map(D.projects.map((p) => [p.id, p]));
+  const groups = list(D.researchGroups);
+  const groupMap = new Map(groups.map((g) => [g.id, g]));
+  const projectHref = (p) => `project.html?id=${encodeURIComponent(p.id)}`;
+  const NEWS_KINDS = { event: "Event", news: "News", award: "Award", grant: "Grant", publication: "Publication" };
+
+  const setTitle = (t) => { document.title = t ? `${plain(t)} | ${S.name}` : `${S.name}${S.role ? " | " + plain(S.role) : ""}`; };
+
+  /* ---------- building blocks ---------- */
+
+  const head = (title, lede, extra, after) => `
+    <header class="wrap page-head">${extra || ""}
+      <h1>${esc(title)}</h1>${after || ""}${lede ? `<p class="lede">${rich(lede)}</p>` : ""}
+    </header>`;
+  const split = (id, title, body) => `<section class="wrap"><div class="split"><h2 id="${id}">${esc(title)}</h2><div>${body}</div></div></section>`;
+  const wide = (id, title, body, small) => `<section class="wrap wide-sec" aria-labelledby="${id}"><h2 id="${id}"${small ? ' class="small"' : ""}>${esc(title)}</h2>${body}</section>`;
+
+  const projectCard = (p) => `
+    <li class="card"><a href="${projectHref(p)}">
+      <div class="img">${visual(p.image, p.id)}${p.type ? `<span class="tag">${esc(p.type)}</span>` : ""}</div>
+      ${p.years ? `<p class="when">${esc(p.years)}</p>` : ""}
+      <h3 class="t">${emph(p.title)}</h3>
+      ${p.summary ? `<p class="sub">${esc(unlink(p.summary))}</p>` : ""}
+    </a></li>`;
+
+  const newsCard = (n) => {
+    const href = n.url || (page === "news" ? "" : "news.html");
+    return `
+    <li class="card">${href ? `<a href="${esc(href)}">` : "<div>"}
+      <div class="img">${art(plain(n.title))}</div>
+      <p class="when">${dateRange(n)}${n.time ? `, ${esc(n.time)}` : ""}</p>
+      <h3 class="t">${emph(n.title)}</h3>
+      ${n.location ? `<p class="sub">${esc(n.location)}</p>` : ""}
+      ${n.body ? `<p class="desc">${esc(unlink(n.body))}</p>` : ""}
+    ${href ? "</a>" : "</div>"}</li>`;
+  };
+
+  const newsRow = (n) => {
+    const p = projects.get(n.project);
+    return `<li>
+      <p class="k">${dateRange(n)}</p>
+      <div>
+        <p class="sub">${esc(NEWS_KINDS[n.kind] || "")}${n.time ? `, ${esc(n.time)}` : ""}${n.location ? `, ${esc(n.location)}` : ""}</p>
+        <h3 class="t">${n.url ? `<a href="${esc(n.url)}">${emph(n.title)}</a>` : emph(n.title)}</h3>
+        ${n.body ? `<p>${rich(n.body)}</p>` : ""}
+        ${p ? `<p class="sub">Project: <a class="inline-link" href="${projectHref(p)}">${emph(p.title)}</a></p>` : ""}
+      </div>
+    </li>`;
+  };
+
+  /* A media row, styled like the lab site’s “Talks and interviews”. */
+  const mediaRow = (r) => `<li><p class="k">${esc(r.type)}${r.year ? `<br>${esc(r.year)}` : ""}</p><div><h4 class="t">${emph(r.title)}</h4>
+      ${r.venue ? `<p class="prose">${rich(r.venue)}</p>` : ""}
+      ${playerHtml(r.url, r.title)}
+      <p class="sub">${r.url ? extLink(r.url, r.kind === "audio" ? "Listen" : r.kind === "video" ? "Watch" : "Read", r.title) : ""}${r.transcript ? ` &nbsp; ${extLink(r.transcript, "Read the transcript", r.title)}` : ""}${list(r.more).map((m) => ` &nbsp; ${extLink(m.url, esc(m.label), r.title)}`).join("")}</p></div></li>`;
+  const MEDIA_GROUPS = [["talks", "Talks, panels, and debates"], ["podcasts", "Podcasts and radio"], ["press", "Press coverage and interviews"], ["op-eds", "Op-eds and features"], ["profiles", "Profiles"]];
+
+  const notFound = (what) => {
+    setTitle("Not found");
+    return head(`${what} not found`, "The link may be out of date, or the page may have moved.") +
+      split("next", "Try instead", `<p class="prose"><a class="inline-link" href="index.html">Go to the home page</a> or <a class="inline-link" href="search.html">search the site</a>.</p>`);
+  };
+
+  /* ---------- the CV: Markdown kept in data/cv.js ---------- */
+
+  /* Inline Markdown: [text](url), bare https:// links (shown by site name), **bold**, and *italics*. */
+  const mdInline = (s) => {
+    const keep = [];
+    const stash = (h) => `\u0000${keep.push(h) - 1}\u0000`;
+    const ital = (t) => t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    let t = esc(s);
+    t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, a, u) => stash(`<a class="inline-link" href="${u}">${ital(a)}</a>`));
+    t = t.replace(/https?:\/\/[^\s<\u0000]*[^\s<\u0000.,;:)]/g, (u) => {
+      let host = u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+      return stash(`<a class="inline-link cv-url" href="${u}">${host}<span class="visually-hidden"> (link)</span></a>`);
+    });
+    return ital(t).replace(/\u0000(\d+)\u0000/g, (m, i) => keep[i]);
+  };
+  /* Block Markdown: ## and ### headings, "- " entries (a leading **date** goes in the left column),
+     "  - " sub-entries, and lines straight after an entry that belong to it. */
+  const renderCv = (src) => {
+    const toc = [];
+    let html = "", items = null, inSec = false;
+    const item = (it) => `<li${it.date ? "" : ' class="undated"'}>${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note">${mdInline(m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div></li>`;
+    const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; items = null; } };
+    String(src || "").split("\n").forEach((raw) => {
+      const line = raw.replace(/\s+$/, "");
+      if (!line.trim()) { close(); return; }
+      let m;
+      if ((m = line.match(/^##\s+(.*)$/)) && !line.startsWith("###")) {
+        close();
+        if (inSec) html += "</section>";
+        const id = "cv-" + slug(m[1]);
+        toc.push([id, m[1]]);
+        html += `<section class="cv-sec" aria-labelledby="${id}"><h2 id="${id}">${mdInline(m[1])}</h2>`;
+        inSec = true;
+        return;
+      }
+      if ((m = line.match(/^###\s+(.*)$/))) { close(); html += `<h3 id="cv-${slug(m[1])}">${mdInline(m[1])}</h3>`; return; }
+      if ((m = line.match(/^-\s+(.*)$/))) {
+        items = items || [];
+        const d = m[1].match(/^\*\*([^*]+)\*\*\s*(.*)$/);
+        items.push({ date: d ? d[1] : "", text: d ? d[2] : m[1], more: [], subs: [] });
+        return;
+      }
+      if ((m = line.match(/^\s+-\s+(.*)$/)) && items) { items[items.length - 1].subs.push(m[1]); return; }
+      if (items) { items[items.length - 1].more.push(line.trim()); return; }
+      html += `<p class="cv-para">${mdInline(line.trim())}</p>`;
+    });
+    close();
+    if (inSec) html += "</section>";
+    return { html, toc };
+  };
+
+  /* ---------- pages ---------- */
+
+  const pages = {};
+
+  pages.home = () => {
+    setTitle("");
+    const upcoming = D.news.filter(isUpcoming).sort((a, b) => parseDate(a.date) - parseDate(b.date));
+    const latest = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc).slice(0, 4);
+    const featured = list(S.featuredProjects).map((id) => projects.get(id)).filter(Boolean);
+    return `
+    <section class="wrap hero" aria-labelledby="intro-title">
+      <div class="hero-text">
+        <h1 id="intro-title">${esc(S.name)}</h1>
+        ${S.role ? `<p class="hero-role">${rich(S.role)}</p>` : ""}
+        ${list(S.summary).map((t) => `<p class="hero-summary">${rich(t)}</p>`).join("")}
+        ${S.email ? `<p class="hero-contact">${esc(S.mediaNote || "For speaking and media requests, email")} ${mail}.</p>` : ""}
+        <p class="hero-links">${arrow("biography.html", "Biography")} ${arrow("research.html", "Research")} ${arrow("cv.html", "CV")}</p>
+      </div>
+      ${S.headshot ? `<figure class="hero-photo"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}">${S.photoCredit ? `<figcaption>${esc(S.photoCredit)}</figcaption>` : ""}</figure>` : ""}
+    </section>
+    ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
+      <h2 class="sec-title" id="s-events">Coming up</h2>
+      <ul class="grid g3">${upcoming.slice(0, 3).map(newsCard).join("")}</ul>
+      ${arrow("news.html#upcoming", "All events")}
+    </section>` : ""}
+    ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
+      <h2 class="sec-title" id="s-research">Research</h2>
+      <ul class="grid g4">${featured.map(projectCard).join("")}</ul>
+      ${arrow("research.html", "All research")}
+    </section>` : ""}
+    ${latest.length ? `<section class="wrap sec" aria-labelledby="s-news">
+      <h2 class="sec-title" id="s-news">News</h2>
+      <ul class="grid g4">${latest.map(newsCard).join("")}</ul>
+      ${arrow("news.html", "All news and events")}
+    </section>` : ""}
+    ${S.labUrl ? `<section class="wrap sec" aria-labelledby="s-lab"><div class="promo">
+      <div>
+        <h2 class="sec-title" id="s-lab">The U&amp;AI Lab</h2>
+        <p>${rich(S.labBlurb || "")}</p>
+        <a class="arrow" href="${esc(S.labUrl)}"><span aria-hidden="true">➝</span> Visit the U&amp;AI Lab</a>
+      </div>
+      <div class="img">${art("uai-lab-promo")}</div>
+    </div></section>` : ""}`;
+  };
+
+  pages.biography = () => {
+    setTitle("Biography");
+    const B = D.biography;
+    const T = B.teaching || {};
+    const facts = [
+      ["Pronunciation", B.pronunciation ? `${esc(B.pronunciation.text)}${B.pronunciation.url ? `<br>${extLink(B.pronunciation.url, "Hear it", "name pronunciation")}` : ""}` : ""],
+      ["Appointments", list(B.appointments).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
+      ["Editorial roles", list(B.editorial).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
+      ["Research interests", list(B.interests).length ? `<ul class="chips">${B.interests.map((i) => `<li class="chip">${esc(i)}</li>`).join("")}</ul>` : ""]
+    ].filter(([, v]) => v);
+    const bios = list(B.bios);
+    return head("Biography", B.lede) +
+      `<section class="wrap"><div class="split">
+        <div>
+          ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
+          <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+        </div>
+        <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div></div>
+      </div></section>` +
+      (list(T.statement).length || list(T.courses).length ? split("teaching", "Teaching", `<div class="prose">${paras(T.statement)}</div>
+        ${list(T.courses).length ? `<h3>${esc(T.coursesTitle || "Recent courses")}</h3><ul class="plain-list">${T.courses.map((c) => `<li><p>${rich(c.title)}</p>${c.detail ? `<p class="sub">${rich(c.detail)}</p>` : ""}</li>`).join("")}</ul>` : ""}
+        <p class="more-link">${arrow("cv.html#cv-courses-taught", "All courses taught (CV)")}</p>`) : "") +
+      wide("bios", "Bios and headshot", `<p class="res-note">${rich(B.biosNote || "")}</p>
+        <div class="bios">${bios.map((b) => `<section class="bio-box" aria-labelledby="bio-${esc(b.words)}">
+          <h3 id="bio-${esc(b.words)}">${esc(b.words)}-word bio</h3>
+          ${list(b.text).length ? `<div class="prose bio-text" id="bio-text-${esc(b.words)}">${paras(b.text)}</div><p><button type="button" class="pill copy-btn" data-copy="bio-text-${esc(b.words)}">Copy the ${esc(b.words)}-word bio</button></p>` : `<p class="empty">Coming soon.</p>`}
+        </section>`).join("")}
+        ${S.headshot ? `<section class="bio-box" aria-labelledby="bio-headshot"><h3 id="bio-headshot">Headshot</h3>
+          <img class="bio-headshot" src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}">
+          <p><a class="pill" href="${esc(S.headshot)}" download>Download the headshot (JPEG)</a></p>
+          ${S.photoCredit ? `<p class="sub">${esc(S.photoCredit)}. Please include the credit when you use the photo.</p>` : ""}
+        </section>` : ""}</div>`);
+  };
+
+  pages.research = () => {
+    setTitle("Research");
+    const shown = groups.filter((g) => D.projects.some((p) => p.group === g.id));
+    const loose = D.projects.filter((p) => !groupMap.has(p.group));
+    return head("Research", D.researchIntro) +
+      (shown.length > 1 ? `<nav class="wrap jump" aria-label="Research sections"><ul class="chips">${shown.map((g) => `<li><a class="chip" href="#${esc(g.id)}">${esc(g.title)}</a></li>`).join("")}</ul></nav>` : "") +
+      shown.map((g) => wide(g.id, g.title, `${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="grid g3">${D.projects.filter((p) => p.group === g.id).map(projectCard).join("")}</ul>`)).join("") +
+      (loose.length ? wide("other", "Other projects", `<ul class="grid g3">${loose.map(projectCard).join("")}</ul>`) : "");
+  };
+
+  pages.project = () => {
+    const p = projects.get(param("id"));
+    if (!p) return notFound("Project");
+    setTitle(plain(p.title));
+    const g = groupMap.get(p.group);
+    const facts = [
+      ["Type", esc(p.type)],
+      ["Years", esc(p.years)],
+      ["Section", g ? `<a class="inline-link" href="research.html#${esc(g.id)}">${esc(g.title)}</a>` : ""],
+      ["With", esc(p.collaborators)],
+      ["Keywords", list(p.keywords).length ? `<ul class="chips">${p.keywords.map((k) => `<li class="chip">${esc(k)}</li>`).join("")}</ul>` : ""],
+      ["Links", list(p.links).map((l) => extLink(l.url, esc(l.label), p.title)).join("<br>")]
+    ].filter(([, v]) => v);
+    return `<article>
+      ${head(p.title, "", `<a class="back" href="research.html${g ? "#" + esc(g.id) : ""}"><span aria-hidden="true">←</span> All research</a>`, p.years ? `<p class="when">${esc(p.years)}</p>` : "")}
+      ${p.image ? `<div class="wrap" style="margin-bottom:clamp(2rem,4vw,3rem)"><div class="project-img"><img src="${esc(p.image)}" alt="${esc(p.imageAlt || "")}"></div></div>` : ""}
+      <section class="wrap"><div class="split">
+        <h2 class="visually-hidden">About this project</h2>
+        <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+        <div class="prose">${list(p.description).length ? paras(p.description) : `<p>${rich(p.summary)}</p>`}</div>
+      </div></section>
+      ${list(p.outputs).length ? wide("outputs", "Selected outputs", `<ul class="plain-list arrow-list">${p.outputs.map((o) => `<li><p>${rich(o)}</p></li>`).join("")}</ul>`, true) : ""}
+    </article>`;
+  };
+
+  pages.cv = () => {
+    setTitle("CV");
+    const C = D.cv;
+    const { html, toc } = renderCv(C.text);
+    return head("Curriculum vitae", C.lede, "", C.updated ? `<p class="when">Updated ${timeTag(C.updated)}</p>` : "") +
+      `<div class="wrap cv-tools"><button type="button" class="pill" id="print-cv">Print or save as PDF</button></div>
+      <div class="wrap cv-layout">
+        ${toc.length ? `<nav class="cv-toc" aria-labelledby="cv-toc-title"><h2 id="cv-toc-title">On this page</h2><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${mdInline(t)}</a></li>`).join("")}</ol></nav>` : ""}
+        <div class="cv-body">${html || `<p class="empty">The CV is coming soon.</p>`}</div>
+      </div>`;
+  };
+
+  pages.news = () => {
+    setTitle("News and events");
+    const up = D.news.filter(isUpcoming).sort((a, b) => parseDate(a.date) - parseDate(b.date));
+    const past = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc);
+    const media = D.media;
+    const mg = MEDIA_GROUPS.filter(([k]) => media.some((r) => r.group === k));
+    return head("News and events", "Talks, publications, awards, and media.") +
+      (media.length || past.length ? `<nav class="wrap jump" aria-label="News sections"><ul class="chips"><li><a class="chip" href="#upcoming">Upcoming events</a></li>${past.length ? `<li><a class="chip" href="#news">News</a></li>` : ""}${media.length ? `<li><a class="chip" href="#media">Media</a></li>` : ""}</ul></nav>` : "") +
+      wide("upcoming", "Upcoming events", up.length ? `<ul class="grid g3">${up.map(newsCard).join("")}</ul>` : `<p class="empty">No events are scheduled right now.</p>`) +
+      (past.length ? wide("news", "News and past events", `<ul class="rows">${past.map(newsRow).join("")}</ul>`) : "") +
+      (media.length ? wide("media", "Media", `<p class="res-note">Recordings, interviews, and press coverage. Links marked <span aria-hidden="true">↗</span><span class="visually-hidden">with an arrow</span> open the original site in a new tab.</p>` +
+        mg.map(([k, t]) => `<h3 class="res-group" id="media-${k}">${esc(t)}</h3><ul class="rows">${media.filter((r) => r.group === k).map(mediaRow).join("")}</ul>`).join("") +
+        (media.some((r) => !MEDIA_GROUPS.some(([k]) => k === r.group)) ? `<h3 class="res-group">More</h3><ul class="rows">${media.filter((r) => !MEDIA_GROUPS.some(([k]) => k === r.group)).map(mediaRow).join("")}</ul>` : "")) : "");
+  };
+
+  pages.resources = () => {
+    setTitle("Resources");
+    const R = D.resources;
+    const resRow = (r) => `<li><p class="k">${esc(r.type)}${r.year ? `<br>${esc(r.year)}` : ""}</p><div><h3 class="t">${r.url ? (/\.pdf$/i.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${emph(r.title)}<span class="visually-hidden"> (opens in a new tab)</span></a> <span class="file-tag">PDF</span>` : `<a href="${esc(r.url)}">${emph(r.title)}</a>`) : emph(r.title)}</h3><p>${rich(r.description)}</p>${r.license ? `<p class="sub">${esc(r.license)}</p>` : ""}</div></li>`;
+    return head("Resources", R.intro) +
+      (list(R.tools).length ? wide("tools", "Tools and methods", `<ul class="rows">${R.tools.map(resRow).join("")}</ul>`) : "") +
+      (list(R.teaching).length ? wide("teaching", "Teaching materials", `<ul class="rows">${R.teaching.map(resRow).join("")}</ul>`) : "") +
+      (list(R.writing).length ? wide("writing", "Guides and bibliographies", `<ul class="rows">${R.writing.map(resRow).join("")}</ul>`) : "");
+  };
+
+  pages.accessibility = () => {
+    setTitle("Accessibility");
+    return head("Accessibility", "This website is meant to be usable by everyone.") +
+      split("standard", "Approach", `<div class="prose"><p>This site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA. It works with keyboards and screen readers, respects your device’s reduced-motion setting, and keeps text readable when you zoom to 200 percent or more.</p><p>If your device or browser is set to dark mode, the site switches to light text on a dark background automatically, with the same level AA colour contrast.</p><p>This site does not use cookies, tracking, or analytics. Some recordings on the News and events page can play on the page, using players from YouTube, Vimeo, Spotify, SoundCloud, or Echo360. These players load only after you select “Play here”, and those services may then set their own cookies.</p></div>`) +
+      split("report", "Report a problem", `<p class="prose">If something on this site is hard to use, or you need content in another format, ${S.email ? `email ${mail} and name the page and the problem.` : "please get in touch."}</p>`);
+  };
+
+  pages.search = () => {
+    setTitle("Search");
+    const q = (param("q") || "").trim();
+    return head("Search", "") +
+      `<section class="wrap wide-sec" aria-label="Search results">
+        <form class="filters search-big" role="search" action="search.html" method="get">
+          <div class="span-all"><label for="s-q">Search research, the CV, news, media, and resources</label><input id="s-q" name="q" type="search" value="${esc(q)}" autocomplete="off"></div>
+        </form>
+        <p class="result-count" id="search-count" role="status" aria-live="polite"></p>
+        <div id="search-results"></div>
+      </section>`;
+  };
+
+  const initSearch = () => {
+    const input = document.getElementById("s-q");
+    const out = document.getElementById("search-results");
+    const count = document.getElementById("search-count");
+    /* CV entries are searchable one by one, and link to their section of the CV. */
+    const cvHits = [];
+    let sec = ["", "CV"];
+    String(D.cv.text || "").split("\n").forEach((l) => {
+      const h = l.match(/^##\s+(.*)$/);
+      if (h && !l.startsWith("###")) { sec = ["cv-" + slug(h[1]), h[1]]; return; }
+      const it = l.match(/^-\s+(.*)$/);
+      if (it) { const t = it[1].replace(/\*\*/g, ""); cvHits.push({ group: "CV", title: plain(sec[1]), url: `cv.html#${sec[0]}`, text: plain(t).slice(0, 220) + (t.length > 220 ? "…" : ""), hay: [t, sec[1]] }); }
+    });
+    const index = [].concat(
+      D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
+      D.news.map((n) => ({ group: "News and events", title: plain(n.title), url: n.url || "news.html", text: plain(n.body), hay: [n.title, plain(n.body), n.location] })),
+      D.media.map((r) => ({ group: "Media", title: plain(r.title), url: r.url || "news.html#media", text: plain(r.venue), hay: [r.title, r.venue, r.type] })),
+      [].concat(list(D.resources.tools), list(D.resources.teaching), list(D.resources.writing)).map((r) => ({ group: "Resources", title: plain(r.title), url: r.url || "resources.html", text: plain(r.description), hay: [r.title, r.description, r.type] })),
+      [{ group: "Biography", title: "Biography", url: "biography.html", text: plain(list(D.biography.bio)[0] || ""), hay: [list(D.biography.bio).join(" "), list(D.biography.appointments).join(" "), list(D.biography.interests).join(" ")] }],
+      cvHits
+    ).map((r) => Object.assign(r, { hay: r.hay.filter(Boolean).join(" ").replace(/\*/g, "").toLowerCase() }));
+
+    const run = () => {
+      const raw = input.value.trim();
+      const q = raw.toLowerCase();
+      if (!q) { out.innerHTML = ""; count.textContent = "Type a word or name to search the site."; return; }
+      const terms = q.split(/\s+/);
+      const hits = index.filter((r) => terms.every((t) => r.hay.includes(t)));
+      count.textContent = hits.length ? `${hits.length} result${hits.length === 1 ? "" : "s"} for “${raw}”` : `No results for “${raw}”. Try a shorter or different word.`;
+      const gs = [...new Set(hits.map((h) => h.group))];
+      out.innerHTML = gs.map((g, i) => `<section class="year-group" aria-labelledby="sg-${i}"><h2 id="sg-${i}">${esc(g)}</h2><ul class="rows">${hits.filter((h) => h.group === g).map((h) => `<li><p class="k">${esc(g)}</p><div><h3 class="t"><a href="${esc(h.url)}">${esc(h.title)}</a></h3><p class="sub">${esc(h.text)}</p></div></li>`).join("")}</ul></section>`).join("");
+    };
+    input.addEventListener("input", run);
+    input.closest("form").addEventListener("submit", (e) => { e.preventDefault(); history.replaceState(null, "", "search.html?q=" + encodeURIComponent(input.value.trim())); run(); });
+    run();
+  };
+
+  pages.notfound = () => {
+    setTitle("Page not found");
+    return head("Page not found", "The page you’re looking for doesn’t exist or has moved.") +
+      split("next", "Try instead", `<p class="prose"><a class="inline-link" href="index.html">Go to the home page</a> or <a class="inline-link" href="search.html">search the site</a>.</p>`);
+  };
+
+  /* ---------- header ---------- */
+
+  /* The main menu, in order. The last item goes to the Lab’s own website. */
+  const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["cv.html", "CV", "cv"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
+  const navKey = { project: "research" }[page] || page;
+  const nameParts = S.name.split(" ");
+  const logoLast = nameParts.length > 1 ? nameParts.pop() : "";
+  const logoHtml = `${esc(nameParts.join(" "))}${logoLast ? ` <span>${esc(logoLast)}</span>` : ""}`;
+  const labLink = S.labUrl ? `<a href="${esc(S.labUrl)}">U&amp;AI Lab<span aria-hidden="true"> ↗</span></a>` : "";
+
+  document.getElementById("site-header").innerHTML = `
+    <div class="wrap hd-row">
+      <div class="hd-left">
+        <a class="pill" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.4"/></svg><span class="lbl">Search</span></a>
+      </div>
+      <a class="logo" href="index.html">${logoHtml}</a>
+    </div>
+    <nav class="wrap quick" aria-label="Main">
+      ${NAV.map(([h, l, k]) => `<a href="${h}"${k === navKey ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${labLink}
+    </nav>`;
+
+  /* ---------- footer ---------- */
+
+  const legal = [
+    `<span>© ${new Date().getFullYear()} ${esc(S.copyrightHolder || S.name)}</span>`,
+    S.privacyNote ? `<span>${esc(S.privacyNote)}</span>` : "",
+    `<a href="accessibility.html">Accessibility</a>`,
+    S.lastUpdated ? `<span>Last updated ${timeTag(S.lastUpdated)}</span>` : ""
+  ].filter(Boolean).join("");
+  const elsewhere = list(S.links).filter((l) => l && l.url);
+  document.getElementById("site-footer").innerHTML = `
+    <div class="wrap ft-grid">
+      <div>
+        <p class="big ft-logo">${logoHtml}</p>
+        ${S.role ? `<p style="margin-top:0.75rem">${rich(S.role)}</p>` : ""}
+        ${S.email ? `<p style="margin-top:0.75rem"><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>` : ""}
+      </div>
+      <nav aria-labelledby="ft-nav"><h2 id="ft-nav">Explore</h2><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${esc(l)}</a></li>`).join("")}${labLink ? `<li>${labLink}</li>` : ""}<li><a href="biography.html#bios">Bios and headshot</a></li></ul></nav>
+      ${elsewhere.length ? `<nav aria-labelledby="ft-links"><h2 id="ft-links">Elsewhere</h2><ul class="arrow-list">${elsewhere.map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul></nav>` : ""}
+      ${S.landAcknowledgement ? `<div><h2>Land acknowledgement</h2><p class="land-ack">${esc(S.landAcknowledgement)}</p></div>` : ""}
+    </div>
+    <div class="wrap ft-legal">${legal}</div>`;
+
+  /* ---------- render ---------- */
+
+  main.innerHTML = (pages[page] || pages.notfound)();
+
+  /* Every *Title* written in the data files shows in italics wherever it appears. Menus (<option>) can't show
+     italics, so there the asterisks are just removed. This works on text, never on HTML, so it stays safe. */
+  const italicize = (root) => {
+    const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const hits = [];
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) if (n.nodeValue.includes("*") && !/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.nodeName)) hits.push(n);
+    hits.forEach((n) => {
+      if (n.parentNode.nodeName === "OPTION") { n.nodeValue = n.nodeValue.replace(ITAL, "$1"); return; }
+      const parts = n.nodeValue.split(/\*([^*\n]+)\*/);
+      if (parts.length < 2) return;
+      const frag = document.createDocumentFragment();
+      parts.forEach((t, i) => {
+        if (i % 2) { const em = document.createElement("em"); em.textContent = t; frag.appendChild(em); }
+        else if (t) frag.appendChild(document.createTextNode(t));
+      });
+      n.parentNode.replaceChild(frag, n);
+    });
+  };
+  if (page === "search") initSearch();
+  if (page === "cv") { const b = document.getElementById("print-cv"); if (b) b.addEventListener("click", () => window.print()); }
+  italicize(document.body);
+  new MutationObserver((changes) => changes.forEach((c) => c.addedNodes.forEach((x) => {
+    if (x.nodeType === 1) italicize(x);
+    else if (x.nodeType === 3 && x.parentNode) italicize(x.parentNode);
+  }))).observe(document.body, { childList: true, subtree: true });
+
+  if (location.hash) {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) target.scrollIntoView();
+  }
+})();
+
+/* Click-to-load players: the outside player is added only after a click. Copy buttons for the bios. */
+document.addEventListener("click", (e) => {
+  const copy = e.target.closest && e.target.closest(".copy-btn");
+  if (copy) {
+    const box = document.getElementById(copy.dataset.copy);
+    if (box && navigator.clipboard) {
+      const label = copy.textContent;
+      navigator.clipboard.writeText(box.innerText.trim()).then(() => { copy.textContent = "Copied"; setTimeout(() => { copy.textContent = label; }, 2000); });
+    }
+    return;
+  }
+  const btn = e.target.closest && e.target.closest(".play-btn");
+  if (!btn) return;
+  const box = btn.closest(".player");
+  const f = document.createElement("iframe");
+  f.src = box.dataset.src;
+  f.title = `Player: ${box.dataset.title}`;
+  f.loading = "lazy";
+  f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+  f.allowFullscreen = true;
+  f.referrerPolicy = "strict-origin-when-cross-origin";
+  box.replaceChildren(f);
+  box.classList.add("is-loaded");
+  f.focus();
+});
