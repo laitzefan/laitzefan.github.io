@@ -132,8 +132,9 @@
       ${p.summary && brief !== true ? `<p class="sub">${esc(unlink(p.summary))}</p>` : ""}
     </a></li>`;
 
-  const newsCard = (n, brief) => {
-    const href = n.url || (page === "news" ? "" : "news.html");
+  /* noLink: no fallback link to the News page (used for Upcoming events on the home page). */
+  const newsCard = (n, brief, noLink) => {
+    const href = n.url || (page === "news" || noLink ? "" : "news.html");
     return `
     <li class="card">${href ? `<a href="${esc(href)}">` : "<div>"}
       <div class="img">${art(plain(n.title))}</div>
@@ -240,7 +241,7 @@
     </section>
     ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
       <h2 class="sec-title" id="s-events">Upcoming events</h2>
-      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n)).join("")}</ul>
+      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n, false, true)).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
     </section>` : ""}
     ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
