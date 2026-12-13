@@ -438,15 +438,14 @@
   /* The main menu, in order. The last item goes to the Lab’s own website. */
   const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["cv.html", "CV", "cv"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
   const navKey = { project: "research" }[page] || page;
-  const nameParts = S.name.split(" ");
-  const logoLast = nameParts.length > 1 ? nameParts.pop() : "";
-  const logoHtml = `${esc(nameParts.join(" "))}${logoLast ? ` <span>${esc(logoLast)}</span>` : ""}`;
+  /* The name is set in one even weight (the U&AI Lab logo bolds its first word; this site does not). */
+  const logoHtml = esc(S.name);
   const labLink = S.labUrl ? `<a href="${esc(S.labUrl)}">U&amp;AI Lab<span aria-hidden="true"> ↗</span></a>` : "";
 
   document.getElementById("site-header").innerHTML = `
     <div class="wrap hd-row">
       <div class="hd-left">
-        <a class="pill" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2.4"/></svg><span class="lbl">Search</span></a>
+        <a class="search-link" href="search.html"${page === "search" ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="1.8"/></svg><span class="visually-hidden">Search</span></a>
       </div>
       <a class="logo" href="index.html">${logoHtml}</a>
     </div>

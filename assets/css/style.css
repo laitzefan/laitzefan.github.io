@@ -435,3 +435,9 @@ a.chip:hover { background: var(--ink); color: var(--paper); }
 
 /* Every heading uses Fraunces, including the small labels (footer columns, Biography and CV headings). */
 h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-variation-settings: "SOFT" 100; }
+
+/* Header: a quiet magnifying-glass link for search (44px tap target), and the name in one weight. */
+.search-link { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-left: -0.7rem; color: var(--ink); border-radius: 999px; }
+.search-link svg { width: 1.25rem; height: 1.25rem; }
+.search-link:hover { background: var(--pale); }
+.logo, .ft .ft-logo { font-weight: 400; }
