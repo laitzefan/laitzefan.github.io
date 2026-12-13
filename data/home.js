@@ -19,7 +19,7 @@ SITE.site = {
   role: "Canada Research Chair in Technology and Social Change, University of Waterloo",
   /* The two-line summary under the name on the home page. */
   summary: [
-    "Lai-Tze Fan studies how technologies such as AI are designed, whom they leave out, and how to communicate their benefits and risks to the public. She directs the [U&AI Lab](https://uai-lab.github.io/) and co-directs the [TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/), which studies public trust in science, technology, and health."
+    "Dr. Lai-Tze Fan studies how technologies such as AI are designed, whom they leave out, and how to communicate their benefits and risks to the public. She directs the [U&AI Lab](https://uai-lab.github.io/) and co-directs the [TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/), which studies public trust in science, technology, and health."
   ],
   email: "lychee@uwaterloo.ca",
   mediaNote: "For speaking and media requests, email",

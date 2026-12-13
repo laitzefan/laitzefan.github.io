@@ -123,15 +123,16 @@
   const split = (id, title, body) => `<section class="wrap"><div class="split"><h2 id="${id}">${esc(title)}</h2><div>${body}</div></div></section>`;
   const wide = (id, title, body, small) => `<section class="wrap wide-sec" aria-labelledby="${id}"><h2 id="${id}"${small ? ' class="small"' : ""}>${esc(title)}</h2>${body}</section>`;
 
-  const projectCard = (p) => `
+  /* brief: the home page shows only image, date, and title. */
+  const projectCard = (p, brief) => `
     <li class="card"><a href="${projectHref(p)}">
-      <div class="img">${visual(p.image, p.id)}${p.type ? `<span class="tag">${esc(p.type)}</span>` : ""}</div>
+      <div class="img">${visual(p.image, p.id)}${p.type && brief !== true ? `<span class="tag">${esc(p.type)}</span>` : ""}</div>
       ${p.years ? `<p class="when">${esc(p.years)}</p>` : ""}
       <h3 class="t">${emph(p.title)}</h3>
-      ${p.summary ? `<p class="sub">${esc(unlink(p.summary))}</p>` : ""}
+      ${p.summary && brief !== true ? `<p class="sub">${esc(unlink(p.summary))}</p>` : ""}
     </a></li>`;
 
-  const newsCard = (n) => {
+  const newsCard = (n, brief) => {
     const href = n.url || (page === "news" ? "" : "news.html");
     return `
     <li class="card">${href ? `<a href="${esc(href)}">` : "<div>"}
@@ -139,7 +140,7 @@
       <p class="when">${dateRange(n)}${n.time ? `, ${esc(n.time)}` : ""}</p>
       <h3 class="t">${emph(n.title)}</h3>
       ${n.location ? `<p class="sub">${esc(n.location)}</p>` : ""}
-      ${n.body ? `<p class="desc">${esc(unlink(n.body))}</p>` : ""}
+      ${n.body && brief !== true ? `<p class="desc">${esc(unlink(n.body))}</p>` : ""}
     ${href ? "</a>" : "</div>"}</li>`;
   };
 
@@ -227,30 +228,29 @@
   pages.home = () => {
     setTitle("");
     const upcoming = D.news.filter(isUpcoming).sort((a, b) => parseDate(a.date) - parseDate(b.date));
-    const latest = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc).slice(0, 4);
+    const latest = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc).slice(0, 3);
     const featured = list(S.featuredProjects).map((id) => projects.get(id)).filter(Boolean);
     return `
     <section class="wrap hero" aria-labelledby="intro-title">
       <div class="hero-text">
         <h1 id="intro-title" class="hero-role"><span class="visually-hidden">${esc(S.name)}, </span>${rich(S.role || S.name)}</h1>
         ${list(S.summary).map((t) => `<p class="hero-summary">${rich(t)}</p>`).join("")}
-        ${S.email ? `<p class="hero-contact">${esc(S.mediaNote || "For speaking and media requests, email")} ${mail}.</p>` : ""}
       </div>
       ${S.headshot ? `<figure class="hero-photo"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}">${S.photoCredit ? `<figcaption>${esc(S.photoCredit)}</figcaption>` : ""}</figure>` : ""}
     </section>
     ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
       <h2 class="sec-title" id="s-events">Upcoming events</h2>
-      <ul class="grid g3">${upcoming.slice(0, 3).map(newsCard).join("")}</ul>
+      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n, true)).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
     </section>` : ""}
     ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
       <h2 class="sec-title" id="s-research">Research</h2>
-      <ul class="grid g4">${featured.map(projectCard).join("")}</ul>
+      <ul class="grid g4">${featured.map((p) => projectCard(p, true)).join("")}</ul>
       ${arrow("research.html", "All research")}
     </section>` : ""}
     ${latest.length ? `<section class="wrap sec" aria-labelledby="s-news">
       <h2 class="sec-title" id="s-news">News</h2>
-      <ul class="grid g4">${latest.map(newsCard).join("")}</ul>
+      <ul class="grid g3">${latest.map((n) => newsCard(n, true)).join("")}</ul>
       ${arrow("news.html", "All news and events")}
     </section>` : ""}
     ${S.labUrl ? `<section class="wrap sec" aria-labelledby="s-lab"><div class="promo">
@@ -268,6 +268,7 @@
     const B = D.biography;
     const T = B.teaching || {};
     const facts = [
+      ["Speaking and media", S.email ? `${esc(S.mediaNote || "For speaking and media requests, email")} ${mail}.` : ""],
       ["Pronunciation", B.pronunciation ? `${esc(B.pronunciation.text)}${B.pronunciation.url ? `<br>${extLink(B.pronunciation.url, "Hear it", "name pronunciation")}` : ""}` : ""],
       ["Appointments", list(B.appointments).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
       ["Editorial roles", list(B.editorial).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
