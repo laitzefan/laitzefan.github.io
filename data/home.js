@@ -22,7 +22,7 @@ SITE.site = {
     "Dr. Lai-Tze Fan studies how technologies such as AI are designed, whom they leave out, and how to communicate their benefits and risks to the public. She directs the [U&AI Lab](https://uai-lab.github.io/) and co-directs the [TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/), which studies public trust in science, technology, and health."
   ],
   email: "lychee@uwaterloo.ca",
-  mediaNote: "For speaking and media requests, email",
+  mediaNote: "For inquiries, including speaking and media requests, email",
   headshot: "assets/img/lai-tze-fan-headshot.jpg",
   headshotAlt: "Portrait of Lai-Tze Fan",
   photoCredit: "Photo: Eivind Senneset, University of Bergen",

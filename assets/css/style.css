@@ -441,3 +441,12 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-variation-settings: "
 .search-link svg { width: 1.25rem; height: 1.25rem; }
 .search-link:hover { background: var(--pale); }
 .logo, .ft .ft-logo { font-weight: 400; }
+
+/* Name pronunciation button on the Biography page (same as the U&AI Lab site). */
+.pronounce { margin: 1rem 0 0; display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; }
+.pron-pill { font: inherit; background: none; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; padding: .3rem .9rem; border: 1px solid currentColor; border-radius: 999px; font-size: .95rem; color: inherit; text-decoration: none; }
+.pron-pill svg { color: #e0401e; }
+.pron-pill:hover svg, .pron-pill.is-playing svg { color: inherit; }
+.pron-pill:hover, .pron-pill.is-playing { background: var(--ink); color: var(--paper); }
+.pron-pill:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.pron-say { color: var(--grey); font-size: .95rem; }

@@ -269,17 +269,22 @@
     const B = D.biography;
     const T = B.teaching || {};
     const facts = [
-      ["Speaking and media", S.email ? `${esc(S.mediaNote || "For speaking and media requests, email")} ${mail}.` : ""],
-      ["Pronunciation", B.pronunciation ? `${esc(B.pronunciation.text)}${B.pronunciation.url ? `<br>${extLink(B.pronunciation.url, "Hear it", "name pronunciation")}` : ""}` : ""],
       ["Appointments", list(B.appointments).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
-      ["Editorial roles", list(B.editorial).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")],
-      ["Research interests", list(B.interests).length ? `<ul class="chips">${B.interests.map((i) => `<li class="chip">${esc(i)}</li>`).join("")}</ul>` : ""]
+      [esc(B.editorialTitle || "Editorial roles"), list(B.editorial).map((a) => `<span class="fact-line">${rich(a)}</span>`).join("")]
     ].filter(([, v]) => v);
+    /* Pronunciation: plays the site’s own recording in place (like the U&AI Lab site); falls back to a link. */
+    const P = B.pronunciation || {};
+    const speaker = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+    const pron = P.audio
+      ? `<button type="button" class="pron-pill" data-audio="${esc(P.audio)}">${speaker}Pronunciation<span class="visually-hidden">: play how to say ${esc(S.name)}</span></button>`
+      : P.url ? `<a class="pron-pill" href="${esc(P.url)}" target="_blank" rel="noopener">${speaker}Pronunciation<span class="visually-hidden"> of ${esc(S.name)} (opens in a new tab)</span></a>` : "";
+    const contact = S.email ? `<p class="lede">${esc(S.mediaNote || "For inquiries, email")} ${mail}.</p>` : "";
     const bios = list(B.bios);
-    return head("Biography", B.lede) +
+    return head("Biography", "", "", contact) +
       `<section class="wrap"><div class="split">
         <div>
           ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
+          ${pron ? `<p class="pronounce">${pron}${P.text ? ` <span class="pron-say">${esc(P.text)}</span>` : ""}</p>` : ""}
           <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
         </div>
         <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div></div>
@@ -433,6 +438,17 @@
     return head("Page not found", "The page you’re looking for doesn’t exist or has moved.") +
       split("next", "Try instead", `<p class="prose"><a class="inline-link" href="index.html">Go to the home page</a> or <a class="inline-link" href="search.html">search the site</a>.</p>`);
   };
+
+  /* Name pronunciation: plays the recording in place. */
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest && e.target.closest(".pron-pill[data-audio]");
+    if (!btn) return;
+    const a = btn._audio || (btn._audio = new Audio(btn.dataset.audio));
+    a.currentTime = 0;
+    btn.classList.add("is-playing");
+    a.onended = a.onerror = () => btn.classList.remove("is-playing");
+    a.play().catch(() => btn.classList.remove("is-playing"));
+  });
 
   /* ---------- header ---------- */
 

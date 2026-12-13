@@ -20,10 +20,10 @@ SITE.biography = {
     "Lai-Tze Fan is an interdisciplinary researcher who combines media studies, science and technology studies, science communication, interactive storytelling, critical design, and research-creation to understand complex systems of technology and to communicate their benefits and risks.",
     "She is the Canada Research Chair (SSHRC Tier 2) in Technology and Social Change at the University of Waterloo, Canada, where she is an Associate Professor in the School of Social, Political and Historical Research and the School of Critical and Creative Humanities. She is also an Associate Professor II in the [Center for Digital Narrative](https://www.uib.no/en/cdn) at the University of Bergen, Norway.",
     "Dr. Fan founded and directs the [U&AI Lab](https://uai-lab.github.io/), funded by the Canada Foundation for Innovation, which studies the unseen social implications of AI. With Professor Donna Strickland (2018 Nobel Laureate in Physics), she co-directs the [TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/), which focuses on public trust in science, technology, and health research.",
-    "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), Waterloo’s Arts Award for Excellence in Research (2023), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015).",
-    "She is an Editor of [*electronic book review*](https://electronicbookreview.com/) and co-founder of [*the digital review*](https://thedigitalreview.com/), and she serves on advisory boards for research, community, and artistic groups."
+    "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), Waterloo’s Arts Award for Excellence in Research (2023), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015)."
   ],
-  pronunciation: { text: "“Ly Chee”", url: "https://www.name-coach.com/lai-tze-fan" },
+  /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
+  pronunciation: { text: "“Ly Chee”", audio: "assets/audio/lai-tze-fan-name.mp3", url: "https://www.name-coach.com/lai-tze-fan" },
   appointments: [
     "Canada Research Chair in Technology and Social Change (SSHRC Tier 2), University of Waterloo",
     "Associate Professor, School of Social, Political and Historical Research and School of Critical and Creative Humanities, University of Waterloo",
@@ -31,13 +31,12 @@ SITE.biography = {
     "Founder and Director, [U&AI Lab](https://uai-lab.github.io/)",
     "Co-Director, TRuST Network"
   ],
+  editorialTitle: "Editorial and board roles",
   editorial: [
     "Editor, *electronic book review*",
     "Editor, *the digital review*",
-    "Board of Directors, Electronic Literature Organization",
-    "Board of Directors, *MediaTropes*"
+    "Board of Directors, Electronic Literature Organization"
   ],
-  interests: ["Critical AI studies", "Media studies", "Science and technology studies", "Critical design", "Research-creation", "Interactive storytelling"],
 
   teaching: {
     statement: [
