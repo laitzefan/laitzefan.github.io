@@ -25,7 +25,6 @@ SITE.site = {
   mediaNote: "For inquiries, including speaking and media requests, email",
   headshot: "assets/img/lai-tze-fan-headshot.jpg",
   headshotAlt: "Portrait of Lai-Tze Fan",
-  photoCredit: "Photo: Eivind Senneset, University of Bergen",
   /* Project ids from research.js to show on the home page. */
   featuredProjects: ["unseen-hands", "critical-making-critical-design", "entwine", "decameron-collective"],
   labUrl: "https://uai-lab.github.io/",
