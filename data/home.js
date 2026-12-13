@@ -30,10 +30,10 @@ SITE.site = {
   featuredProjects: ["unseen-hands", "critical-making-critical-design", "entwine", "decameron-collective"],
   labUrl: "https://uai-lab.github.io/",
   labBlurb: "Dr. Fan founded and directs the U&AI Lab (pronounced “you and AI”) at the University of Waterloo, which uncovers the biases and harms built into AI software, data, and hardware.",
-  /* Footer links. Fill in the LinkedIn and Google Scholar addresses to show them. */
+  /* Footer links. A link with an empty url is hidden. */
   links: [
-    { label: "LinkedIn", url: "" },
-    { label: "Google Scholar", url: "" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/lai-tze-fan-20675828b/" },
+    { label: "Google Scholar", url: "https://scholar.google.com/citations?user=a15bzcIAAAAJ&hl=en" },
     { label: "ORCID", url: "https://orcid.org/0000-0001-7271-2160" },
     { label: "TRuST Network", url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/" },
     { label: "University of Waterloo profile: Sociology and Legal Studies", url: "https://uwaterloo.ca/sociology-and-legal-studies/profiles/lai-tze-fan" },
