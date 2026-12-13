@@ -281,9 +281,9 @@
           ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
           ${pron ? `<p class="pronounce">${pron}${P.text ? ` <span class="pron-say">${esc(P.text)}</span>` : ""}</p>` : ""}
           ${contact}
-          ${list(B.appointments).length ? `<h2 class="appt-head">Appointments</h2><ul class="appt-list">${B.appointments.map((a) => `<li>${rich(a.title)}${a.place ? `<span class="appt-place">${rich(a.place)}</span>` : ""}</li>`).join("")}</ul>` : ""}
         </div>
-        <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div></div>
+        <div><h2 class="visually-hidden">About ${esc(S.name)}</h2><div class="prose">${paras(B.bio)}</div>
+          ${list(B.appointments).length ? `<div class="appt-below"><h2 class="appt-head">Appointments</h2><ul class="appt-list">${B.appointments.map((a) => `<li>${rich(a.title)}${a.place ? `<span class="appt-place">${rich(a.place)}</span>` : ""}</li>`).join("")}</ul></div>` : ""}</div>
       </div></section>` +
       (list(T.statement).length || list(T.courses).length ? split("teaching", "Teaching and training", `<div class="prose">${paras(T.statement)}</div>
         ${list(T.courses).length ? `<h3>${esc(T.coursesTitle || "Recent courses")}</h3><ul class="plain-list">${T.courses.map((c) => `<li><p>${rich(c.title)}</p>${c.detail ? `<p class="sub">${rich(c.detail)}</p>` : ""}</li>`).join("")}</ul>` : ""}

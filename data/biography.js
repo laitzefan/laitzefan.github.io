@@ -24,9 +24,9 @@ SITE.biography = {
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
   pronunciation: { text: "“Ly Chee”", audio: "assets/audio/lai-tze-fan-name.mp3", url: "https://www.name-coach.com/lai-tze-fan" },
-  /* Appointments in the left column: title on the first line, place on a smaller second line. */
+  /* Appointments under the bio: title on the first line, place on a smaller second line. */
   appointments: [
-    { title: "Canada Research Chair (Tier 2)", place: "Technology and Social Change, University of Waterloo" },
+    { title: "Canada Research Chair", place: "Technology and Social Change, University of Waterloo" },
     { title: "Associate Professor", place: "Social, Political and Historical Research; Critical and Creative Humanities, University of Waterloo" },
     { title: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen" },
     { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
@@ -52,7 +52,7 @@ SITE.biography = {
 
   /* Bios for event organizers and media (one "…" item per paragraph). The Biography page links to them
      as a PDF (biosPdf). After you change a bio here, make the PDF again so the two match. */
-  biosNote: "For event programs, introductions, and media. The bios are a guide, and you may edit them as needed. The photos may be cropped or made grayscale as needed.",
+  biosNote: "For event programs, introductions, and media. The bios are a guide and you may edit them as needed. The photos may be cropped or made grayscale as needed.",
   /* The photo package: each photo shows with a download link. Put the files in assets/img/. */
   photos: [
     { src: "assets/img/lai-tze-fan-headshot.jpg", alt: "Lai-Tze Fan in a black dress, seated against a green curtain" },
