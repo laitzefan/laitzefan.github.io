@@ -22,6 +22,8 @@ SITE.biography = {
     "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), Waterloo’s Arts Award for Excellence in Research (2023), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015)."
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
+  /* The photo beside the bio on this page (the home page uses the headshot in home.js). */
+  portrait: { src: "assets/img/lai-tze-fan-autumn.jpg", alt: "Lai-Tze Fan in a red blouse in front of autumn trees" },
   pronunciation: { text: "“Ly Chee”", audio: "assets/audio/lai-tze-fan-name.mp3", url: "https://www.name-coach.com/lai-tze-fan" },
   /* Appointments under the bio: title on the first line, place on a smaller second line. */
   appointments: [
@@ -34,9 +36,9 @@ SITE.biography = {
 
   teaching: {
     statement: [
-      "Dr. Fan teaches undergraduate and graduate courses at the University of Waterloo, Canada, where she is cross-appointed in the School of Social, Political and Historical Research and the School of Critical and Creative Humanities. Her courses draw students from across the Arts, Engineering, Computer Science, and other faculties, on subjects such as AI and society, technology and inequality, gender and technology, digital cultures, critical design methods, and AI and diplomacy. She has also taught at Lingnan University, Hong Kong, and the University of Mainz, Germany.",
+      "Dr. Fan teaches undergraduate and graduate courses at the University of Waterloo, Canada, where she is cross-appointed in the School of Social, Political and Historical Research and the School of Critical and Creative Humanities. Her teaching draws on her research in science and technology studies, critical AI, and technological design, and it emphasizes interdisciplinary research and qualitative methods for students from across the Arts, Engineering, Computer Science, and other faculties. She has also taught at Lingnan University, Hong Kong, and the University of Mainz, Germany.",
       "Through the U&AI Lab and her funded research projects, Dr. Fan has trained more than 35 undergraduate and graduate research assistants and postdoctoral fellows. She maintains weekly Lab meetings, grant-writing workshops, co-authorship opportunities, and collaborative projects, preparing trainees in research skills that are transferable across sectors. Her former trainees now work as professors, postdoctoral fellows, and professionals in technology, policy, law, and communications, and she continues to mentor early career scholars.",
-      "Dr. Fan develops teaching materials and guides, found on the [Resources page](resources.html#teaching)."
+      "Dr. Fan develops cutting-edge teaching materials and guides, found on the [Resources page](resources.html#teaching)."
     ],
     coursesTitle: "Recent courses at the University of Waterloo",
     courses: [

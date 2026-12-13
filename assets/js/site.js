@@ -278,7 +278,7 @@
     return head("Biography") +
       `<section class="wrap"><div class="split">
         <div>
-          ${S.headshot ? `<div class="portrait"><img src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
+          ${(B.portrait || {}).src || S.headshot ? `<div class="portrait"><img src="${esc((B.portrait || {}).src || S.headshot)}" alt="${esc((B.portrait || {}).alt || S.headshotAlt || "Portrait of " + S.name)}"></div>` : ""}
           ${pron ? `<p class="pronounce">${pron}${P.text ? ` <span class="pron-say">${esc(P.text)}</span>` : ""}</p>` : ""}
           ${contact}
         </div>
