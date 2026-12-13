@@ -456,3 +456,6 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-variation-settings: "
 .facts .fact-list li { margin: 0 0 0.4rem; padding-left: 0.15rem; }
 .facts .fact-list li::marker { color: var(--grey); }
 .bio-contact { margin: 1rem 0 0; font-size: 0.95rem; }
+
+/* Biography: compact links to the bios PDF and the headshot. */
+.bio-downloads { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0.75rem; }

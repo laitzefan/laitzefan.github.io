@@ -279,7 +279,6 @@
       ? `<button type="button" class="pron-pill" data-audio="${esc(P.audio)}">${speaker}Pronunciation<span class="visually-hidden">: play how to say ${esc(S.name)}</span></button>`
       : P.url ? `<a class="pron-pill" href="${esc(P.url)}" target="_blank" rel="noopener">${speaker}Pronunciation<span class="visually-hidden"> of ${esc(S.name)} (opens in a new tab)</span></a>` : "";
     const contact = S.email ? `<p class="bio-contact">${esc(S.mediaNote || "For inquiries, email")} ${mail}.</p>` : "";
-    const bios = list(B.bios);
     return head("Biography") +
       `<section class="wrap"><div class="split">
         <div>
@@ -294,15 +293,11 @@
         ${list(T.courses).length ? `<h3>${esc(T.coursesTitle || "Recent courses")}</h3><ul class="plain-list">${T.courses.map((c) => `<li><p>${rich(c.title)}</p>${c.detail ? `<p class="sub">${rich(c.detail)}</p>` : ""}</li>`).join("")}</ul>` : ""}
         <p class="more-link">${arrow("cv.html#cv-courses-taught", "All courses taught (CV)")}</p>`) : "") +
       wide("bios", "Bios and headshot", `<p class="res-note">${rich(B.biosNote || "")}</p>
-        <div class="bios">${bios.map((b) => `<section class="bio-box" aria-labelledby="bio-${esc(b.words)}">
-          <h3 id="bio-${esc(b.words)}">${esc(b.words)}-word bio</h3>
-          ${list(b.text).length ? `<div class="prose bio-text" id="bio-text-${esc(b.words)}">${paras(b.text)}</div><p><button type="button" class="pill copy-btn" data-copy="bio-text-${esc(b.words)}">Copy the ${esc(b.words)}-word bio</button></p>` : `<p class="empty">Coming soon.</p>`}
-        </section>`).join("")}
-        ${S.headshot ? `<section class="bio-box" aria-labelledby="bio-headshot"><h3 id="bio-headshot">Headshot</h3>
-          <img class="bio-headshot" src="${esc(S.headshot)}" alt="${esc(S.headshotAlt || "Portrait of " + S.name)}">
-          <p><a class="pill" href="${esc(S.headshot)}" download>Download the headshot (JPEG)</a></p>
-          ${S.photoCredit ? `<p class="sub">${esc(S.photoCredit)}. Please include the credit when you use the photo.</p>` : ""}
-        </section>` : ""}</div>`);
+        <div class="bio-downloads">
+          ${B.biosPdf ? `<a class="pill" href="${esc(B.biosPdf)}" target="_blank" rel="noopener">Bios: 50, 100, 250, and 500 words (PDF)<span class="visually-hidden">, opens in a new tab</span></a>` : ""}
+          ${S.headshot ? `<a class="pill" href="${esc(S.headshot)}" download>Download the headshot (JPEG)</a>` : ""}
+        </div>
+        ${S.headshot && S.photoCredit ? `<p class="sub">${esc(S.photoCredit)}. Please include the credit when you use the photo.</p>` : ""}`);
   };
 
   pages.research = () => {

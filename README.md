@@ -13,7 +13,7 @@ It uses the same design, fonts, and approach as the [U&AI Lab website](https://u
 | File | What it controls |
 |---|---|
 | [`data/home.js`](data/home.js) | Home page (role, two-line summary, headshot, featured projects) and site-wide details: email, footer links (LinkedIn, Google Scholar, ORCID, TRuST, Waterloo profiles), land acknowledgement, last-updated date |
-| [`data/biography.js`](data/biography.js) | Biography page: bio, appointments, editorial roles, teaching, and the 50-, 100-, 250-, and 500-word bios |
+| [`data/biography.js`](data/biography.js) | Biography page: bio, appointments, editorial roles, teaching, and the 50-, 100-, 250-, and 500-word bios. The page links to the bios as a PDF, `assets/docs/lai-tze-fan-bios.pdf`, so remake the PDF whenever you change a bio. |
 | [`data/research.js`](data/research.js) | Research page sections and every project (each gets its own page) |
 | [`data/cv.js`](data/cv.js) | The CV, written in Markdown (see below) |
 | [`data/resources.js`](data/resources.js) | Resources: tools, teaching materials, and guides |
