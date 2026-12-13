@@ -1,6 +1,8 @@
 /* Generated placeholder artwork.
    makeArt(seed, palette) returns an abstract SVG built from the seed text, so each project or
-   news item gets its own consistent image until you add a real photo. Decorative only. */
+   news item gets its own consistent image until you add a real photo. Decorative only.
+   The shapes and colours match the U&AI Lab site; this site adds a thick ink outline to every
+   shape (white when the background is black) so the two sites are related but distinct. */
 window.makeArt = function (seed, pal) {
   "use strict";
   let h = 2166136261;
@@ -22,5 +24,6 @@ window.makeArt = function (seed, pal) {
     case 4: g = `<path d="M0 ${200 - n * 20}L400 ${60 + n * 20}V300H0z" fill="${A}"/><rect x="${70 + n * 40}" y="40" width="70" height="220" fill="${B}"/>`; break;
     default: for (let i = 0; i < 5; i++) g += `<path d="M${-40 + i * 90} 300a${60 + n * 10} ${60 + n * 10} 0 0 1 ${120 + n * 20} 0z" fill="${i % 2 ? B : A}"/>`; g += `<rect x="0" y="0" width="400" height="${90 + n * 20}" fill="${A}"/>`;
   }
-  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="${bg}"/>${g}</svg>`;
+  const ink = bg === "#000000" ? "#f2f2f2" : "#000000";
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="${bg}"/><g stroke="${ink}" stroke-width="6">${g}</g></svg>`;
 };
