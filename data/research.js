@@ -399,7 +399,7 @@ SITE.projects = [
       "This project is on hold indefinitely, but the theme is incorporated into my graduate courses, including “Critical Media Infrastructures,” as a research and design assignment."
     ],
     outputs: [
-      "Video game: Fan, Lai-Tze. [In your Phone, In their Air](https://laitzefan.itch.io/in-our-phone-in-their-air.). 2017.",
+      "Video game: Fan, Lai-Tze. [*In your Phone, In their Air*](https://laitzefan.itch.io/in-our-phone-in-their-air). 2017.",
       "Conference presentation: Fan, Lai-Tze. “Towards a Digital Materiality: Embodied Narratives and Affect.” Panel: “Translation Palindromes: Embodied Narrative as Electronic Literature.” 2017 Meeting of the Electronic Literature Organization. Fernando Pessoa University, Porto, Portugal. 21 July 2017."
     ],
     links: []
