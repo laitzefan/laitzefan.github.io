@@ -97,7 +97,7 @@ SITE.projects = [
   {
     id: "entwine",
     group: "edited-books",
-    title: "*EnTwine: A Critical and Creative Companion to Teaching with Twine*",
+    title: "*EnTwine: Critical and Creative Teaching with Twine*",
     years: "2021–2026",
     type: "Edited book",
     collaborators: "Emily Christina Murphy",

@@ -123,7 +123,7 @@ Total funding as Principal Investigator: $1,571,734 CAD
 
 ### Edited Books
 
-- [2] *EnTwine: A Critical and Creative Companion to Teaching with Twine*, edited by Emily Christina Murphy and Lai-Tze Fan. Amherst College Press and Fulcrum Press (open-access). November 2026. https://www.fulcrum.org/concern/monographs/gh93h2880
+- [2] *EnTwine: Critical and Creative Teaching with Twine*, edited by Emily Christina Murphy and Lai-Tze Fan. Amherst College Press and Fulcrum Press (open-access). November 2026. https://www.fulcrum.org/concern/monographs/gh93h2880
 - [1] *Post-Digital: Dialogues and Debates from* electronic book review *volume* 2, edited by Joseph Tabbi and co-edited by Jan Baetens, R.M. Berry, David Ciccoricco, Lai-Tze Fan, Davin Heckman, Robert Cashin Ryan, Laura Shackelford, and Brooks Sterritt. Bloomsbury Academic, 2020.
 
 ### Edited Special Issues of Refereed Journals

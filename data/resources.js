@@ -20,7 +20,7 @@ SITE.resources = {
   ],
   teaching: [
     { title: "Responsible Consultant-in-Training Notebook", type: "Training notebook", year: "2026", description: "By Dr. Lai-Tze Fan and Dr. Jin Sol Kim. A fill-in notebook that guides consultants-in-training through diagnosing a client’s problem, mapping power, making defensible and ethical recommendations, and reflecting on the results. Hosted by the U&AI Lab.", url: "https://uai-lab.github.io/assets/docs/fan-kim-responsible-consultant-in-training-notebook.pdf", license: "" },
-    { title: "*EnTwine* teaching resources", type: "Repository", year: "2026", description: "Open materials for teaching critical and creative storytelling with the digital storytelling platform Twine. They accompany the 2026 edited collection *EnTwine: A Critical and Creative Companion to Teaching with Twine*, co-edited with Emily Christina Murphy. [Read the book on the publisher’s site](https://www.fulcrum.org/concern/monographs/gh93h2880).", url: "https://entwine-collection.github.io/EnTwineCollectionResources/", license: "" }
+    { title: "*EnTwine* teaching resources", type: "Repository", year: "2026", description: "Open materials for teaching critical and creative storytelling with the digital storytelling platform Twine. They accompany the 2026 edited collection *EnTwine: Critical and Creative Teaching with Twine*, co-edited with Emily Christina Murphy. [Read the book on the publisher’s site](https://www.fulcrum.org/concern/monographs/gh93h2880).", url: "https://entwine-collection.github.io/EnTwineCollectionResources/", license: "" }
   ],
   writing: [
     /* This PDF is still on the old WordPress site. Copy it into assets/docs/ and change the url before that site closes. */
