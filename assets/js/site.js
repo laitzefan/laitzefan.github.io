@@ -123,10 +123,10 @@
   const split = (id, title, body) => `<section class="wrap"><div class="split"><h2 id="${id}">${esc(title)}</h2><div>${body}</div></div></section>`;
   const wide = (id, title, body, small) => `<section class="wrap wide-sec" aria-labelledby="${id}"><h2 id="${id}"${small ? ' class="small"' : ""}>${esc(title)}</h2>${body}</section>`;
 
-  /* brief: the home page shows only image, date, and title. */
+  /* brief: the home page leaves out the project summary. */
   const projectCard = (p, brief) => `
     <li class="card"><a href="${projectHref(p)}">
-      <div class="img">${visual(p.image, p.id)}${p.type && brief !== true ? `<span class="tag">${esc(p.type)}</span>` : ""}</div>
+      <div class="img">${visual(p.image, p.id)}${p.type ? `<span class="tag">${esc(p.type)}</span>` : ""}</div>
       ${p.years ? `<p class="when">${esc(p.years)}</p>` : ""}
       <h3 class="t">${emph(p.title)}</h3>
       ${p.summary && brief !== true ? `<p class="sub">${esc(unlink(p.summary))}</p>` : ""}
@@ -240,7 +240,7 @@
     </section>
     ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
       <h2 class="sec-title" id="s-events">Upcoming events</h2>
-      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n, true)).join("")}</ul>
+      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n)).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
     </section>` : ""}
     ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
