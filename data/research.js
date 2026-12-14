@@ -513,9 +513,7 @@ SITE.projects = [
       "This issue on fills a global gap on using online platforms to represent theory in practice. Fan recognized that artists and research-creation scholars often have their work disseminated without the opportunity to discuss the workflows, inspirations, and reflections—except through separate forms of static, print-based scholarly publishing that risk isolating a work from its creative contexts and impacts. In response, she curated and edited the issue on the topic of research-creation production processes, so that artist-researchers could exhibit and write about their works in *tdr*, scholars could write about artist-researcher methodologies in *ebr*, and scholars and artist-researchers could explore digital outreach on production practices in both issues. These innovative contributions offered an online platform to represent and expand current approaches to theory in practice, establishing Canadian-led research-creation as an effective, recognized methodology on an international scale.",
       "Fan (as PI) received a SSHRC Connection Grant (ranked first in the national competition) to provide training for the eight highly qualified personnel (HQP, or, research assistants) at Waterloo. Over all, she led a team of sixteen people. Along with Will Luers, she provided HQP with hands-on training about the workflows and practices of professional digital publishing. Independently, Fan provided all of the HQP training on website creation through HTML5 and CSS languages, foundational methods in curating digital art, digital project management and archival, and data-driven social media marketing and outreach."
     ],
-    outputs: [
-      "Journal article: Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. [“How to Design Games that Promote Racial Equity.”](https://electronicbookreview.com/essay/games-racial-equity/) *electronic book review*. Special issue: “Critical Making, Critical Design.” 12 September 2021."
-    ],
+    outputs: [],
     links: [{ label: "*electronic book review* issue", url: "https://electronicbookreview.com/gathering/critical-making-critical-design/" }, { label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }]
   },
   {
@@ -582,7 +580,6 @@ SITE.projects = [
       "Research group: Founder and Leader, Intermediality Working Group, York and Toronto Metropolitan Universities. 2012–2015.",
       "Keynote: Fan, Lai-Tze. “The Intermedial: Residual Materiality between Book and Screen.” Book and Media Program Speaker Series. St. Michael’s College, University of Toronto, Canada. 28 Feb 2019.",
       "Journal article: Fan, Lai-Tze. “Material Matters in Digital Representation: *Tree of Codes* as a Literature of Disembodiment.” *Mosaic: An Interdisciplinary Critical Journal* vol. 51, no. 1, 2018, pp. 37-53.",
-      "Journal article: Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5-19. Special Issue: “Writing Digital: Practice, Performance, Theory.”",
       "Conference presentation: Fan, Lai-Tze. “‘As if’ it’s the Real Thing: Dematerialization and Difference on the Intermedial Screen.” International Society for Intermedial Studies. University of Montréal, Canada. 18 May 2017.",
       "Lecture: Fan, Lai-Tze. “Reading in Between Media: The Intermedial--an Alternative Approach to Media History and Media Interactions.” Memorial University, Canada. 25 January 2017.",
       "Guest seminar: Fan, Lai-Tze. “Media, Form, and Intermediality: A Spotlight on Jonathan Safran Foer.” York University, Canada. February 2015."
