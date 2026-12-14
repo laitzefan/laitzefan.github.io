@@ -32,46 +32,45 @@ SITE.researchGroups = [
 
 /*
   The Research page, top to bottom:
-  1. researchAreas: what Dr. Fan studies. The first four match the U&AI Lab’s case studies.
-     "projects" is a short line of links: to a project here, write [Title](project.html?id=its-id).
-     Link only to pages on this site: visitors are not expected to go to the U&AI Lab site.
-  2. researchLabs and researchAffiliations: where the work happens.
-  3. The project cards (SITE.projects below). Each project lists its research areas in "areas",
-     and researchTypes groups the CV sections into the “Type” filter buttons.
-  4. researchEngagement: policy and public engagement, international roles first.
+  1. researchAreas: Dr. Fan’s areas of inquiry. "note" marks an area that is also a U&AI Lab case study.
+     Clicking an area shows its projects.
+  2. The project cards (SITE.projects below). The first 12 show, then a “Show all” button.
+     Each project lists its areas in "areas", and researchTypes groups the CV sections into the “Type” filter.
+  3. researchLabs and researchAffiliations: leadership and affiliations.
+  4. researchEngagement: knowledge mobilization and impact.
   The small red label above each section is its "eyebrow".
+  Link only to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
-  areas: { title: "Research areas", eyebrow: "What she studies", intro: "Through the U&AI Lab, Dr. Fan’s research on AI follows four case studies." },
-  labs: { title: "Labs, centres, and networks", eyebrow: "Where the work happens" },
-  projects: { title: "Projects", eyebrow: "What she has made" },
-  engagement: { title: "Policy and public engagement", eyebrow: "Who it reaches" }
+  areas: { title: "Research areas", eyebrow: "Areas of inquiry" },
+  projects: { title: "Projects", eyebrow: "Research outputs", show: 12 },
+  labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" },
+  engagement: { title: "Policy, partners, and the public", eyebrow: "Knowledge mobilization and impact" }
 };
 
 SITE.researchAreas = [
-  { id: "unseen-labour", label: "Case study 1", title: "Unseen Labour", subtitle: "AI assistants and large language models",
-    text: "How AI assistants are designed to perform gendered, subservient labour, from the typewriter to Alexa, and what generative AI changes for writing and creativity.",
-    projects: "[*Unseen Hands*](project.html?id=unseen-hands), [AI, Writing, and Creativity](project.html?id=ai-writing-creativity)" },
-  { id: "unseen-faces", label: "Case study 2", title: "Unseen Faces", subtitle: "AI facial recognition, data, and biases",
-    text: "How facial recognition systems trained on data that lacks racial diversity can produce discrimination, and how companies describe the ethics of their own AI.",
-    projects: "[Interdisciplinary Approaches toward Responsible Facial Recognition AI](project.html?id=responsible-frt)" },
-  { id: "unseen-matters", label: "Case study 3", title: "Unseen Matters", subtitle: "AI hardware and the environment",
-    text: "The natural resources, computing practices, and labour behind AI hardware, and the planned obsolescence that hides them from users.",
-    projects: "[*Hands in the Stack*](project.html?id=hands-in-the-stack), [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), [Open (Re)source](project.html?id=open-resource)" },
-  { id: "making-ai-visible", label: "Case study 4", title: "Making AI Visible", subtitle: "Responsible AI and public trust",
-    text: "Workshops, games, tools, and policy advice that build critical AI literacy and informed public trust among students, educators, policymakers, and the public.",
-    projects: "[the TRuST Network](research.html#labs), [AI Literacy and Public Education](project.html?id=ai-literacy), [*Find Yourself*](project.html?id=find-yourself)" },
-  { id: "storytelling", label: "Beyond the Lab", title: "Digital storytelling, publishing, and pedagogy", wide: true,
-    text: "Electronic literature, open-access scholarly publishing, and critical and creative teaching with digital tools, through *electronic book review*, *the digital review*, the Electronic Literature Organization, and the Center for Digital Narrative.",
-    projects: "[“Critical Making, Critical Design”](project.html?id=critical-making-critical-design), [*EnTwine*](project.html?id=entwine), [*Post-Digital*](project.html?id=post-digital), [“Dial”](project.html?id=dial), [The Decameron Collective](project.html?id=decameron-collective)" }
+  { id: "labour", note: "U&AI Lab case study 1", title: "Labour and the design of AI assistants",
+    text: "How AI assistants are designed around gendered, hierarchical models of labour, and what generative AI changes for writing and creativity." },
+  { id: "data-bias", note: "U&AI Lab case study 2", title: "Data, bias, and facial recognition",
+    text: "How facial recognition systems trained on unrepresentative data produce discrimination, and how companies describe the ethics of their own AI." },
+  { id: "infrastructure", note: "U&AI Lab case study 3", title: "Media infrastructure and the environment",
+    text: "The natural resources, labour, and planned obsolescence behind computing hardware." },
+  { id: "public-trust", note: "U&AI Lab case study 4", title: "Public trust and AI literacy",
+    text: "Informed public trust in science and technology, and critical AI literacy for students, educators, policymakers, and the public." },
+  { id: "storytelling", title: "Digital storytelling and electronic literature",
+    text: "Electronic literature, generative poetry, games, and collaborative and interactive storytelling." },
+  { id: "publishing-pedagogy", title: "Digital publishing and pedagogy",
+    text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
 ];
 
 /* What Dr. Fan leads: a paragraph each. */
 SITE.researchLabs = [
   { title: "U&AI Lab", role: "Founder and Director, since 2022",
-    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Its four case studies are listed under Research areas."],
+    short: "Responsible AI design, AI literacy, and AI governance and policy.",
+    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of the research areas above are its case studies."],
     url: "https://uai-lab.github.io/", linkText: "Visit the U&AI Lab" },
   { title: "TRuST Scholarly Network", role: "Co-Director, with Nobel Laureate Donna Strickland, since 2025",
+    short: "Informed public trust in science, technology, and health.",
     text: ["New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
       "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026). Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), and she has co-written articles on trust in science and on AI, misinformation, and trust."],
     url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST" }
@@ -96,17 +95,44 @@ SITE.researchTypes = [
   { id: "creation", title: "Research-creation", groups: ["electronic-literature", "research-creation"] }
 ];
 
+/* Knowledge mobilization and impact: figures first, then who the work reaches. */
 SITE.researchEngagement = {
+  figures: [
+    { value: "150+", label: "talks, including 11 keynotes and plenaries" },
+    { value: "20+", label: "media stories and interviews" },
+    { value: "35+", label: "research trainees" },
+    { value: "24", label: "research-creation works" }
+  ],
   columns: [
-    { title: "International", items: [
+    { title: "International policy", items: [
       "AI consultant, International Science Council, and member of its Global Roster of Experts",
       "Consultant, United Nations Development Programme, for its Strategic Plan (2026–2029)",
       "AI consultant, UN Environment Programme and International Science Council report"
     ] },
-    { title: "In Canada", items: [
+    { title: "Policy in Canada", items: [
       "Delegate, Science Meets Parliament (2024), consulting Members of Parliament on AI governance",
       "Advisory group, AI Early Warning System working group, Public Health Agency of Canada",
-      "Doctoral Research Supervisor, Digital Policy Hub, Centre for International Governance Innovation"
+      "Doctoral Research Supervisor, Digital Policy Hub, Centre for International Governance Innovation",
+      "Panelist on responsible AI and trust, AI & Freshwater Forum, Canada Water Agency (2026)"
+    ] },
+    { title: "Partners and organizations", items: [
+      "Google, through the Future of Work Institute",
+      "Communitech Hub, with responsible AI workshops for co-operative education students in its AI@Work program",
+      "Canadian Association of Science Centres",
+      "Royal Canadian Institute for Science and the Gairdner Foundation",
+      "Canadian International Council, at the Couchiching Conference",
+      "Perimeter Institute and the Balsillie School of International Affairs, with the TRuST Network",
+      "Ontario Council of University Libraries",
+      "The GLOCAL Foundation of Canada",
+      "Breathing Games, an international non-profit for respiratory health"
+    ] },
+    { title: "Youth and the public", items: [
+      "AI workshops for 250 students at Sunnyside Middle School, Kitchener, leading to a public exhibition and a co-authored article",
+      "Canadian Youth STEM Conference",
+      "Youth Tech Labs Demo Day, Waterloo Region Museum",
+      "Communihacks, a student-led non-profit in Waterloo Region",
+      "Public debates and lectures, such as the Inaugural Groarke Debate at Trent University and the TRuST Network’s public lecture series",
+      "Radio, print, and online media, including *The Globe and Mail* and CBC"
     ] }
   ],
   links: [
@@ -119,7 +145,7 @@ SITE.projects = [
   {
     id: "uai-lab",
     group: "research-projects",
-    areas: ["unseen-labour", "unseen-faces", "unseen-matters", "making-ai-visible"],
+    areas: ["labour", "data-bias", "infrastructure", "public-trust"],
     title: "The U&AI Lab",
     years: "2023–present",
     type: "Research lab",
@@ -142,7 +168,7 @@ SITE.projects = [
   {
     id: "hands-in-the-stack",
     group: "research-creation",
-    areas: ["unseen-matters"],
+    areas: ["infrastructure"],
     title: "*Hands in the Stack*",
     years: "2024–present",
     type: "VR game",
@@ -158,7 +184,7 @@ SITE.projects = [
   {
     id: "responsible-frt",
     group: "research-projects",
-    areas: ["unseen-faces"],
+    areas: ["data-bias"],
     title: "Interdisciplinary Approaches toward Responsible Facial Recognition AI",
     years: "2025–present",
     type: "SSHRC Insight Grant",
@@ -176,7 +202,7 @@ SITE.projects = [
   {
     id: "ai-writing-creativity",
     group: "research-projects",
-    areas: ["unseen-labour"],
+    areas: ["labour"],
     title: "AI, Writing, and Creativity",
     years: "2019–present",
     type: "Research project",
@@ -191,7 +217,7 @@ SITE.projects = [
   {
     id: "ai-literacy",
     group: "research-projects",
-    areas: ["making-ai-visible"],
+    areas: ["public-trust"],
     title: "AI Literacy and Public Education",
     years: "2023–present",
     type: "Public education project",
@@ -208,7 +234,7 @@ SITE.projects = [
   {
     id: "value-of-narratives",
     group: "research-projects",
-    areas: ["storytelling"],
+    areas: ["publishing-pedagogy"],
     title: "The Value of Narratives in a Reflexive Digital Humanities",
     years: "2015–2018",
     type: "Research project",
@@ -232,7 +258,7 @@ SITE.projects = [
   {
     id: "digital-making-practice",
     group: "research-projects",
-    areas: ["storytelling"],
+    areas: ["publishing-pedagogy"],
     title: "Digital Making & Practice",
     years: "2018",
     type: "Pedagogy project",
@@ -252,7 +278,7 @@ SITE.projects = [
   {
     id: "entwine",
     group: "edited-books",
-    areas: ["storytelling"],
+    areas: ["publishing-pedagogy"],
     title: "*EnTwine: Critical and Creative Teaching with Twine*",
     years: "2021–2026",
     type: "Edited book",
@@ -272,7 +298,7 @@ SITE.projects = [
   {
     id: "post-digital",
     group: "edited-books",
-    areas: ["storytelling"],
+    areas: ["publishing-pedagogy"],
     title: "*Post-Digital: Dialogues and Debates from* electronic book review",
     years: "2020",
     type: "Edited book",
@@ -295,7 +321,7 @@ SITE.projects = [
   {
     id: "critical-making-critical-design",
     group: "special-issues",
-    areas: ["storytelling"],
+    areas: ["publishing-pedagogy"],
     title: "“Critical Making, Critical Design”",
     years: "2021",
     type: "Double journal issue",
@@ -356,7 +382,7 @@ SITE.projects = [
   {
     id: "unseen-hands",
     group: "works-in-progress",
-    areas: ["unseen-labour"],
+    areas: ["labour"],
     title: "*Unseen Hands*",
     years: "2019–present",
     type: "Monograph in development",
@@ -430,7 +456,7 @@ SITE.projects = [
   {
     id: "find-yourself",
     group: "research-creation",
-    areas: ["making-ai-visible"],
+    areas: ["public-trust"],
     title: "*Find Yourself*",
     years: "2021–2023",
     type: "VR application",
@@ -475,7 +501,7 @@ SITE.projects = [
   {
     id: "e-waste-peep-show",
     group: "research-creation",
-    areas: ["unseen-matters"],
+    areas: ["infrastructure"],
     title: "*e-Waste Peep Show*",
     years: "2018–2020",
     type: "Research-creation installation",
@@ -553,7 +579,7 @@ SITE.projects = [
   {
     id: "open-resource",
     group: "research-creation",
-    areas: ["unseen-matters"],
+    areas: ["infrastructure"],
     title: "Open (Re)source",
     years: "2016",
     type: "Research-creation game",

@@ -519,3 +519,36 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media print { .filters { display: none; } }
 
 .project-grid > .card[hidden] { display: none; }
+
+/* Research page, compact layout: areas list, leadership list, toggles, “Show all”, area note, and figures. */
+.res-sec.compact-sec > h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); }
+.area-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; }
+.area-list li { border-top: 1px solid var(--rule); padding: 0.8rem 0 1rem; }
+.area-list .area-label { min-height: 0.9rem; margin-bottom: 0.3rem; }
+.area-list h3 { font-size: 1.2rem; line-height: 1.15; margin-bottom: 0.25rem; }
+.area-list h3 a:hover, .area-list h3 a:focus-visible { text-decoration: underline; text-underline-offset: 0.15em; }
+.area-list p { margin: 0; font-size: 0.92rem; line-height: 1.4; color: var(--grey); }
+.area-list p.area-label { font-size: 0.72rem; }
+.lead-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.lead-list li { border-top: 1px solid var(--rule); padding: 0.8rem 0; }
+.lead-list h3 { font-size: 1.3rem; margin-bottom: 0.2rem; }
+.lead-list .area-label { margin-bottom: 0.35rem; }
+.lead-list p { margin: 0 0 0.4rem; line-height: 1.45; }
+.more-details { margin-top: 0.4rem; }
+.more-details summary { cursor: pointer; font-weight: 600; }
+.more-details[open] summary { margin-bottom: 0.6rem; }
+.more-details p { color: var(--ink); }
+.aff-details { margin-top: 1.25rem; }
+.show-all-row { margin-top: 2rem; text-align: center; }
+.show-all-row[hidden] { display: none; }
+.area-note { border-left: 3px solid var(--red); padding: 0.15rem 0 0.15rem 0.9rem; margin: 0.25rem 0 1.5rem; max-width: 46rem; color: var(--grey); line-height: 1.45; }
+.area-note[hidden] { display: none; }
+.area-note span { display: block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.area-note b { font-family: var(--display); font-size: 1.15rem; color: var(--ink); display: block; }
+.figures { list-style: none; padding: 0; margin: 0 0 2.25rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem 2rem; }
+.figures li { border-top: 2px solid var(--ink); padding-top: 0.6rem; }
+.figures strong { display: block; font-family: var(--display); font-size: clamp(2rem, 4vw, 3rem); line-height: 1; }
+.figures span { display: block; margin-top: 0.35rem; color: var(--grey); line-height: 1.35; }
+.eng-grid { row-gap: 2.25rem; }
+@media (max-width: 64rem) { .area-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .area-list, .lead-list { grid-template-columns: minmax(0, 1fr); } }
