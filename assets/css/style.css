@@ -68,7 +68,6 @@ main:focus { outline: none; }
 /* ---------- Header ---------- */
 
 .hd { position: sticky; top: 0; z-index: 30; background: var(--paper); }
-.hd-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.9rem; }
 .hd-left { display: flex; align-items: center; gap: 0.4rem; }
 .pill {
   font: inherit; font-weight: 600; font-size: 1rem; cursor: pointer;
@@ -575,17 +574,35 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .pub-part { font-size: 0.9rem; color: var(--grey); margin-top: 0.3rem !important; }
 .pub-outro { margin-top: 1.25rem; }
 
-/* On every screen size, the full menu shows at the top of the page. After scrolling down, it folds into
-   a three-line (burger) button beside the search icon, which opens it as a list. */
+/* Header: one bar. At the top of the page: search and name on the first line, the tabs on the second.
+   Scrolled down (.scrolled): the name and search shrink to the tabs' size and share one row with them.
+   When the tabs cannot fit on one row (.collapsed), they all fold into the three-line (burger) button. */
+.hd { border-bottom: 1px solid var(--ink); }
+.hd-bar { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.5rem; padding-block: 0.9rem; transition: padding 0.25s ease; }
+.hd-bar .hd-left { order: 1; flex: 0 0 auto; gap: 0.25rem; }
+.hd-bar .logo { order: 2; margin-left: auto; flex: 0 0 auto; transition: font-size 0.25s ease; }
+.hd-bar .quick { order: 3; flex: 0 0 100%; min-width: 0; display: flex; flex-wrap: nowrap; gap: 1.5rem; overflow: hidden; white-space: nowrap; padding: 0.9rem 0 0; border: 0; }
+.hd-bar .quick a { flex: 0 0 auto; }
+.search-link svg { transition: width 0.25s ease, height 0.25s ease; }
+
+.scrolled .hd-bar { flex-wrap: nowrap; padding-block: 0.35rem; }
+.scrolled .hd-bar .quick { order: 2; flex: 1 1 auto; padding: 0; }
+.scrolled .hd-bar .logo { order: 3; margin-left: 0; font-size: 1.25rem; }
+.scrolled .search-link, .scrolled .burger { width: 2.25rem; height: 2.25rem; }
+.scrolled .search-link svg { width: 1.05rem; height: 1.05rem; }
+.scrolled .burger svg { width: 1.15rem; height: 1.15rem; }
+.scrolled .hd-bar .quick + .logo { margin-left: auto; }
+
 .burger { display: none; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-left: -0.7rem; padding: 0; background: none; border: 0; border-radius: 999px; color: var(--ink); cursor: pointer; }
 .burger:hover { background: var(--pale); }
 .burger svg { width: 1.4rem; height: 1.4rem; }
 .burger .b-close, .burger[aria-expanded="true"] .b-open { display: none; }
 .burger[aria-expanded="true"] .b-close { display: inline; }
-.scrolled .burger { display: inline-flex; }
-.scrolled .burger + .search-link { margin-left: 0; }
-.scrolled .hd-row { border-bottom: 1px solid var(--ink); }
-.scrolled .quick { display: none; }
-.scrolled .quick.open { display: flex; flex-direction: column; gap: 0; padding-block: 0.25rem 0.75rem; font-size: 1.2rem; }
-.scrolled .quick.open a { padding-block: 0.6rem; border-bottom: 1px solid var(--rule); }
-.scrolled .quick.open a:last-child { border-bottom: 0; }
+.collapsed .burger { display: inline-flex; }
+.collapsed .burger + .search-link { margin-left: 0; }
+.collapsed .hd-bar { flex-wrap: wrap; }
+.collapsed .hd-bar .quick { display: none; }
+.collapsed .hd-bar .logo { margin-left: auto; }
+.collapsed .hd-bar .quick.open { display: flex; order: 4; flex: 0 0 100%; flex-direction: column; gap: 0; overflow: visible; white-space: normal; padding: 0.5rem 0 0.25rem; font-size: 1.2rem; }
+.collapsed .hd-bar .quick.open a { padding-block: 0.6rem; border-top: 1px solid var(--rule); }
+@media (prefers-reduced-motion: reduce) { .hd-bar, .hd-bar .logo, .search-link svg { transition: none; } }

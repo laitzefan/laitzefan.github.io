@@ -509,21 +509,23 @@
   const logoHtml = esc(S.name);
   const labLink = S.labUrl ? `<a href="${esc(S.labUrl)}">U&amp;AI Lab<span aria-hidden="true"> ↗</span></a>` : "";
 
+  /* The header is one bar: the search button and the name, with the menu tabs on a second line at the top of
+     the page. After scrolling down, the name and search shrink to the size of the tabs and join them in one row.
+     Whenever the tabs cannot fit on one row, all of them fold into a three-line (burger) menu. */
   document.getElementById("site-header").innerHTML = `
-    <div class="wrap hd-row">
+    <div class="wrap hd-bar">
       <div class="hd-left">
         <button type="button" class="burger" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="b-open" d="M3 6.5h18M3 12h18M3 17.5h18" stroke="currentColor" stroke-width="1.8" fill="none"/><path class="b-close" d="M5.5 5.5l13 13M18.5 5.5l-13 13" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="visually-hidden">Menu</span></button>
         <a class="search-link" href="search.html"${page === "search" ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="1.8"/></svg><span class="visually-hidden">Search</span></a>
       </div>
+      <nav class="quick" id="main-nav" aria-label="Main">
+        ${NAV.map(([h, l, k]) => `<a href="${h}"${k === navKey ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${labLink}
+      </nav>
       <a class="logo" href="index.html">${logoHtml}</a>
-    </div>
-    <nav class="wrap quick" id="main-nav" aria-label="Main">
-      ${NAV.map(([h, l, k]) => `<a href="${h}"${k === navKey ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${labLink}
-    </nav>`;
+    </div>`;
 
-  /* The three-line (burger) button opens and closes the main menu after scrolling down. */
   (() => {
-    const btn = document.querySelector("#site-header .burger"), nav = document.getElementById("main-nav");
+    const head = document.getElementById("site-header"), btn = head.querySelector(".burger"), nav = document.getElementById("main-nav");
     if (!btn || !nav) return;
     const setOpen = (open, focusBtn) => {
       btn.setAttribute("aria-expanded", String(open));
@@ -533,19 +535,44 @@
     btn.addEventListener("click", () => { const open = btn.getAttribute("aria-expanded") !== "true"; setOpen(open); if (open) { const first = nav.querySelector("a"); if (first) first.focus(); } });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) setOpen(false, true); });
     nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
-    /* At the top of the page the full menu shows; after scrolling down it folds into the three lines.
-       Two thresholds stop the header flickering as it changes height. */
-    const head = document.getElementById("site-header");
+    document.addEventListener("click", (e) => { if (nav.classList.contains("open") && !head.contains(e.target)) setOpen(false); });
+
+    /* Fold the tabs into the burger only when they do not fit on one row: show them in a row, measure, decide. */
+    const fit = () => {
+      const wasOpen = nav.classList.contains("open");
+      head.classList.remove("collapsed");
+      nav.classList.remove("open");
+      /* While the name is still shrinking, count the room it will free up (its width scales with its font size). */
+      let room = nav.clientWidth;
+      if (head.classList.contains("scrolled")) {
+        const logo = head.querySelector(".logo"), now = parseFloat(getComputedStyle(logo).fontSize);
+        const end = parseFloat(getComputedStyle(document.documentElement).fontSize) * 1.25;
+        if (now > end) room += logo.getBoundingClientRect().width * (1 - end / now);
+      }
+      const tooWide = nav.scrollWidth > room + 1;
+      head.classList.toggle("collapsed", tooWide);
+      if (tooWide && wasOpen) nav.classList.add("open");
+      else if (wasOpen) btn.setAttribute("aria-expanded", "false");
+    };
+    let fitTimer = 0;
+    const queueFit = (ms) => { clearTimeout(fitTimer); fitTimer = setTimeout(fit, typeof ms === "number" ? ms : 60); };
+
+    /* Scrolled down: the compact bar. Two thresholds stop the header flickering as it changes height. */
     let ticking = false;
     const onScroll = () => {
       ticking = false;
-      const y = window.scrollY;
-      const was = head.classList.contains("scrolled");
+      const y = window.scrollY, was = head.classList.contains("scrolled");
       const now = was ? y > 8 : y > 80;
-      if (now !== was) { head.classList.toggle("scrolled", now); if (!now) setOpen(false); }
+      /* Re-check the fit once the name has finished shrinking or growing. */
+      if (now !== was) { head.classList.toggle("scrolled", now); fit(); }
     };
     window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    /* Re-check the fit when the window resizes, the fonts load, or the name finishes shrinking. */
+    window.addEventListener("resize", () => queueFit());
+    head.querySelector(".logo").addEventListener("transitionend", () => queueFit());
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => queueFit());
     onScroll();
+    fit();
   })();
 
   /* ---------- footer ---------- */
