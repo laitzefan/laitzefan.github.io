@@ -27,7 +27,7 @@ SITE.biography = {
   pronunciation: { text: "“Ly Chee”", audio: "assets/audio/lai-tze-fan-name.mp3", url: "https://www.name-coach.com/lai-tze-fan" },
   /* Appointments under the bio: title on the first line, place on a smaller second line. */
   appointments: [
-    { title: "[Canada Research Chair](https://www.chairs-chaires.gc.ca/about_us-a_notre_sujet/index-eng.aspx)", place: "Technology and Social Change, University of Waterloo" },
+    { title: "[Canada Research Chair](https://www.chairs-chaires.gc.ca/about_us-a_notre_sujet/index-eng.aspx) (SSHRC Tier 2)", place: "Technology and Social Change, University of Waterloo" },
     { title: "Associate Professor", place: "Social, Political and Historical Research; Critical and Creative Humanities, University of Waterloo" },
     { title: "Associate Professor II", place: "[Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger), University of Bergen" },
     { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
