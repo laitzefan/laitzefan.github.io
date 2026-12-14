@@ -32,14 +32,14 @@ SITE.researchGroups = [
 
 /*
   The Research page, top to bottom:
-  1. researchAreas: Dr. Fan’s areas of inquiry. "note" marks an area that is also a U&AI Lab case study.
-     Clicking an area shows its projects.
+  1. researchAreas: Dr. Fan’s areas of inquiry. "note" marks an area that is also a U&AI Lab case study,
+     and "labUrl" links to that case study on the Lab site. Clicking an area shows its projects.
   2. The project cards (SITE.projects below). The first 12 show, then a “Show all” button.
-     Each project lists its areas in "areas", and researchTypes groups the CV sections into the “Type” filter.
+     Each project lists its areas in "areas". Its "type" shows as the label on its card.
   3. researchLabs and researchAffiliations: leadership and affiliations.
   4. researchEngagement: knowledge mobilization and impact.
   The small red label above each section is its "eyebrow".
-  Link only to pages on this site: visitors are not expected to go to the U&AI Lab site.
+  Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
   areas: { title: "Research areas", eyebrow: "Areas of inquiry" },
@@ -49,16 +49,16 @@ SITE.researchSections = {
 };
 
 SITE.researchAreas = [
-  { id: "labour", note: "U&AI Lab case study 1", title: "Labour and the design of AI assistants",
-    text: "How AI assistants are designed around gendered, hierarchical models of labour, and what generative AI changes for writing and creativity." },
-  { id: "data-bias", note: "U&AI Lab case study 2", title: "Data, bias, and facial recognition",
-    text: "How facial recognition systems trained on unrepresentative data produce discrimination, and how companies describe the ethics of their own AI." },
-  { id: "infrastructure", note: "U&AI Lab case study 3", title: "Media infrastructure and the environment",
+  { id: "labour", note: "U&AI Lab case study 1", labUrl: "https://uai-lab.github.io/research.html#case-study-software", title: "Labour and the design of AI assistants",
+    text: "How AI assistants and large language models are designed around gendered, hierarchical models of labour, who can access them, and what generative AI changes for writing and creativity." },
+  { id: "data-bias", note: "U&AI Lab case study 2", labUrl: "https://uai-lab.github.io/research.html#case-study-data", title: "Data, bias, and facial recognition",
+    text: "How facial recognition systems trained on unrepresentative data produce discrimination, and how AI policy and governance can hold the institutions that use them accountable." },
+  { id: "infrastructure", note: "U&AI Lab case study 3", labUrl: "https://uai-lab.github.io/research.html#case-study-hardware", title: "Media infrastructure and the environment",
     text: "The natural resources, labour, and planned obsolescence behind computing hardware." },
-  { id: "public-trust", note: "U&AI Lab case study 4", title: "Public trust and AI literacy",
-    text: "Informed public trust in science and technology, and critical AI literacy for students, educators, policymakers, and the public." },
-  { id: "storytelling", title: "Digital storytelling and electronic literature",
-    text: "Electronic literature, generative poetry, games, and collaborative and interactive storytelling." },
+  { id: "public-trust", note: "U&AI Lab case study 4", labUrl: "https://uai-lab.github.io/research.html#case-study-public", title: "Responsible AI and public trust",
+    text: "Responsible AI, informed public trust in science and technology, and critical AI literacy for students, educators, policymakers, and the public." },
+  { id: "storytelling", title: "Digital storytelling, electronic literature, and research-creation",
+    text: "Research-creation through digital art, design, installations, games, generative poetry, and collaborative and interactive storytelling." },
   { id: "publishing-pedagogy", title: "Digital publishing and pedagogy",
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
 ];
@@ -76,23 +76,16 @@ SITE.researchLabs = [
     url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST" }
 ];
 
-/* Other affiliations: one line each. */
+/* Other affiliations: one line each. "url" links the place; "links" lists several. */
 SITE.researchAffiliations = [
-  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen" },
-  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google" },
-  { role: "Faculty Researcher", place: "Waterloo.AI Institute" },
-  { role: "Axis Director", place: "Revue 3.0, Université de Montréal" },
-  { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo" },
-  { role: "Board of Directors", place: "Electronic Literature Organization" },
-  { role: "Faculty Researcher", place: "Games Institute, University of Waterloo" },
-  { role: "Editor", place: "*electronic book review* and *the digital review*" }
-];
-
-/* The “Type” filter on the Project cards: each type collects one or more CV sections (researchGroups above). */
-SITE.researchTypes = [
-  { id: "funded", title: "Funded research", groups: ["research-projects"] },
-  { id: "publications", title: "Books and journal issues", groups: ["edited-books", "special-issues", "works-in-progress"] },
-  { id: "creation", title: "Research-creation", groups: ["electronic-literature", "research-creation"] }
+  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen", url: "https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger" },
+  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google", url: "https://uwaterloo.ca/future-of-work-institute/" },
+  { role: "Faculty Researcher", place: "Waterloo.AI Institute", url: "https://uwaterloo.ca/artificial-intelligence-institute/" },
+  { role: "Axis Director", place: "Revue 3.0, Université de Montréal", url: "https://revue30.org/" },
+  { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo", url: "https://criticalmedia.uwaterloo.ca/crimelab/" },
+  { role: "Board of Directors", place: "Electronic Literature Organization", url: "https://eliterature.org/" },
+  { role: "Faculty Researcher", place: "Games Institute, University of Waterloo", url: "https://uwaterloo.ca/games-institute/" },
+  { role: "Editor", place: "*electronic book review* and *the digital review*", links: [{ label: "*electronic book review*", url: "https://electronicbookreview.com/" }, { label: "*the digital review*", url: "https://thedigitalreview.com/" }] }
 ];
 
 /* Knowledge mobilization and impact: figures first, then who the work reaches. */

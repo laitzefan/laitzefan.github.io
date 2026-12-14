@@ -20,7 +20,6 @@
   need("researchAreas", []);
   need("researchLabs", []);
   need("researchAffiliations", []);
-  need("researchTypes", []);
   need("researchEngagement", {});
   need("projects", []);
   need("cv", { text: "" });
@@ -303,7 +302,7 @@
     setTitle("Research");
     const T = D.researchSections || {};
     const areas = list(D.researchAreas), labs = list(D.researchLabs), affs = list(D.researchAffiliations);
-    const types = list(D.researchTypes), eng = D.researchEngagement || {};
+    const eng = D.researchEngagement || {};
     const areaMap = new Map(areas.map((a) => [a.id, a]));
     const title = (key, fallback) => (T[key] && T[key].title) || fallback;
     /* A section with a small red label (eyebrow) above its heading. */
@@ -317,22 +316,21 @@
         <p class="area-label">${esc(a.note || "")}</p>
         <h3><a class="area-link" href="#projects" data-area="${esc(a.id)}">${emph(a.title)}</a></h3>
         ${a.text ? `<p>${rich(a.text)}</p>` : ""}
+        ${a.labUrl ? `<p class="area-lab">${extLink(a.labUrl, "See the case study on the U&amp;AI Lab site", a.title)}</p>` : ""}
       </li>`).join("")}</ul>`, "compact-sec")]);
     if (D.projects.length) {
-      const typeOf = (p) => (types.find((t) => list(t.groups).includes(p.group)) || {}).id || "";
       const usedAreas = areas.filter((a) => D.projects.some((p) => list(p.areas).includes(a.id)));
-      const usedTypes = types.filter((t) => D.projects.some((p) => typeOf(p) === t.id));
       const show = Number((T.projects || {}).show) || 0;
       const btns = (kind, label, items) => items.length ? `<div class="filter-row" role="group" aria-label="Filter projects by ${label.toLowerCase()}"><span class="filter-label" aria-hidden="true">${label}</span><button type="button" class="chip" data-filter="${kind}" data-value="" aria-pressed="true">All</button>${items.map((i) => `<button type="button" class="chip" data-filter="${kind}" data-value="${esc(i.id)}" aria-pressed="false">${esc(i.short || i.title)}</button>`).join("")}</div>` : "";
-      const card = (p, i) => projectCard(p, true).replace('<li class="card">', `<li class="card" data-areas="${esc(list(p.areas).join(" "))}" data-type="${esc(typeOf(p))}"${show && i >= show ? ' data-extra="1" hidden' : ""}>`)
+      const card = (p, i) => projectCard(p, true).replace('<li class="card">', `<li class="card" data-areas="${esc(list(p.areas).join(" "))}"${show && i >= show ? ' data-extra="1" hidden' : ""}>`)
         .replace(/(<h3 class="t">)/, `${list(p.areas).length === 1 && areaMap.get(p.areas[0]) ? `<p class="card-area">${esc(areaMap.get(p.areas[0]).title)}</p>` : ""}$1`);
       const extra = show && D.projects.length > show ? D.projects.length : 0;
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
-        `<div class="filters" id="project-filters">${btns("area", "Area", usedAreas)}${btns("type", "Type", usedTypes)}</div>
+        `<div class="filters" id="project-filters">${btns("area", "Area", usedAreas)}</div>
         <p class="area-note" id="area-note" hidden></p>
         <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
         <ul class="grid g4 project-grid">${D.projects.map(card).join("")}</ul>
-        <p class="empty" id="filter-empty" hidden>No projects match both filters.</p>
+        <p class="empty" id="filter-empty" hidden>No projects in this area yet.</p>
         ${extra ? `<p class="show-all-row"><button type="button" class="pill" id="show-all-projects">Show all ${extra} projects</button></p>` : ""}`)]);
     }
     if (labs.length || affs.length) parts.push(["labs", title("labs", "Leadership and affiliations"), sec("labs", "labs", "Leadership and affiliations",
@@ -342,7 +340,7 @@
         ${l.short ? `<p>${rich(l.short)}</p>` : ""}
         ${list(l.text).length ? `<details class="more-details"><summary>Read more<span class="visually-hidden"> about ${emph(l.title)}</span></summary>${paras(l.text)}</details>` : ""}
       </li>`).join("")}</ul>` : "") +
-      (affs.length ? `<details class="more-details aff-details"><summary>Affiliations (${affs.length})</summary><ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${rich(a.place)}</span>` : ""}</li>`).join("")}</ul></details>` : ""), "compact-sec")]);
+      (affs.length ? `<details class="more-details aff-details"><summary>Affiliations (${affs.length})</summary><ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : a.url ? extLink(a.url, rich(a.place), a.place) : rich(a.place)}</span>` : ""}</li>`).join("")}</ul></details>` : ""), "compact-sec")]);
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${list(eng.figures).length ? `<ul class="figures">${eng.figures.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : ""}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
@@ -361,13 +359,13 @@
     const status = document.getElementById("filter-status"), empty = document.getElementById("filter-empty");
     const note = document.getElementById("area-note"), more = document.getElementById("show-all-projects");
     const areaText = new Map(list(D.researchAreas).map((a) => [a.id, a]));
-    const on = { area: "", type: "" };
+    const on = { area: "" };
     let all = !more;
     const update = () => {
-      const filtering = on.area || on.type;
+      const filtering = on.area;
       let n = 0;
       cards.forEach((c) => {
-        const match = (!on.area || c.dataset.areas.split(" ").includes(on.area)) && (!on.type || c.dataset.type === on.type);
+        const match = !on.area || c.dataset.areas.split(" ").includes(on.area);
         const show = match && (filtering || all || !c.dataset.extra);
         c.hidden = !show; if (show) n++;
       });
@@ -375,7 +373,7 @@
       empty.hidden = n > 0;
       const a = areaText.get(on.area);
       note.hidden = !a;
-      if (a) note.innerHTML = `${a.note ? `<span>${esc(a.note)}</span>` : ""}<b>${emph(a.title)}</b>${a.text ? ` ${rich(a.text)}` : ""}`;
+      if (a) note.innerHTML = `${a.note ? `<span>${esc(a.note)}</span>` : ""}<b>${emph(a.title)}</b>${a.text ? ` ${rich(a.text)}` : ""}${a.labUrl ? ` ${extLink(a.labUrl, "See the case study on the U&amp;AI Lab site", a.title)}` : ""}`;
       status.textContent = `${n} project${n === 1 ? "" : "s"} shown`;
     };
     const set = (kind, value) => {
@@ -384,7 +382,7 @@
       update();
     };
     box.addEventListener("click", (e) => { const b = e.target.closest("button[data-filter]"); if (b) set(b.dataset.filter, b.dataset.value); });
-    document.querySelectorAll(".area-link").forEach((l) => l.addEventListener("click", () => { set("type", ""); set("area", l.dataset.area); }));
+    document.querySelectorAll(".area-link").forEach((l) => l.addEventListener("click", () => set("area", l.dataset.area)));
     if (more) more.addEventListener("click", () => { all = true; update(); const next = cards.find((c) => c.dataset.extra); if (next) { const a = next.querySelector("a"); if (a) a.focus(); } });
     update();
   };
