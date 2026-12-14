@@ -18,7 +18,7 @@ SITE.biography = {
   lede: "",
   bio: [
     "Lai-Tze Fan is an interdisciplinary researcher who combines media studies, science and technology studies, science communication, interactive storytelling, critical design, and research-creation to understand complex systems of technology and to communicate their benefits and risks.",
-    "Dr. Fan founded and directs the [U&AI Lab](https://uai-lab.github.io/), which studies the unseen social implications of AI. With Nobel Laureate Donna Strickland, she co-directs the [TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/), which focuses on public trust in science, technology, and health research. She is an Editor of *electronic book review* and *the digital review*, and she serves on the Board of Directors of the Electronic Literature Organization.",
+    "Dr. Fan founded and directs the U&AI Lab, which studies the unseen social implications of AI. With Nobel Laureate Donna Strickland, she co-directs the TRuST Network, which focuses on public trust in science, technology, and health research. She is an Editor of *electronic book review* and *the digital review*, and she serves on the Board of Directors of the Electronic Literature Organization.",
     "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), Waterloo’s Arts Award for Excellence in Research (2023), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015)."
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
@@ -31,7 +31,7 @@ SITE.biography = {
     { title: "Associate Professor", place: "Social, Political and Historical Research; Critical and Creative Humanities, University of Waterloo" },
     { title: "Associate Professor II", place: "[Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger), University of Bergen" },
     { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
-    { title: "Co-Director", place: "TRuST Network" }
+    { title: "Co-Director", place: "[TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/)" }
   ],
 
   teaching: {
