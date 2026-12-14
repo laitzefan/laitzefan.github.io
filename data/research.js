@@ -45,7 +45,7 @@ SITE.researchSections = {
   projects: { title: "Projects", eyebrow: "Research outputs", show: 12,
     /* The tally above the project cards. Counts come from the CV. */
     figures: [
-      { value: "$27.5M", label: "in research funding, including $1.5M as Principal Investigator" },
+      { value: "$27.5M", label: "CAD in research funding, including $1.5M as Principal Investigator" },
       { value: "32", label: "grants, 16 as Principal Investigator" },
       { value: "21", label: "refereed publications: journal articles, book chapters, and conference proceedings" },
       { value: "2", label: "edited books" },
