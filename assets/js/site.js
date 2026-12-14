@@ -533,6 +533,19 @@
     btn.addEventListener("click", () => { const open = btn.getAttribute("aria-expanded") !== "true"; setOpen(open); if (open) { const first = nav.querySelector("a"); if (first) first.focus(); } });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) setOpen(false, true); });
     nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+    /* At the top of the page the full menu shows; after scrolling down it folds into the three lines.
+       Two thresholds stop the header flickering as it changes height. */
+    const head = document.getElementById("site-header");
+    let ticking = false;
+    const onScroll = () => {
+      ticking = false;
+      const y = window.scrollY;
+      const was = head.classList.contains("scrolled");
+      const now = was ? y > 8 : y > 80;
+      if (now !== was) { head.classList.toggle("scrolled", now); if (!now) setOpen(false); }
+    };
+    window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
   })();
 
   /* ---------- footer ---------- */

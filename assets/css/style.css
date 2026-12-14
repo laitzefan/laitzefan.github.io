@@ -575,18 +575,20 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .pub-part { font-size: 0.9rem; color: var(--grey); margin-top: 0.3rem !important; }
 .pub-outro { margin-top: 1.25rem; }
 
-/* Phones and tablets: the main menu folds into a burger button beside the search icon. */
+/* Phones and tablets: the full menu shows at the top of the page. After scrolling down, it folds into
+   a three-line (burger) button beside the search icon, which opens it as a list. */
 .burger { display: none; }
 @media (max-width: 60rem) {
-  .burger { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-left: -0.7rem; padding: 0; background: none; border: 0; border-radius: 999px; color: var(--ink); cursor: pointer; }
+  .burger { align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-left: -0.7rem; padding: 0; background: none; border: 0; border-radius: 999px; color: var(--ink); cursor: pointer; }
   .burger:hover { background: var(--pale); }
   .burger svg { width: 1.4rem; height: 1.4rem; }
   .burger .b-close, .burger[aria-expanded="true"] .b-open { display: none; }
   .burger[aria-expanded="true"] .b-close { display: inline; }
-  .burger + .search-link { margin-left: 0; }
-  .hd-row { border-bottom: 1px solid var(--ink); }
-  .quick { display: none; }
-  .quick.open { display: flex; flex-direction: column; gap: 0; padding-block: 0.25rem 0.75rem; font-size: 1.2rem; }
-  .quick.open a { padding-block: 0.6rem; border-bottom: 1px solid var(--rule); }
-  .quick.open a:last-child { border-bottom: 0; }
+  .scrolled .burger { display: inline-flex; }
+  .scrolled .burger + .search-link { margin-left: 0; }
+  .scrolled .hd-row { border-bottom: 1px solid var(--ink); }
+  .scrolled .quick { display: none; }
+  .scrolled .quick.open { display: flex; flex-direction: column; gap: 0; padding-block: 0.25rem 0.75rem; font-size: 1.2rem; }
+  .scrolled .quick.open a { padding-block: 0.6rem; border-bottom: 1px solid var(--rule); }
+  .scrolled .quick.open a:last-child { border-bottom: 0; }
 }
