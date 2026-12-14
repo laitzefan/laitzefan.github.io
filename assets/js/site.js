@@ -521,7 +521,7 @@
       ${NAV.map(([h, l, k]) => `<a href="${h}"${k === navKey ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${labLink}
     </nav>`;
 
-  /* Phones and tablets: the burger button opens and closes the main menu. */
+  /* The three-line (burger) button opens and closes the main menu after scrolling down. */
   (() => {
     const btn = document.querySelector("#site-header .burger"), nav = document.getElementById("main-nav");
     if (!btn || !nav) return;
