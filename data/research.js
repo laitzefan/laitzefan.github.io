@@ -22,30 +22,26 @@ SITE.researchIntro = "";
 
 /* The sections of the Research page, in order. */
 SITE.researchGroups = [
-  { id: "research-projects", title: "Research projects", description: "Funded research and pedagogy projects. See also “Research funding” in the [CV](cv.html#cv-research-funding)." },
-  { id: "edited-books", title: "Edited books", description: "" },
-  { id: "special-issues", title: "Edited special issues of refereed journals", description: "" },
-  { id: "electronic-literature", title: "Electronic literature", description: "" },
-  { id: "works-in-progress", title: "Works in progress", description: "" },
-  { id: "research-creation", title: "Research-creation and artistic works", description: "" }
+  { id: "research-projects", title: "Research projects", description: "" },
+  { id: "books", title: "Books", description: "" },
+  { id: "journal-issues", title: "Journal issues", description: "" },
+  { id: "research-creation", title: "Research-creation", description: "" },
+  { id: "collaborations", title: "Collaborations", description: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member." }
 ];
 
 /*
   The Research page, top to bottom:
-  1. The project cards (SITE.projects below). The first 12 show, then a “Show all” button.
-     researchAreas are the “Area” filter buttons above the cards: choosing one shows its projects and its description.
-     "note" marks an area that is also a U&AI Lab case study, and "labUrl" links to that case study on the Lab site.
-     Each project lists its areas in "areas". Its "type" shows as the label on its card.
-  2. researchEngagement: impact (who the work reaches).
-  3. researchLabs and researchAffiliations: leadership and affiliations.
-  The small red label above each section is its "eyebrow".
+  1. Projects: the tally, then the project cards grouped by type (researchGroups above), newest first in each group.
+     Each project's "group" puts it in a type. Its "type" shows as the label on its card.
+     "areas" (researchAreas below) show as the research area on each project page.
+  2. Selected publications (researchPublications).
+  3. researchEngagement: impact (who the work reaches).
+  4. researchLabs and researchAffiliations: leadership and affiliations.
+  The small red label above each section is its "eyebrow", and it names the section's button at the top.
   Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
-  projects: { title: "Projects", eyebrow: "Research outputs", show: 12,
-    /* The “Collaborations” button shows every project with "ledBy": projects led by another Principal Investigator. */
-    collabLabel: "Collaborations",
-    collabNote: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member.",
+  projects: { title: "Projects", eyebrow: "Research outputs",
     /* The tally above the project cards. Counts come from the CV. */
     figures: [
       { value: "$27.5M", label: "CAD in research funding, including $1.5M as Principal Investigator" },
@@ -54,6 +50,7 @@ SITE.researchSections = {
       { value: "2", label: "edited books" },
       { value: "25", label: "research-creation works: art based on research" }
     ] },
+  publications: { title: "Selected publications", eyebrow: "Publications", outro: "All publications are listed in the [CV](cv.html#cv-publications)." },
   engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
   labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
 };
@@ -71,6 +68,20 @@ SITE.researchAreas = [
     text: "Research-creation through digital art, design, installations, games, generative poetry, and collaborative and interactive storytelling." },
   { id: "publishing-pedagogy", title: "Digital publishing and pedagogy",
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
+];
+
+/* Selected publications: a short list under the project cards, newest first. "project" links the item to its project page. */
+SITE.researchPublications = [
+  { kind: "Journal article", year: "2026", text: "Mehlenbacher, Ashley Rose, et al. “Trust in Science: The Wicked Problem of Trust in Science and the Role of Rhetorical Problem Setting.” *POROI (Project on the Rhetoric of Inquiry)*. Forthcoming.", project: "trust" },
+  { kind: "Journal article", year: "2025", text: "Tschofen, Monique, et al. “A Research-co-Creation of Care: Feminist Speculation, Collaboration, and Curation in the *Decameron 2.0* Virtual Gallery.” *University of Toronto Quarterly* vol. 93, no. 4, 2025, pp. 612–52.", url: "https://utppublishing.com/doi/10.3138/utq.93.04.06", project: "decameron-2-0" },
+  { kind: "Conference proceedings", year: "2025", text: "Fan, Lai-Tze. “Interdisciplinary Approaches to Data Equity and Responsible AI Design.” *Proceedings of the 2025 IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS)*. IEEE, 2025.", url: "https://doi.org/10.1109/ETHICS65148.2025.11098309", project: "responsible-frt" },
+  { kind: "Journal article", year: "2023", text: "Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.", url: "http://www.digitalhumanities.org/dhq/vol/17/2/000700/000700.html", project: "gendered-design" },
+  { kind: "Book chapter", year: "2021", text: "Fan, Lai-Tze. “From Screen to Silicon: Reverse Engineering the Computational Infrastructure of Nick Montfort’s *Round*.” *Digital Narrative Spaces: An Interdisciplinary Examination*, edited by Daniel Punday, Routledge, 2021, pp. 88–108.", project: "ai-hardware" },
+  { kind: "Book chapter", year: "2021", text: "Fan, Lai-Tze. “*e-Waste Peep Show*: A Research-Creation Project on the (In)visibility of Technological Waste.” *Right Research*, edited by Chelsea Miya, Oliver Rossier, and Geoffrey Rockwell, Open Book Publishers, 2021, pp. 257–273.", project: "e-waste-peep-show" },
+  { kind: "Journal article", year: "2021", text: "Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. “How to Design Games that Promote Racial Equity.” *electronic book review*, 12 September 2021.", url: "https://electronicbookreview.com/essay/games-racial-equity/", project: "critical-making-critical-design" },
+  { kind: "Journal article", year: "2018", text: "Didur, Jill, and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79–107.", project: "global-urban-wilds" },
+  { kind: "Journal article", year: "2018", text: "Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1–29.", project: "critical-creative-dh" },
+  { kind: "Journal article", year: "2017", text: "Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5–19." }
 ];
 
 /* What Dr. Fan leads, and key collaborations: a short line each, with more under “Read more”. "page" links to the project page on this site. */
@@ -181,7 +192,7 @@ SITE.projects = [
   },
   {
     id: "unseen-hands",
-    group: "works-in-progress",
+    group: "books",
     areas: ["labour"],
     title: "*Unseen Hands*",
     years: "2019–present",
@@ -218,6 +229,58 @@ SITE.projects = [
     ],
     outputs: [
       "Special issue: Spinosa, Dani, and Lai-Tze Fan, editors. [“Decoding Canadian Digital Poetics.”](project.html?id=decoding-canadian-digital-poetics) *electronic book review*. 7 February 2021."
+    ]
+  },
+  {
+    id: "gendered-design",
+    group: "research-projects",
+    areas: ["labour"],
+    title: "Gendered Design of Technology",
+    years: "2019–present",
+    type: "Research project",
+    collaborators: "",
+    image: "",
+    keywords: ["gendered design", "reverse engineering", "AI voice assistants", "typewriters", "feminist technoscience"],
+    summary: "How technologies associated with women’s labour, from the typewriter to AI voice assistants, are gendered by design.",
+    description: [
+      "This project studies how technologies associated with women’s labour are gendered by design, from the Industrial-era typewriter to personal computers and AI voice assistants such as Apple’s Siri and Amazon’s Alexa. Dr. Fan combines archival research, such as typewriter manuals and advertisements, with reverse engineering of closed-source AI systems to show how assumptions about gender and labour are built into technologies and carried from one to the next.",
+      "The project was funded by a SSHRC Insight Development Grant (2020–2023) and leads to Dr. Fan’s monograph in development, [*Unseen Hands*](project.html?id=unseen-hands). Her article on the gendered design of Amazon’s Alexa placed third for Best DH Short Publication in the 2023 Digital Humanities Awards and was covered by the *Toronto Star*."
+    ],
+    outputs: [
+      "Book in development: [*Unseen Hands: The Gendered Design of Technologies from Typewriters to A.I. Digital Assistants*](project.html?id=unseen-hands). Monograph.",
+      "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](http://www.digitalhumanities.org/dhq/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.",
+      "Keynote: “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” 2021 Meeting of the international Electronic Literature Organization. University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
+      "Keynote: “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
+      "Conference paper: “How ‘Dumb’ AI became Feminized: Methods in Uncovering the Gendered Design of Modern Technologies.” 2023 Colloque du CRIHN. Université de Montréal, Canada. 11 October 2023.",
+      "Lecture: “Gendered by Design: Uncovering a Material History of Women in Technocapitalism.” University of Guelph, Canada. 23 March 2023.",
+      "Press: Julien, Reanna. [“University of Waterloo research finds Amazon’s Alexa reinforces gender stereotypes. Here’s how.”](https://www.thestar.com/news/gta/university-of-waterloo-research-finds-amazons-alexa-reinforces-gender-stereotypes-heres-how/article_9aedf3c6-951e-11ee-ad75-43dd81a1d7a3.html) *Toronto Star*. 11 December 2023.",
+      "Press: [“Is Alexa sexist? In short, yes.”](https://uwaterloo.ca/news/media/alexa-sexist-short-yes) *Waterloo News*, University of Waterloo. 7 December 2023.",
+      "Podcast: [“Gendered AI and Editorial Labour in Digital Culture with Lai-Tze Fan.”](https://electronicbookreview.com/essay/episode-6-gendered-ai-and-editorial-labour-in-digital-culture-with-lai-tze-fan/) *Off Center*, published in *electronic book review*. 11 February 2024."
+    ]
+  },
+  {
+    id: "ai-hardware",
+    group: "research-projects",
+    areas: ["infrastructure"],
+    title: "AI Hardware and the Environment",
+    years: "2016–present",
+    type: "Research project",
+    collaborators: "",
+    image: "",
+    keywords: ["media infrastructure", "e-waste", "planned obsolescence", "supply chains", "research-creation"],
+    summary: "The natural resources, labour, and planned obsolescence behind computing and AI hardware.",
+    description: [
+      "This project traces the natural resources, labour, and planned obsolescence behind computing and AI hardware, and the design ideologies that keep those costs out of view. Dr. Fan combines reverse engineering of hardware and media infrastructure studies with research-creation, making games and installations that show audiences what is usually hidden.",
+      "It began with Dr. Fan’s research-creation on electronic waste, [Open (Re)source](project.html?id=open-resource) and [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), and continues in the U&AI Lab’s VR game [*Hands in the Stack*](project.html?id=hands-in-the-stack)."
+    ],
+    outputs: [
+      "Book chapter: Fan, Lai-Tze. “From Screen to Silicon: Reverse Engineering the Computational Infrastructure of Nick Montfort’s *Round*.” *Digital Narrative Spaces: An Interdisciplinary Examination*, edited by Daniel Punday, Routledge, 2021, pp. 88–108.",
+      "Book chapter: Fan, Lai-Tze. “*e-Waste Peep Show*: A Research-Creation Project on the (In)visibility of Technological Waste.” *Right Research: Modelling Sustainable Research Practices in the Anthropocene*, edited by Chelsea Miya, Oliver Rossier, and Geoffrey Rockwell, Open Book Publishers, 2021, pp. 257–273.",
+      "VR game: [*Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*](project.html?id=hands-in-the-stack). U&AI Lab, 2024–present. Tool demonstration at the 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.",
+      "Installation: [*e-Waste Peep Show; or, on Seeing and Not Wanting to be Seen*](project.html?id=e-waste-peep-show). 2018–2019.",
+      "Game: [Open (Re)source](project.html?id=open-resource). 2016.",
+      "Conference paper: “*e-Waste Peep Show*: The Aesthetics and Politics of Trash.” 2019 R-CADE Symposium, Rutgers University, Camden, USA. 19 April 2019.",
+      "Lecture: “Talking Trash: Creating the Research-Creation Project *e-Waste Peep Show*.” Critical Media Lab Speaker Series, University of Waterloo, Canada. 27 March 2019."
     ]
   },
   {
@@ -310,7 +373,7 @@ SITE.projects = [
   },
   {
     id: "entwine",
-    group: "edited-books",
+    group: "books",
     areas: ["publishing-pedagogy"],
     title: "*EnTwine: Critical and Creative Teaching with Twine*",
     years: "2021–2026",
@@ -425,7 +488,7 @@ SITE.projects = [
   },
   {
     id: "post-digital",
-    group: "edited-books",
+    group: "books",
     areas: ["publishing-pedagogy"],
     title: "*Post-Digital: Dialogues and Debates from* electronic book review",
     years: "2020",
@@ -448,7 +511,7 @@ SITE.projects = [
   },
   {
     id: "critical-making-critical-design",
-    group: "special-issues",
+    group: "journal-issues",
     areas: ["publishing-pedagogy"],
     title: "“Critical Making, Critical Design”",
     years: "2021",
@@ -468,7 +531,7 @@ SITE.projects = [
   },
   {
     id: "decoding-canadian-digital-poetics",
-    group: "special-issues",
+    group: "journal-issues",
     areas: ["storytelling"],
     title: "“Decoding Canadian Digital Poetics”",
     years: "2021",
@@ -488,7 +551,7 @@ SITE.projects = [
   },
   {
     id: "dial",
-    group: "electronic-literature",
+    group: "research-creation",
     areas: ["storytelling"],
     title: "“Dial”",
     years: "2020",
@@ -509,7 +572,7 @@ SITE.projects = [
   },
   {
     id: "the-intermedial",
-    group: "research-projects",
+    group: "books",
     areas: ["storytelling"],
     title: "*The Intermedial*",
     years: "2011–2016",
@@ -539,7 +602,7 @@ SITE.projects = [
   },
   {
     id: "decameron-collective",
-    group: "research-creation",
+    group: "collaborations",
     areas: ["storytelling"],
     title: "The Decameron Collective",
     years: "2020–present",
@@ -713,7 +776,7 @@ SITE.projects = [
   },
   {
     id: "future-of-work",
-    group: "research-projects",
+    group: "collaborations",
     areas: ["public-trust"],
     title: "Future of Work Institute: Ethics, Equity, and Responsibility",
     years: "2025–present",
@@ -735,7 +798,7 @@ SITE.projects = [
   },
   {
     id: "center-for-digital-narrative",
-    group: "research-projects",
+    group: "collaborations",
     areas: ["storytelling"],
     title: "Center for Digital Narrative",
     years: "2023–present",
@@ -758,7 +821,7 @@ SITE.projects = [
   },
   {
     id: "revue-3-0",
-    group: "research-projects",
+    group: "collaborations",
     areas: ["publishing-pedagogy"],
     title: "Revue 3.0: écrire, transmettre, découvrir",
     years: "2023–2031",
@@ -779,7 +842,7 @@ SITE.projects = [
   },
   {
     id: "signal",
-    group: "research-projects",
+    group: "collaborations",
     areas: [],
     title: "SIGNAL Network",
     years: "2024–present",
@@ -800,7 +863,7 @@ SITE.projects = [
   },
   {
     id: "date-a-model",
-    group: "research-projects",
+    group: "collaborations",
     areas: ["labour"],
     title: "Date a Model: Exploring Feminist and Postdigital Performance Practices with AI Companions",
     years: "2026–2028",
@@ -820,7 +883,7 @@ SITE.projects = [
   },
   {
     id: "arts-ai-task-force",
-    group: "research-projects",
+    group: "collaborations",
     areas: ["public-trust"],
     title: "Arts AI Task Force",
     years: "2025–present",

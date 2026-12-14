@@ -357,7 +357,8 @@ a.chip:hover { background: var(--ink); color: var(--paper); }
 .hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3rem); }
 .hero h1.hero-role { font-family: var(--display); font-variation-settings: "SOFT" 100; font-weight: 400; font-size: clamp(1.75rem, 3.2vw, 2.75rem); line-height: 1.12; letter-spacing: -0.015em; max-width: 22ch; }
 .hero h1.hero-role a { text-decoration: none; }
-.hero-summary { font-size: clamp(1rem, 1.45vw, 1.2rem); line-height: 1.55; max-width: 40rem; margin-top: 1.5rem; text-align: justify; hyphens: manual; }
+.hero-summary { font-size: clamp(1rem, 1.45vw, 1.2rem); line-height: 1.55; max-width: 40rem; margin-top: 1.5rem; }
+@media (min-width: 40rem) { .hero-summary { text-align: justify; hyphens: manual; } }
 .hero-contact { margin-top: 1.25rem; color: var(--grey); max-width: 40rem; }
 .hero-contact a { color: var(--ink); }
 .hero-photo { margin: 0; }
@@ -560,3 +561,32 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media (min-width: 64.01rem) { .figures.figures-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem 1.5rem; } }
 .res-sec .figures + .filters { margin-top: 0; }
 .lead-page { margin-top: 0.4rem; }
+
+/* Research page: project cards grouped by type, and Selected publications. */
+.type-jump { margin: 0 0 2rem; }
+.type-count { color: var(--grey); font-family: var(--font); font-size: 0.8em; font-weight: 400; }
+.type-group { border-top: 2px solid var(--ink); padding-top: 0.75rem; margin-top: 2.5rem; }
+.type-head { font-family: var(--display); font-weight: 500; font-size: 1.45rem; margin: 0 0 1rem; }
+.type-group .res-note { margin-top: -0.5rem; }
+.pub-list { list-style: none; padding: 0; margin: 0; max-width: 52rem; }
+.pub-list li { border-top: 1px solid var(--rule); padding: 0.9rem 0; }
+.pub-list p { margin: 0; line-height: 1.5; }
+.pub-kind { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); margin-bottom: 0.25rem !important; }
+.pub-part { font-size: 0.9rem; color: var(--grey); margin-top: 0.3rem !important; }
+.pub-outro { margin-top: 1.25rem; }
+
+/* Phones and tablets: the main menu folds into a burger button beside the search icon. */
+.burger { display: none; }
+@media (max-width: 60rem) {
+  .burger { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; margin-left: -0.7rem; padding: 0; background: none; border: 0; border-radius: 999px; color: var(--ink); cursor: pointer; }
+  .burger:hover { background: var(--pale); }
+  .burger svg { width: 1.4rem; height: 1.4rem; }
+  .burger .b-close, .burger[aria-expanded="true"] .b-open { display: none; }
+  .burger[aria-expanded="true"] .b-close { display: inline; }
+  .burger + .search-link { margin-left: 0; }
+  .hd-row { border-bottom: 1px solid var(--ink); }
+  .quick { display: none; }
+  .quick.open { display: flex; flex-direction: column; gap: 0; padding-block: 0.25rem 0.75rem; font-size: 1.2rem; }
+  .quick.open a { padding-block: 0.6rem; border-bottom: 1px solid var(--rule); }
+  .quick.open a:last-child { border-bottom: 0; }
+}

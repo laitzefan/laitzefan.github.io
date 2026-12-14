@@ -18,6 +18,7 @@
   need("researchGroups", []);
   need("researchSections", {});
   need("researchAreas", []);
+  need("researchPublications", []);
   need("researchLabs", []);
   need("researchAffiliations", []);
   need("researchEngagement", {});
@@ -115,8 +116,6 @@
   const groups = list(D.researchGroups);
   const groupMap = new Map(groups.map((g) => [g.id, g]));
   const projectHref = (p) => `project.html?id=${encodeURIComponent(p.id)}`;
-  /* The filter value for projects led by another Principal Investigator (those with "ledBy"). */
-  const COLLAB = "collaborations";
   const NEWS_KINDS = { event: "Event", news: "News", award: "Award", grant: "Grant", publication: "Publication" };
 
   const setTitle = (t) => { document.title = t ? `${plain(t)} | ${S.name}` : `${S.name}${S.role ? " | " + plain(S.role) : ""}`; };
@@ -317,21 +316,26 @@
     const figs = (F) => F.length ? `<ul class="figures${F.length === 5 ? " figures-5" : ""}">${F.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : "";
     const parts = [];
     if (D.projects.length) {
-      const usedAreas = areas.filter((a) => D.projects.some((p) => list(p.areas).includes(a.id)));
-      const show = Number((T.projects || {}).show) || 0;
-      const btns = (kind, label, items) => items.length ? `<div class="filter-row" role="group" aria-label="Filter projects by ${label.toLowerCase()}"><span class="filter-label" aria-hidden="true">${label}</span><button type="button" class="chip" data-filter="${kind}" data-value="" aria-pressed="true">All</button>${items.map((i) => `<button type="button" class="chip" data-filter="${kind}" data-value="${esc(i.id)}" aria-pressed="false">${esc(i.short || i.title)}</button>`).join("")}</div>` : "";
-      const areaLine = (p) => [p.ledBy ? "Collaboration" : "", list(p.areas).length === 1 && areaMap.get(p.areas[0]) ? areaMap.get(p.areas[0]).title : ""].filter(Boolean).join(" · ");
-      const card = (p, i) => projectCard(p, true).replace('<li class="card">', `<li class="card" data-areas="${esc(list(p.areas).join(" "))}"${p.ledBy ? ' data-collab="1"' : ""}${show && i >= show ? ' data-extra="1" hidden' : ""}>`)
-        .replace(/(<h3 class="t">)/, `${areaLine(p) ? `<p class="card-area">${esc(areaLine(p))}</p>` : ""}$1`);
-      const collabs = D.projects.some((p) => p.ledBy) ? [{ id: COLLAB, title: (T.projects || {}).collabLabel || "Collaborations" }] : [];
-      const extra = show && D.projects.length > show ? D.projects.length : 0;
+      /* Cards grouped by type (researchGroups), newest first within each group. */
+      const start = (p) => Number((String(p.years || "").match(/\d{4}/) || [0])[0]);
+      const typed = groups.map((g) => [g, D.projects.filter((p) => p.group === g.id).sort((a, b) => start(b) - start(a))]).filter(([, ps]) => ps.length);
+      const other = D.projects.filter((p) => !groupMap.has(p.group));
+      if (other.length) typed.push([{ id: "more", title: "More projects" }, other]);
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
-        `${figs(list((T.projects || {}).figures))}<div class="filters" id="project-filters">${btns("area", "Area", usedAreas.concat(collabs))}</div>
-        <p class="area-note" id="area-note" hidden></p>
-        <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
-        <ul class="grid g4 project-grid">${D.projects.map(card).join("")}</ul>
-        <p class="empty" id="filter-empty" hidden>No projects here yet.</p>
-        ${extra ? `<p class="show-all-row"><button type="button" class="pill" id="show-all-projects">Show all ${extra} projects</button></p>` : ""}`)]);
+        `${figs(list((T.projects || {}).figures))}
+        <nav aria-label="Project types"><ul class="chips type-jump">${typed.map(([g, ps]) => `<li><a class="chip" href="#type-${esc(g.id)}">${esc(g.title)} <span class="type-count">${ps.length}</span></a></li>`).join("")}</ul></nav>
+        ${typed.map(([g, ps]) => `<div class="type-group" id="type-${esc(g.id)}"><h3 class="type-head">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="grid g4 project-grid">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`).join("")}`)]);
+    }
+    const pubs = list(D.researchPublications);
+    if (pubs.length) {
+      const P = T.publications || {};
+      parts.push(["publications", title("publications", "Selected publications"), sec("publications", "publications", "Selected publications",
+        `<ul class="pub-list">${pubs.map((x) => { const pr = x.project && projects.get(x.project); return `<li>
+          <p class="pub-kind">${esc([x.kind, x.year].filter(Boolean).join(" · "))}</p>
+          <p>${rich(x.text)}${x.url ? ` ${extLink(x.url, "Read it", plain(x.text).slice(0, 80))}` : ""}</p>
+          ${pr ? `<p class="pub-part">Part of <a class="inline-link" href="${projectHref(pr)}">${emph(pr.title)}</a></p>` : ""}
+        </li>`; }).join("")}</ul>
+        ${P.outro ? `<p class="res-note pub-outro">${rich(P.outro)}</p>` : ""}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
@@ -352,46 +356,6 @@
       `<section class="wrap wide-sec res-sec res-cv"><p>For a complete record of publications, grants, talks, and service, see the <a class="inline-link" href="cv.html">CV</a>.</p></section>`;
   };
 
-  /* Research page: the Area and Type filters, the area links above them, and “Show all”. */
-  const wireProjectFilters = () => {
-    const box = document.getElementById("project-filters");
-    if (!box) return;
-    const cards = [...document.querySelectorAll(".project-grid > .card")];
-    const status = document.getElementById("filter-status"), empty = document.getElementById("filter-empty");
-    const note = document.getElementById("area-note"), more = document.getElementById("show-all-projects");
-    const areaText = new Map(list(D.researchAreas).map((a) => [a.id, a]));
-    const C = (D.researchSections || {}).projects || {};
-    areaText.set(COLLAB, { title: C.collabLabel || "Collaborations", text: C.collabNote || "" });
-    const on = { area: "" };
-    let all = !more;
-    const update = () => {
-      const filtering = on.area;
-      let n = 0;
-      cards.forEach((c) => {
-        const match = !on.area || (on.area === COLLAB ? Boolean(c.dataset.collab) : c.dataset.areas.split(" ").includes(on.area));
-        const show = match && (filtering || all || !c.dataset.extra);
-        c.hidden = !show; if (show) n++;
-      });
-      if (more) more.parentNode.hidden = Boolean(filtering) || all;
-      empty.hidden = n > 0;
-      const a = areaText.get(on.area);
-      note.hidden = !a;
-      if (a) note.innerHTML = `${a.note ? `<span>${esc(a.note)}</span>` : ""}<b>${emph(a.title)}</b>${a.text ? ` ${rich(a.text)}` : ""}${a.labUrl ? ` ${extLink(a.labUrl, "See the case study on the U&amp;AI Lab site", a.title)}` : ""}`;
-      status.textContent = `${n} project${n === 1 ? "" : "s"} shown`;
-    };
-    const set = (kind, value) => {
-      on[kind] = value;
-      box.querySelectorAll(`button[data-filter="${kind}"]`).forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.value === value)));
-      update();
-    };
-    box.addEventListener("click", (e) => { const b = e.target.closest("button[data-filter]"); if (b) set(b.dataset.filter, b.dataset.value); });
-    document.querySelectorAll(".area-link").forEach((l) => l.addEventListener("click", () => set("area", l.dataset.area)));
-    const start = param("area");
-    if (start && areaText.has(start)) set("area", start);
-    if (more) more.addEventListener("click", () => { all = true; update(); const next = cards.find((c) => c.dataset.extra); if (next) { const a = next.querySelector("a"); if (a) a.focus(); } });
-    update();
-  };
-
   pages.project = () => {
     const p = projects.get(param("id"));
     if (!p) return notFound("Project");
@@ -400,9 +364,9 @@
     const facts = [
       ["Type", esc(p.type)],
       ["Years", esc(p.years)],
-      ["Section", g ? esc(g.title) : ""],
-      ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => `<a class="inline-link" href="research.html?area=${encodeURIComponent(a.id)}#projects">${emph(a.title)}</a>`).join("<br>")],
-      ["Collaboration", p.ledBy ? `Led by ${rich(p.ledBy)}<br><a class="inline-link" href="research.html?area=${COLLAB}#projects">All collaborations</a>` : ""],
+      ["Section", g ? `<a class="inline-link" href="research.html#type-${esc(g.id)}">${esc(g.title)}</a>` : ""],
+      ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => emph(a.title)).join("<br>")],
+      ["Collaboration", p.ledBy ? `Led by ${rich(p.ledBy)}` : ""],
       ["Dr. Fan’s role", rich(p.role)],
       ["With", esc(p.collaborators)],
       ["Keywords", list(p.keywords).length ? `<ul class="chips">${p.keywords.map((k) => `<li class="chip">${esc(k)}</li>`).join("")}</ul>` : ""],
@@ -492,9 +456,10 @@
     });
     const index = [].concat(
       D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, p.ledBy, p.role, p.ledBy ? "collaboration collaborations" : "", list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
-      list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: `research.html?area=${encodeURIComponent(a.id)}#projects`, text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
+      list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: "research.html#projects", text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
+      list(D.researchPublications).map((x) => ({ group: "Research", title: plain(x.text).replace(/^[^“]*“|”.*$/g, "") || plain(x.text).slice(0, 80), url: "research.html#publications", text: plain(x.text), hay: [x.text, x.kind, x.year] })),
       list(D.researchLabs).map((l) => ({ group: "Research", title: plain(l.title), url: "research.html#labs", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
-      D.projects.some((p) => p.ledBy) ? [{ group: "Research", title: "Collaborations", url: `research.html?area=${COLLAB}#projects`, text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
+      D.projects.some((p) => p.ledBy) ? [{ group: "Research", title: "Collaborations", url: "research.html#type-collaborations", text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
       [{ group: "Research", title: "Leadership, affiliations, and impact", url: "research.html#labs", text: "Leadership and affiliations, and knowledge mobilization and impact", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" "), list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],
       D.news.map((n) => ({ group: "News and events", title: plain(n.title), url: n.url || "news.html", text: plain(n.body), hay: [n.title, plain(n.body), n.location] })),
       D.media.map((r) => ({ group: "Media", title: plain(r.title), url: r.url || "news.html#media", text: plain(r.venue), hay: [r.title, r.venue, r.type] })),
@@ -547,13 +512,28 @@
   document.getElementById("site-header").innerHTML = `
     <div class="wrap hd-row">
       <div class="hd-left">
+        <button type="button" class="burger" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="b-open" d="M3 6.5h18M3 12h18M3 17.5h18" stroke="currentColor" stroke-width="1.8" fill="none"/><path class="b-close" d="M5.5 5.5l13 13M18.5 5.5l-13 13" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="visually-hidden">Menu</span></button>
         <a class="search-link" href="search.html"${page === "search" ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="1.8"/></svg><span class="visually-hidden">Search</span></a>
       </div>
       <a class="logo" href="index.html">${logoHtml}</a>
     </div>
-    <nav class="wrap quick" aria-label="Main">
+    <nav class="wrap quick" id="main-nav" aria-label="Main">
       ${NAV.map(([h, l, k]) => `<a href="${h}"${k === navKey ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${labLink}
     </nav>`;
+
+  /* Phones and tablets: the burger button opens and closes the main menu. */
+  (() => {
+    const btn = document.querySelector("#site-header .burger"), nav = document.getElementById("main-nav");
+    if (!btn || !nav) return;
+    const setOpen = (open, focusBtn) => {
+      btn.setAttribute("aria-expanded", String(open));
+      nav.classList.toggle("open", open);
+      if (!open && focusBtn) btn.focus();
+    };
+    btn.addEventListener("click", () => { const open = btn.getAttribute("aria-expanded") !== "true"; setOpen(open); if (open) { const first = nav.querySelector("a"); if (first) first.focus(); } });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) setOpen(false, true); });
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+  })();
 
   /* ---------- footer ---------- */
 
@@ -600,7 +580,6 @@
     });
   };
   if (page === "search") initSearch();
-  if (page === "research") wireProjectFilters();
   if (page === "cv") { const b = document.getElementById("print-cv"); if (b) b.addEventListener("click", () => window.print()); }
   italicize(document.body);
   new MutationObserver((changes) => changes.forEach((c) => c.addedNodes.forEach((x) => {
