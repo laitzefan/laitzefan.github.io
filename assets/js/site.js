@@ -465,7 +465,7 @@
     `<span>© ${new Date().getFullYear()} ${esc(S.copyrightHolder || S.name)}</span>`,
     S.privacyNote ? `<span>${esc(S.privacyNote)}</span>` : "",
     `<a href="accessibility.html">Accessibility</a>`,
-    S.lastUpdated ? `<span>Last updated ${timeTag(S.lastUpdated)}</span>` : ""
+    S.lastUpdated ? `<span>Last updated <time datetime="${esc(String(S.lastUpdated).slice(0, 7))}">${esc(parseDate(S.lastUpdated).toLocaleDateString("en-CA", { month: "long", year: "numeric" }))}</time></span>` : ""
   ].filter(Boolean).join("");
   const elsewhere = list(S.links).filter((l) => l && l.url);
   document.getElementById("site-footer").innerHTML = `
