@@ -39,7 +39,7 @@ SITE.site = {
     { label: "Waterloo profile (English)", url: "https://uwaterloo.ca/english/profiles/lai-tze-fan" }
   ],
   landAcknowledgement: "Lai-Tze Fan works on the traditional territory of the Attawandaron (Neutral), Anishnaabeg, and Haudenosaunee peoples. The University of Waterloo is situated on the Haldimand Tract, land promised and given to Six Nations, which includes six miles on each side of the Grand River.",
-  lastUpdated: "2026-12-13",
+  lastUpdated: "2026-12-14",
   copyrightHolder: "Lai-Tze Fan",
   privacyNote: "This site does not use cookies, tracking, or analytics."
 };

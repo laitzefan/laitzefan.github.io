@@ -49,7 +49,7 @@ SITE.researchSections = {
       { value: "32", label: "grants, 16 as Principal Investigator" },
       { value: "21", label: "refereed publications: journal articles, book chapters, and conference proceedings" },
       { value: "2", label: "edited books" },
-      { value: "24", label: "research-creation: artworks based on research" }
+      { value: "24", label: "research-creation works: art based on research" }
     ] },
   engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
   labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
