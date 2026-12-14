@@ -110,20 +110,19 @@ SITE.researchEngagement = {
     ] },
     { title: "Partners and organizations", items: [
       "Google, through the Future of Work Institute",
+      "Cohere AI",
       "Communitech Hub, with responsible AI workshops for co-operative education students in its AI@Work program",
       "Canadian Association of Science Centres",
-      "Royal Canadian Institute for Science and the Gairdner Foundation",
+      "Royal Canadian Institute for Science",
       "Canadian International Council, at the Couchiching Conference",
-      "Perimeter Institute and the Balsillie School of International Affairs, with the TRuST Network",
-      "Ontario Council of University Libraries",
-      "The GLOCAL Foundation of Canada",
-      "Breathing Games, an international non-profit for respiratory health"
+      "Perimeter Institute for Theoretical Physics",
+      "Balsillie School of International Affairs, with the TRuST Network",
+      "Centre for International Governance Innovation"
     ] },
     { title: "Youth and the public", items: [
-      "AI workshops for 250 students at Sunnyside Middle School, Kitchener, leading to a public exhibition and a co-authored article",
+      "Sunnyside Middle School, Kitchener, leading to a public exhibition and a co-authored article",
       "Canadian Youth STEM Conference",
-      "Youth Tech Labs Demo Day, Waterloo Region Museum",
-      "Communihacks, a student-led non-profit in Waterloo Region",
+      "Youth Tech Labs, Waterloo Region",
       "Public debates and lectures, such as the Inaugural Groarke Debate at Trent University and the TRuST Network’s public lecture series",
       "Radio, print, and online media, including *The Globe and Mail* and CBC"
     ] }

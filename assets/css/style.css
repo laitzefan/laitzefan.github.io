@@ -554,3 +554,6 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media (max-width: 40rem) { .area-list, .lead-list { grid-template-columns: minmax(0, 1fr); } }
 .area-list p.area-lab { margin-top: 0.45rem; font-size: 0.85rem; font-weight: 600; color: var(--ink); }
 .aff-list .appt-place a { color: inherit; }
+
+/* Project pages: justified main text on wide screens only (phones stay left-aligned). */
+@media (min-width: 40rem) { [data-page="project"] .split .prose p { text-align: justify; hyphens: manual; } }
