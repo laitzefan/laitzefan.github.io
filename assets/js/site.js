@@ -311,13 +311,6 @@
       return `<section class="wrap wide-sec res-sec${cls ? " " + cls : ""}" aria-labelledby="${id}">${t.eyebrow ? `<p class="eyebrow">${esc(t.eyebrow)}</p>` : ""}<h2 id="${id}">${esc(t.title || fallback)}</h2>${t.intro ? `<p class="res-note">${rich(t.intro)}</p>` : ""}${body}</section>`;
     };
     const parts = [];
-    if (areas.length) parts.push(["areas", title("areas", "Research areas"), sec("areas", "areas", "Research areas", `<ul class="area-list">${areas.map((a) => `
-      <li id="area-${esc(a.id)}">
-        <p class="area-label">${esc(a.note || "")}</p>
-        <h3><a class="area-link" href="#projects" data-area="${esc(a.id)}">${emph(a.title)}</a></h3>
-        ${a.text ? `<p>${rich(a.text)}</p>` : ""}
-        ${a.labUrl ? `<p class="area-lab">${extLink(a.labUrl, "See the case study on the U&amp;AI Lab site", a.title)}</p>` : ""}
-      </li>`).join("")}</ul>`, "compact-sec")]);
     if (D.projects.length) {
       const usedAreas = areas.filter((a) => D.projects.some((p) => list(p.areas).includes(a.id)));
       const show = Number((T.projects || {}).show) || 0;
@@ -333,6 +326,10 @@
         <p class="empty" id="filter-empty" hidden>No projects in this area yet.</p>
         ${extra ? `<p class="show-all-row"><button type="button" class="pill" id="show-all-projects">Show all ${extra} projects</button></p>` : ""}`)]);
     }
+    if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
+      `${list(eng.figures).length ? `<ul class="figures">${eng.figures.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : ""}
+      <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
+      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
     if (labs.length || affs.length) parts.push(["labs", title("labs", "Leadership and affiliations"), sec("labs", "labs", "Leadership and affiliations",
       (labs.length ? `<ul class="lead-list">${labs.map((l) => `<li>
         <h3>${l.url ? extLink(l.url, emph(l.title), l.title) : emph(l.title)}</h3>
@@ -341,10 +338,6 @@
         ${list(l.text).length ? `<details class="more-details"><summary>Read more<span class="visually-hidden"> about ${emph(l.title)}</span></summary>${paras(l.text)}</details>` : ""}
       </li>`).join("")}</ul>` : "") +
       (affs.length ? `<details class="more-details aff-details"><summary>Affiliations (${affs.length})</summary><ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : a.url ? extLink(a.url, rich(a.place), a.place) : rich(a.place)}</span>` : ""}</li>`).join("")}</ul></details>` : ""), "compact-sec")]);
-    if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
-      `${list(eng.figures).length ? `<ul class="figures">${eng.figures.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : ""}
-      <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
-      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
     return head("Research", D.researchIntro) +
       (parts.length > 1 ? `<nav class="wrap jump" aria-label="Research sections"><ul class="chips">${parts.map(([id, t]) => `<li><a class="chip" href="#${id}">${esc(t)}</a></li>`).join("")}</ul></nav>` : "") +
       parts.map((x) => x[2]).join("") +
@@ -383,6 +376,8 @@
     };
     box.addEventListener("click", (e) => { const b = e.target.closest("button[data-filter]"); if (b) set(b.dataset.filter, b.dataset.value); });
     document.querySelectorAll(".area-link").forEach((l) => l.addEventListener("click", () => set("area", l.dataset.area)));
+    const start = param("area");
+    if (start && areaText.has(start)) set("area", start);
     if (more) more.addEventListener("click", () => { all = true; update(); const next = cards.find((c) => c.dataset.extra); if (next) { const a = next.querySelector("a"); if (a) a.focus(); } });
     update();
   };
@@ -396,7 +391,7 @@
       ["Type", esc(p.type)],
       ["Years", esc(p.years)],
       ["Section", g ? esc(g.title) : ""],
-      ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => `<a class="inline-link" href="research.html#area-${esc(a.id)}">${emph(a.title)}</a>`).join("<br>")],
+      ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => `<a class="inline-link" href="research.html?area=${encodeURIComponent(a.id)}#projects">${emph(a.title)}</a>`).join("<br>")],
       ["With", esc(p.collaborators)],
       ["Keywords", list(p.keywords).length ? `<ul class="chips">${p.keywords.map((k) => `<li class="chip">${esc(k)}</li>`).join("")}</ul>` : ""],
       ["Links", list(p.links).map((l) => extLink(l.url, esc(l.label), p.title)).join("<br>")]
@@ -485,7 +480,7 @@
     });
     const index = [].concat(
       D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
-      list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: `research.html#area-${a.id}`, text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
+      list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: `research.html?area=${encodeURIComponent(a.id)}#projects`, text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
       list(D.researchLabs).map((l) => ({ group: "Research", title: plain(l.title), url: "research.html#labs", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
       [{ group: "Research", title: "Leadership, affiliations, and impact", url: "research.html#labs", text: "Leadership and affiliations, and knowledge mobilization and impact", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" "), list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],
       D.news.map((n) => ({ group: "News and events", title: plain(n.title), url: n.url || "news.html", text: plain(n.body), hay: [n.title, plain(n.body), n.location] })),

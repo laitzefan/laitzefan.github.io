@@ -32,20 +32,19 @@ SITE.researchGroups = [
 
 /*
   The Research page, top to bottom:
-  1. researchAreas: Dr. Fan’s areas of inquiry. "note" marks an area that is also a U&AI Lab case study,
-     and "labUrl" links to that case study on the Lab site. Clicking an area shows its projects.
-  2. The project cards (SITE.projects below). The first 12 show, then a “Show all” button.
+  1. The project cards (SITE.projects below). The first 12 show, then a “Show all” button.
+     researchAreas are the “Area” filter buttons above the cards: choosing one shows its projects and its description.
+     "note" marks an area that is also a U&AI Lab case study, and "labUrl" links to that case study on the Lab site.
      Each project lists its areas in "areas". Its "type" shows as the label on its card.
+  2. researchEngagement: impact (who the work reaches).
   3. researchLabs and researchAffiliations: leadership and affiliations.
-  4. researchEngagement: knowledge mobilization and impact.
   The small red label above each section is its "eyebrow".
   Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
-  areas: { title: "Research areas", eyebrow: "Areas of inquiry" },
   projects: { title: "Projects", eyebrow: "Research outputs", show: 12 },
-  labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" },
-  engagement: { title: "Policy, partners, and the public", eyebrow: "Knowledge mobilization and impact" }
+  engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
+  labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
 };
 
 SITE.researchAreas = [
@@ -67,7 +66,7 @@ SITE.researchAreas = [
 SITE.researchLabs = [
   { title: "U&AI Lab", role: "Founder and Director, since 2022",
     short: "Responsible AI design, AI literacy, and AI governance and policy.",
-    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of the research areas above are its case studies."],
+    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of the research areas are its case studies."],
     url: "https://uai-lab.github.io/", linkText: "Visit the U&AI Lab" },
   { title: "TRuST Scholarly Network", role: "Co-Director, with Nobel Laureate Donna Strickland, since 2025",
     short: "Informed public trust in science, technology, and health.",
