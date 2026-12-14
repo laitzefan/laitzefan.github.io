@@ -84,12 +84,7 @@ SITE.researchLabs = [
     text: ["New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
       "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026). Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), and she has co-written articles on trust in science and on AI, misinformation, and trust."],
     url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST",
-    page: "project.html?id=trust", pageText: "TRuST project page" },
-  { title: "The Decameron Collective", role: "Member, since 2020",
-    short: "A feminist research-creation collective of nine scholars and artists, led by Monique Tschofen.",
-    text: ["Since March 2020, the Decameron Collective has collaborated, co-created, and curated weekly. Its digital storyworlds include the virtual gallery *Decameron 2.0* (2022), the VR world *Memory Eternal* (2023), winner of a 2023 Digital Humanities Award, and the augmented reality installation *Metamorphoses: Love Letters to Shared Futures* (2025)."],
-    url: "https://www.decameroncollective.com/", linkText: "Visit the Decameron Collective",
-    page: "project.html?id=decameron-collective", pageText: "Decameron Collective project page" }
+    page: "project.html?id=trust", pageText: "TRuST project page" }
 ];
 
 /* Other affiliations: one line each. "url" links the place; "links" lists several. */
@@ -100,6 +95,7 @@ SITE.researchAffiliations = [
   { role: "Axis Director", place: "Revue 3.0, Université de Montréal", url: "https://revue30.org/" },
   { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo", url: "https://criticalmedia.uwaterloo.ca/crimelab/" },
   { role: "Board of Directors", place: "Electronic Literature Organization", url: "https://eliterature.org/" },
+  { role: "Member", place: "The Decameron Collective", url: "https://www.decameroncollective.com/" },
   { role: "Faculty Researcher", place: "Games Institute, University of Waterloo", url: "https://uwaterloo.ca/games-institute/" },
   { role: "Editor", place: "*electronic book review* and *the digital review*", links: [{ label: "*electronic book review*", url: "https://electronicbookreview.com/" }, { label: "*the digital review*", url: "https://thedigitalreview.com/" }] }
 ];
