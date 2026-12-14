@@ -17,7 +17,8 @@
 
 window.SITE = window.SITE || {};
 
-SITE.researchIntro = "Research projects, edited collections, and research-creation, grouped as in the [CV](cv.html). Each project has its own page.";
+/* The Research page has no opening paragraph. Text written here would show under the heading. */
+SITE.researchIntro = "";
 
 /* The sections of the Research page, in order. */
 SITE.researchGroups = [
@@ -29,10 +30,99 @@ SITE.researchGroups = [
   { id: "research-creation", title: "Research-creation and artistic works", description: "" }
 ];
 
+/*
+  The Research page, top to bottom:
+  1. researchAreas: what Dr. Fan studies. The first four match the U&AI Lab’s case studies (labUrl links to each one).
+     "projects" is a short line of links: to a project here, write [Title](project.html?id=its-id).
+  2. researchLabs and researchAffiliations: where the work happens.
+  3. The project cards (SITE.projects below). Each project lists its research areas in "areas",
+     and researchTypes groups the CV sections into the “Type” filter buttons.
+  4. researchEngagement: policy and public engagement, international roles first.
+  The small red label above each section is its "eyebrow".
+*/
+SITE.researchSections = {
+  areas: { title: "Research areas", eyebrow: "What she studies", intro: "Through the U&AI Lab, Dr. Fan’s research on AI follows four case studies." },
+  labs: { title: "Labs, centres, and networks", eyebrow: "Where the work happens" },
+  projects: { title: "Projects", eyebrow: "What she has made" },
+  engagement: { title: "Policy and public engagement", eyebrow: "Who it reaches" }
+};
+
+SITE.researchAreas = [
+  { id: "unseen-labour", label: "Case study 1", title: "Unseen Labour", subtitle: "AI assistants and large language models",
+    text: "How AI assistants are designed to perform gendered, subservient labour, from the typewriter to Alexa, and what generative AI changes for writing and creativity.",
+    projects: "[*Unseen Hands*](project.html?id=unseen-hands), [AI, Writing, and Creativity](https://uai-lab.github.io/project.html?id=ai-writing-creativity)",
+    labUrl: "https://uai-lab.github.io/research.html#case-study-software" },
+  { id: "unseen-faces", label: "Case study 2", title: "Unseen Faces", subtitle: "AI facial recognition, data, and biases",
+    text: "How facial recognition systems trained on data that lacks racial diversity can produce discrimination, and how companies describe the ethics of their own AI.",
+    projects: "[Interdisciplinary Approaches toward Responsible Facial Recognition AI](https://uai-lab.github.io/project.html?id=responsible-frt), [PRRISM](https://uai-lab.github.io/project.html?id=prrism)",
+    labUrl: "https://uai-lab.github.io/research.html#case-study-data" },
+  { id: "unseen-matters", label: "Case study 3", title: "Unseen Matters", subtitle: "AI hardware and the environment",
+    text: "The natural resources, computing practices, and labour behind AI hardware, and the planned obsolescence that hides them from users.",
+    projects: "[*Hands in the Stack*](https://uai-lab.github.io/project.html?id=hands-in-the-stack), [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), [Open (Re)source](project.html?id=open-resource)",
+    labUrl: "https://uai-lab.github.io/research.html#case-study-hardware" },
+  { id: "making-ai-visible", label: "Case study 4", title: "Making AI Visible", subtitle: "Responsible AI and public trust",
+    text: "Workshops, games, tools, and policy advice that build critical AI literacy and informed public trust among students, educators, policymakers, and the public.",
+    projects: "the TRuST Network, [AI Literacy and Public Education](https://uai-lab.github.io/project.html?id=ai-literacy), [Youth AI literacy toolkit](https://uai-lab.github.io/project.html?id=ai-image-literacy), [*Find Yourself*](project.html?id=find-yourself)",
+    labUrl: "https://uai-lab.github.io/research.html#case-study-public" },
+  { id: "storytelling", label: "Beyond the Lab", title: "Digital storytelling, publishing, and pedagogy", wide: true,
+    text: "Electronic literature, open-access scholarly publishing, and critical and creative teaching with digital tools, through *electronic book review*, *the digital review*, the Electronic Literature Organization, and the Center for Digital Narrative.",
+    projects: "[“Critical Making, Critical Design”](project.html?id=critical-making-critical-design), [*EnTwine*](project.html?id=entwine), [*Post-Digital*](project.html?id=post-digital), [“Dial”](project.html?id=dial), [The Decameron Collective](project.html?id=decameron-collective)" }
+];
+
+/* What Dr. Fan leads: a paragraph each. */
+SITE.researchLabs = [
+  { title: "U&AI Lab", role: "Founder and Director, since 2022",
+    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Its four case studies are listed under Research areas."],
+    url: "https://uai-lab.github.io/", linkText: "Visit the U&AI Lab" },
+  { title: "TRuST Scholarly Network", role: "Co-Director, with Nobel Laureate Donna Strickland, since 2025",
+    text: ["New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
+      "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026). Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), and she has co-written articles on trust in science and on AI, misinformation, and trust."],
+    url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST" }
+];
+
+/* Other affiliations: one line each. */
+SITE.researchAffiliations = [
+  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen" },
+  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google" },
+  { role: "Faculty Researcher", place: "Waterloo.AI Institute" },
+  { role: "Axis Director", place: "Revue 3.0, Université de Montréal" },
+  { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo" },
+  { role: "Board of Directors", place: "Electronic Literature Organization" },
+  { role: "Faculty Researcher", place: "Games Institute, University of Waterloo" },
+  { role: "Editor", place: "*electronic book review* and *the digital review*" }
+];
+
+/* The “Type” filter on the Project cards: each type collects one or more CV sections (researchGroups above). */
+SITE.researchTypes = [
+  { id: "funded", title: "Funded research", groups: ["research-projects"] },
+  { id: "publications", title: "Books and journal issues", groups: ["edited-books", "special-issues", "works-in-progress"] },
+  { id: "creation", title: "Research-creation", groups: ["electronic-literature", "research-creation"] }
+];
+
+SITE.researchEngagement = {
+  columns: [
+    { title: "International", items: [
+      "AI consultant, International Science Council, and member of its Global Roster of Experts",
+      "Consultant, United Nations Development Programme, for its Strategic Plan (2026–2029)",
+      "AI consultant, UN Environment Programme and International Science Council report"
+    ] },
+    { title: "In Canada", items: [
+      "Delegate, Science Meets Parliament (2024), consulting Members of Parliament on AI governance",
+      "Advisory group, AI Early Warning System working group, Public Health Agency of Canada",
+      "Doctoral Research Supervisor, Digital Policy Hub, Centre for International Governance Innovation"
+    ] }
+  ],
+  links: [
+    { href: "news.html#media", text: "Talks and media" },
+    { href: "resources.html", text: "Tools and teaching materials" }
+  ]
+};
+
 SITE.projects = [
   {
     id: "uai-lab",
     group: "research-projects",
+    areas: ["unseen-labour", "unseen-faces", "unseen-matters", "making-ai-visible"],
     title: "The U&AI Lab",
     years: "2023–present",
     type: "Research lab",
@@ -55,6 +145,7 @@ SITE.projects = [
   {
     id: "value-of-narratives",
     group: "research-projects",
+    areas: ["storytelling"],
     title: "The Value of Narratives in a Reflexive Digital Humanities",
     years: "2015–2018",
     type: "Research project",
@@ -78,6 +169,7 @@ SITE.projects = [
   {
     id: "digital-making-practice",
     group: "research-projects",
+    areas: ["storytelling"],
     title: "Digital Making & Practice",
     years: "2018",
     type: "Pedagogy project",
@@ -97,6 +189,7 @@ SITE.projects = [
   {
     id: "entwine",
     group: "edited-books",
+    areas: ["storytelling"],
     title: "*EnTwine: Critical and Creative Teaching with Twine*",
     years: "2021–2026",
     type: "Edited book",
@@ -116,6 +209,7 @@ SITE.projects = [
   {
     id: "post-digital",
     group: "edited-books",
+    areas: ["storytelling"],
     title: "*Post-Digital: Dialogues and Debates from* electronic book review",
     years: "2020",
     type: "Edited book",
@@ -138,6 +232,7 @@ SITE.projects = [
   {
     id: "critical-making-critical-design",
     group: "special-issues",
+    areas: ["storytelling"],
     title: "“Critical Making, Critical Design”",
     years: "2021",
     type: "Double journal issue",
@@ -157,6 +252,7 @@ SITE.projects = [
   {
     id: "decoding-canadian-digital-poetics",
     group: "special-issues",
+    areas: ["storytelling"],
     title: "“Decoding Canadian Digital Poetics”",
     years: "2021",
     type: "Journal issue",
@@ -176,6 +272,7 @@ SITE.projects = [
   {
     id: "dial",
     group: "electronic-literature",
+    areas: ["storytelling"],
     title: "“Dial”",
     years: "2020",
     type: "Generative poem",
@@ -196,6 +293,7 @@ SITE.projects = [
   {
     id: "unseen-hands",
     group: "works-in-progress",
+    areas: ["unseen-labour"],
     title: "*Unseen Hands*",
     years: "2019–present",
     type: "Monograph in development",
@@ -219,6 +317,7 @@ SITE.projects = [
   {
     id: "the-intermedial",
     group: "works-in-progress",
+    areas: ["storytelling"],
     title: "*The Intermedial*",
     years: "2018 (on hiatus)",
     type: "Monograph in development",
@@ -241,6 +340,7 @@ SITE.projects = [
   {
     id: "decameron-collective",
     group: "research-creation",
+    areas: ["storytelling"],
     title: "The Decameron Collective",
     years: "2020–present",
     type: "Research-creation group",
@@ -267,6 +367,7 @@ SITE.projects = [
   {
     id: "find-yourself",
     group: "research-creation",
+    areas: ["making-ai-visible"],
     title: "*Find Yourself*",
     years: "2021–2023",
     type: "VR application",
@@ -288,6 +389,7 @@ SITE.projects = [
   {
     id: "masked-making",
     group: "research-creation",
+    areas: ["storytelling"],
     title: "*Masked Making*",
     years: "2021–2022",
     type: "Digital installation",
@@ -310,6 +412,7 @@ SITE.projects = [
   {
     id: "e-waste-peep-show",
     group: "research-creation",
+    areas: ["unseen-matters"],
     title: "*e-Waste Peep Show*",
     years: "2018–2020",
     type: "Research-creation installation",
@@ -336,6 +439,7 @@ SITE.projects = [
   {
     id: "global-urban-wilds",
     group: "research-creation",
+    areas: ["storytelling"],
     title: "*Global Urban Wilds*",
     years: "2016–2021",
     type: "Research-creation application",
@@ -361,6 +465,7 @@ SITE.projects = [
   {
     id: "breathing-games",
     group: "research-creation",
+    areas: ["storytelling"],
     title: "Breathing Games",
     years: "2016–2017",
     type: "Research-creation project",
@@ -385,6 +490,7 @@ SITE.projects = [
   {
     id: "open-resource",
     group: "research-creation",
+    areas: ["unseen-matters"],
     title: "Open (Re)source",
     years: "2016",
     type: "Research-creation game",
