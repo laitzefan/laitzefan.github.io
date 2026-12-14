@@ -288,8 +288,8 @@
       (list(T.statement).length || list(T.courses).length ? split("teaching", "Teaching and training", `<div class="prose">${paras(T.statement)}</div>
         ${list(T.courses).length ? `<h3>${esc(T.coursesTitle || "Recent courses")}</h3><ul class="plain-list">${T.courses.map((c) => `<li><p>${rich(c.title)}</p>${c.detail ? `<p class="sub">${rich(c.detail)}</p>` : ""}</li>`).join("")}</ul>` : ""}
         <p class="more-link">${arrow("cv.html#cv-courses-taught", "All courses taught (CV)")}</p>`) : "") +
-      wide("bios", "Bios and photos", `<p class="res-note">${rich(B.biosNote || "")}</p>
-        ${B.biosPdf ? `<p class="bio-downloads"><a class="pill" href="${esc(B.biosPdf)}" target="_blank" rel="noopener">Bios: 50, 100, 250, and 500 words (PDF)<span class="visually-hidden">, opens in a new tab</span></a></p>` : ""}
+      wide("bios", "Speaker and media kit", `<p class="res-note">${rich(B.biosNote || "")}</p>
+        ${B.biosPdf ? `<p class="bio-downloads"><a class="pill" href="${esc(B.biosPdf)}" target="_blank" rel="noopener">Speaker bios: 50, 100, 250, and 500 words (PDF)<span class="visually-hidden">, opens in a new tab</span></a></p>` : ""}
         ${list(B.photos).length ? `<h3 class="visually-hidden">Photos</h3><ul class="photo-pack">${B.photos.map((ph, i) => `<li><img src="${esc(ph.src)}" alt="${esc(ph.alt)}" loading="lazy"><a class="pill" href="${esc(ph.src)}" download><span>Download (JPEG)</span><span class="visually-hidden">: ${esc(ph.alt)}</span></a></li>`).join("")}</ul>` : ""}`);
   };
 
@@ -475,7 +475,7 @@
         ${S.role ? `<p style="margin-top:0.75rem">${rich(S.role)}</p>` : ""}
         ${S.email ? `<p style="margin-top:0.75rem"><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>` : ""}
       </div>
-      <nav aria-labelledby="ft-nav"><h2 id="ft-nav">Explore</h2><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${esc(l)}</a></li>`).join("")}${labLink ? `<li>${labLink}</li>` : ""}<li><a href="biography.html#bios">Bios and photos</a></li></ul></nav>
+      <nav aria-labelledby="ft-nav"><h2 id="ft-nav">Explore</h2><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${esc(l)}</a></li>`).join("")}${labLink ? `<li>${labLink}</li>` : ""}<li><a href="biography.html#bios">Speaker and media kit</a></li></ul></nav>
       ${elsewhere.length ? `<nav aria-labelledby="ft-links"><h2 id="ft-links">Elsewhere</h2><ul class="arrow-list">${elsewhere.map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul></nav>` : ""}
       ${S.landAcknowledgement ? `<div><h2>Land acknowledgement</h2><p class="land-ack">${esc(S.landAcknowledgement)}</p></div>` : ""}
     </div>
