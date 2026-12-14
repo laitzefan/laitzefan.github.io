@@ -32,8 +32,9 @@ SITE.researchGroups = [
 
 /*
   The Research page, top to bottom:
-  1. researchAreas: what Dr. Fan studies. The first four match the U&AI Lab’s case studies (labUrl links to each one).
+  1. researchAreas: what Dr. Fan studies. The first four match the U&AI Lab’s case studies.
      "projects" is a short line of links: to a project here, write [Title](project.html?id=its-id).
+     Link only to pages on this site: visitors are not expected to go to the U&AI Lab site.
   2. researchLabs and researchAffiliations: where the work happens.
   3. The project cards (SITE.projects below). Each project lists its research areas in "areas",
      and researchTypes groups the CV sections into the “Type” filter buttons.
@@ -50,20 +51,16 @@ SITE.researchSections = {
 SITE.researchAreas = [
   { id: "unseen-labour", label: "Case study 1", title: "Unseen Labour", subtitle: "AI assistants and large language models",
     text: "How AI assistants are designed to perform gendered, subservient labour, from the typewriter to Alexa, and what generative AI changes for writing and creativity.",
-    projects: "[*Unseen Hands*](project.html?id=unseen-hands), [AI, Writing, and Creativity](https://uai-lab.github.io/project.html?id=ai-writing-creativity)",
-    labUrl: "https://uai-lab.github.io/research.html#case-study-software" },
+    projects: "[*Unseen Hands*](project.html?id=unseen-hands), [AI, Writing, and Creativity](project.html?id=ai-writing-creativity)" },
   { id: "unseen-faces", label: "Case study 2", title: "Unseen Faces", subtitle: "AI facial recognition, data, and biases",
     text: "How facial recognition systems trained on data that lacks racial diversity can produce discrimination, and how companies describe the ethics of their own AI.",
-    projects: "[Interdisciplinary Approaches toward Responsible Facial Recognition AI](https://uai-lab.github.io/project.html?id=responsible-frt), [PRRISM](https://uai-lab.github.io/project.html?id=prrism)",
-    labUrl: "https://uai-lab.github.io/research.html#case-study-data" },
+    projects: "[Interdisciplinary Approaches toward Responsible Facial Recognition AI](project.html?id=responsible-frt)" },
   { id: "unseen-matters", label: "Case study 3", title: "Unseen Matters", subtitle: "AI hardware and the environment",
     text: "The natural resources, computing practices, and labour behind AI hardware, and the planned obsolescence that hides them from users.",
-    projects: "[*Hands in the Stack*](https://uai-lab.github.io/project.html?id=hands-in-the-stack), [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), [Open (Re)source](project.html?id=open-resource)",
-    labUrl: "https://uai-lab.github.io/research.html#case-study-hardware" },
+    projects: "[*Hands in the Stack*](project.html?id=hands-in-the-stack), [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), [Open (Re)source](project.html?id=open-resource)" },
   { id: "making-ai-visible", label: "Case study 4", title: "Making AI Visible", subtitle: "Responsible AI and public trust",
     text: "Workshops, games, tools, and policy advice that build critical AI literacy and informed public trust among students, educators, policymakers, and the public.",
-    projects: "the TRuST Network, [AI Literacy and Public Education](https://uai-lab.github.io/project.html?id=ai-literacy), [Youth AI literacy toolkit](https://uai-lab.github.io/project.html?id=ai-image-literacy), [*Find Yourself*](project.html?id=find-yourself)",
-    labUrl: "https://uai-lab.github.io/research.html#case-study-public" },
+    projects: "[the TRuST Network](research.html#labs), [AI Literacy and Public Education](project.html?id=ai-literacy), [*Find Yourself*](project.html?id=find-yourself)" },
   { id: "storytelling", label: "Beyond the Lab", title: "Digital storytelling, publishing, and pedagogy", wide: true,
     text: "Electronic literature, open-access scholarly publishing, and critical and creative teaching with digital tools, through *electronic book review*, *the digital review*, the Electronic Literature Organization, and the Center for Digital Narrative.",
     projects: "[“Critical Making, Critical Design”](project.html?id=critical-making-critical-design), [*EnTwine*](project.html?id=entwine), [*Post-Digital*](project.html?id=post-digital), [“Dial”](project.html?id=dial), [The Decameron Collective](project.html?id=decameron-collective)" }
@@ -141,6 +138,72 @@ SITE.projects = [
     ],
     outputs: [],
     links: [{ label: "U&AI Lab website", url: "https://uai-lab.github.io/" }]
+  },
+  {
+    id: "hands-in-the-stack",
+    group: "research-creation",
+    areas: ["unseen-matters"],
+    title: "*Hands in the Stack*",
+    years: "2024–present",
+    type: "VR game",
+    collaborators: "U&AI Lab",
+    image: "",
+    summary: "An immersive VR game about the environmental and labour costs of AI hardware.",
+    description: [
+      "Drawing on the U&AI Lab’s research into the natural resources, unsustainable computing practices, and unethical labour behind AI hardware, *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain* responds to the design ideologies of planned obsolescence and obfuscation that keep these costs out of view. The research stems from Dr. Fan’s early work on e-waste, natural resources, and invisible labour, such as [*e-Waste Peep Show*](project.html?id=e-waste-peep-show).",
+      "The game was built in three stages: a visual storyboard translating research into narrative, an HTML proof of concept for play testing, and an immersive VR game built in Unity. Lab members first assessed how well the research translated into story, and 25 participants then evaluated the proof of concept through an anonymous survey on time spent in the game, narrative clarity, and knowledge gained. A final version is in progress."
+    ],
+    outputs: []
+  },
+  {
+    id: "responsible-frt",
+    group: "research-projects",
+    areas: ["unseen-faces"],
+    title: "Interdisciplinary Approaches toward Responsible Facial Recognition AI",
+    years: "2025–present",
+    type: "SSHRC Insight Grant",
+    collaborators: "Dr. Elliot Creager (Co-Principal Investigator, Electrical and Computer Engineering) and the U&AI Lab",
+    image: "",
+    summary: "Research on racial bias in facial recognition technology, combining technical auditing with critical discourse analysis.",
+    description: [
+      "This project pairs a decade-long review of facial recognition auditing research, including NIST’s Facial Recognition Vendor Test, with critical discourse analysis of how facial recognition companies describe their systems, and semiotic analysis of how images of faces are labelled as data.",
+      "The team developed a reusable critical discourse analysis template for examining how facial recognition companies represent their own ethical data practices. Dr. Fan presented it to engineers and practitioners at the 2025 IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS) and has since adapted it for ethics workshops for co-operative education students in Waterloo Region, through Kitchener’s Communitech Hub and its [AI@Work program](https://www.communitech.ca/programs/ai-at-work/).",
+      "In 2026, the U&AI Lab ran early research comparing retrieval-augmented generation (RAG) with AI agent methods for synthesizing research on ethical AI frameworks. A custom-built RAG system, which searches and cites source material rather than generating prescriptive answers, was tested against an off-the-shelf AI agent chatbot on the Lab’s collection of primary sources (2022–2026). The custom-built RAG system produced more precise and relevant results.",
+      "The project is funded by a SSHRC Insight Grant (2025–2030), with earlier support from Waterloo.AI Nexus Seed Funding (2024–2025)."
+    ],
+    outputs: []
+  },
+  {
+    id: "ai-writing-creativity",
+    group: "research-projects",
+    areas: ["unseen-labour"],
+    title: "AI, Writing, and Creativity",
+    years: "2019–present",
+    type: "Research project",
+    collaborators: "",
+    image: "",
+    summary: "What generative AI means for authorship, creative writing, and the value of artistic process.",
+    description: [
+      "This project asks how generative AI changes what it means to write and to create. It compares AI-generated and human-edited poetry, examines creative coding as a critical practice in the writing classroom, and argues that artistic process and context matter more than ever when AI can produce remarkable-looking outcomes on demand."
+    ],
+    outputs: []
+  },
+  {
+    id: "ai-literacy",
+    group: "research-projects",
+    areas: ["making-ai-visible"],
+    title: "AI Literacy and Public Education",
+    years: "2023–present",
+    type: "Public education project",
+    collaborators: "U&AI Lab; Sunnyside Middle School, Kitchener",
+    image: "",
+    summary: "Helping students, educators, and the public understand how AI works, where it falls short, and how to use it critically.",
+    description: [
+      "This project brings together Dr. Fan’s and the U&AI Lab’s teaching and public education on AI: workshops, talks, interviews, and classroom conversations that help students, educators, and the public understand how AI systems work, what they can and cannot do, and how to use them critically.",
+      "In 2024, Lab workshops on creative and critical prompt engineering at Sunnyside Middle School in Kitchener brought together 250 students. Their work led to a public art exhibition, “Dreaming Ourselves Forward: The Sunnyside Wisdom Project,” and to an article of the same name, co-authored with the students and Tatum Weicker in [*the digital review*](https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html).",
+      "Dr. Fan also speaks with educators and the public about AI, from teaching with generative AI at the University of Waterloo’s Centre for Teaching Excellence and on the *Podagogies* podcast to public events such as the Inaugural Groarke Debate at Trent University and the Ontario Council of University Libraries’ Beyond the Algorithm Reading Club."
+    ],
+    outputs: []
   },
   {
     id: "value-of-narratives",
