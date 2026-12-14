@@ -22,7 +22,7 @@
 window.SITE = window.SITE || {};
 
 SITE.cv = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   lede: "",
   text: `
 ## Professional Appointments
@@ -235,10 +235,14 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
 
   *Projects that have been funded or published may appear in other areas of the CV.*
 
-- [24] VR application: Fan, Lai-Tze, Caroline Huang, and Haotian Mo. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. June 2026. *Role:* Researcher, narrative writer, UX and UI designer.
+- [25] VR application: Fan, Lai-Tze, Caroline Huang, and Haotian Mo. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. June 2026. *Role:* Researcher, narrative writer, UX and UI designer.
   *Exhibited at:*
   - 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.
   - “Serious Games” Arcade, Concordia University, Canada. 10 June 2026.
+- [24] AR installation: The Decameron Collective. *Metamorphoses: Love Letters to Shared Futures*. Handmade book, lightboxes, holograms, scents. 2025. *Role:* Contributing artist.
+  *Exhibited at:*
+  - Electronic Literature Organization Media Arts Festival. Toronto, Canada. 10 – 13 July 2025.
+  - English Research Showcase, Toronto Metropolitan University. Toronto, Canada. 31 March 2026.
 - [23] Digital art installation: Chang, Angela, Lai-Tze Fan, Biyi Wen, and Ka Lee Wong. Poetry, prose, JavaScript. *Dim Sum* 點心. July 2024. https://anjchang.com/dimsum.
   *Exhibited at:*
   - 2024 Meeting of the Electronic Literature Organization. Virtual. July 2024. https://projects.cah.ucf.edu/mediaartsexhibits/elo2024/dim-sum-
@@ -249,7 +253,6 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
 - [20] VR installation: Fan, Lai-Tze. “0327.” Still image. *Memory Eternal.* 2023.
 - [19] VR installation: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Memory Eternal: The Book of Mourning*. Unity for VR. 2023. *Role:* Writer, researcher, UX/UI consultant.
 *Winner of the international 2023 Digital Humanities Awards for “Best Use of DH for Fun.”* http://dhawards.org/dhawards2023/results/
-  *Honourable Mention for the 2023 ELO Robert Coover Award for Work of Electronic Literature.*
 *Nominated for the 2023 UK New Media Writing Prize for “Interactive Fiction.”* https://newmediawritingprize.co.uk/opening-up-2023/
   *Exhibited at:*
   - 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. July 2023.
@@ -261,6 +264,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
 - [15] Digital installation: Fan, Lai-Tze and Jolene Armstrong. “Hospital Bag.” Animation. 3 min, colour, sound. *Decameron 2.0.* 2022.
 - [14] Digital installation: Fan, Lai-Tze and Monique Tschofen. “The Dressmaker’s Daughter.” Film, animation. 4 min, colour, sound. *Decameron 2.0.* 2022.
 - [13] Virtual art gallery: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Decameron 2.0*. Unity for WebGL. 2022 – 2023. *Role:* Writer, researcher, UX/UI consultant.
+  *Honourable Mention for the 2023 ELO Robert Coover Award for Work of Electronic Literature.*
   *Exhibited at:*
   - 16th International Conference on Interactive Digital Storytelling (ICIDS) 2023. Kobe, Japan. 11 – 15 November 2023.
   - 2022 Meeting of the Electronic Literature Organization. Como, Italy. May 2022. https://www.elo2022.com/portfolio/tschofen-mareen-joosse-armstrong

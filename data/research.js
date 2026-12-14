@@ -43,13 +43,16 @@ SITE.researchGroups = [
 */
 SITE.researchSections = {
   projects: { title: "Projects", eyebrow: "Research outputs", show: 12,
+    /* The “Collaborations” button shows every project with "ledBy": projects led by another Principal Investigator. */
+    collabLabel: "Collaborations",
+    collabNote: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member.",
     /* The tally above the project cards. Counts come from the CV. */
     figures: [
       { value: "$27.5M", label: "CAD in research funding, including $1.5M as Principal Investigator" },
       { value: "32", label: "grants, 16 as Principal Investigator" },
       { value: "21", label: "refereed publications: journal articles, book chapters, and conference proceedings" },
       { value: "2", label: "edited books" },
-      { value: "24", label: "research-creation works: art based on research" }
+      { value: "25", label: "research-creation works: art based on research" }
     ] },
   engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
   labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
@@ -70,7 +73,7 @@ SITE.researchAreas = [
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
 ];
 
-/* What Dr. Fan leads: a paragraph each. */
+/* What Dr. Fan leads, and key collaborations: a short line each, with more under “Read more”. "page" links to the project page on this site. */
 SITE.researchLabs = [
   { title: "U&AI Lab", role: "Founder and Director, since 2022",
     short: "Responsible AI design, AI literacy, and AI governance and policy.",
@@ -80,7 +83,13 @@ SITE.researchLabs = [
     short: "Informed public trust in science, technology, and health.",
     text: ["New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
       "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026). Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), and she has co-written articles on trust in science and on AI, misinformation, and trust."],
-    url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST" }
+    url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST",
+    page: "project.html?id=trust", pageText: "TRuST project page" },
+  { title: "The Decameron Collective", role: "Member, since 2020",
+    short: "A feminist research-creation collective of nine scholars and artists, led by Monique Tschofen.",
+    text: ["Since March 2020, the Decameron Collective has collaborated, co-created, and curated weekly. Its digital storyworlds include the virtual gallery *Decameron 2.0* (2022), the VR world *Memory Eternal* (2023), winner of a 2023 Digital Humanities Award, and the augmented reality installation *Metamorphoses: Love Letters to Shared Futures* (2025)."],
+    url: "https://www.decameroncollective.com/", linkText: "Visit the Decameron Collective",
+    page: "project.html?id=decameron-collective", pageText: "Decameron Collective project page" }
 ];
 
 /* Other affiliations: one line each. "url" links the place; "links" lists several. */
@@ -142,29 +151,6 @@ SITE.researchEngagement = {
 
 SITE.projects = [
   {
-    id: "uai-lab",
-    group: "research-projects",
-    areas: ["labour", "data-bias", "infrastructure", "public-trust"],
-    title: "The U&AI Lab",
-    years: "2023–present",
-    type: "Research lab",
-    collaborators: "",
-    image: "assets/img/uai-lab.jpg",
-    imageAlt: "",
-    keywords: ["artificial intelligence", "social biases and inequities", "technological design", "research-creation", "EDI outcomes"],
-    summary: "Founded and directed by Lai-Tze Fan, funded by the Canadian Foundation for Innovation, the U&AI Lab examines AI that reinforces systemic oppressions that many believe are in the past, but that continue to be dangerously perpetuated through rapidly developing AI technologies.",
-    description: [
-      "Founded and directed by Lai-Tze Fan, funded by the [Canadian Foundation for Innovation](https://www.innovation.ca/news/jelf-crc-august-2023), the U&AI Lab examines AI that reinforces systemic oppressions that many believe are in the past, but that continue to be dangerously perpetuated through rapidly developing AI technologies. The U&AI Lab will contribute a novel, multidisciplinary approach that disrupts inequitable AI at critical stages of design and production. Our research has three primary objectives:",
-      "Identify and break down the unseen social implications of AI, producing data-driven research on biased design and production;",
-      "Create innovative and alternative methods, resources, and toolkits with EDI-enhanced outcomes;",
-      "Through interactive and experiential methods, test and apply EDI-enhanced design principles and practices for AI.",
-      "We currently focus on three case studies in AI, under Dr. Fan’s direction: generative textual and language-based AI, facial recognition technologies, and AI hardware and the environment.",
-      "Currently, the U&AI Lab is under renovation and development. Please look for future updates!"
-    ],
-    outputs: [],
-    links: [{ label: "U&AI Lab website", url: "https://uai-lab.github.io/" }]
-  },
-  {
     id: "hands-in-the-stack",
     group: "research-creation",
     areas: ["infrastructure"],
@@ -199,6 +185,30 @@ SITE.projects = [
     outputs: []
   },
   {
+    id: "unseen-hands",
+    group: "works-in-progress",
+    areas: ["labour"],
+    title: "*Unseen Hands*",
+    years: "2019–present",
+    type: "Monograph in development",
+    collaborators: "",
+    image: "assets/img/unseen-hands.jpg",
+    imageAlt: "",
+    keywords: ["gendered design", "reverse engineering", "history of typewriters, computers, AI", "feminist technoscience", "science and technology studies"],
+    summary: "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
+    description: [
+      "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
+      "By analyzing the gendered design of the Industrial-era typewriter (1870s to 1910s), this project will offer a better understanding of the gendering of technology that has persisted with personal computers (1970s to 1990s) and AI virtual assistants such as Apple’s “Siri,” Amazon’s “Alexa,” and Microsoft’s “Cortana” (2010 onward). In doing so, this project joins important conversations about the stories of historically marginalized and unseen women—including those in scholarly fields such as science and technology studies, gender studies, media studies, and STEM, as well as in public forums such as books, films, art, and social media."
+    ],
+    outputs: [
+      "Journal article: Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly.* Special issue: “Critical Code Studies.” In press.",
+      "Keynote: “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
+      "Keynote: “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” *2021 Meeting of the international Electronic Literature Organization.* University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
+      "Keynote: “An Electronic Room of One’s Own: Women and the History of Digital Storytelling.” Launch of the Collaborative Digital Research Space. University of Toronto, Mississauga, Canada. 2 March 2020."
+    ],
+    links: []
+  },
+  {
     id: "ai-writing-creativity",
     group: "research-projects",
     areas: ["labour"],
@@ -211,7 +221,9 @@ SITE.projects = [
     description: [
       "This project asks how generative AI changes what it means to write and to create. It compares AI-generated and human-edited poetry, examines creative coding as a critical practice in the writing classroom, and argues that artistic process and context matter more than ever when AI can produce remarkable-looking outcomes on demand."
     ],
-    outputs: []
+    outputs: [
+      "Special issue: Spinosa, Dani, and Lai-Tze Fan, editors. [“Decoding Canadian Digital Poetics.”](project.html?id=decoding-canadian-digital-poetics) *electronic book review*. 7 February 2021."
+    ]
   },
   {
     id: "ai-literacy",
@@ -225,53 +237,80 @@ SITE.projects = [
     summary: "Helping students, educators, and the public understand how AI works, where it falls short, and how to use it critically.",
     description: [
       "This project brings together Dr. Fan’s and the U&AI Lab’s teaching and public education on AI: workshops, talks, interviews, and classroom conversations that help students, educators, and the public understand how AI systems work, what they can and cannot do, and how to use them critically.",
-      "In 2024, Lab workshops on creative and critical prompt engineering at Sunnyside Middle School in Kitchener brought together 250 students. Their work led to a public art exhibition, “Dreaming Ourselves Forward: The Sunnyside Wisdom Project,” and to an article of the same name, co-authored with the students and Tatum Weicker in [*the digital review*](https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html).",
+      "In 2024, U&AI Lab workshops at Sunnyside Middle School in Kitchener with 250 students led to a public art exhibition and a co-authored article, [*Dreaming Ourselves Forward: The Sunnyside Wisdom Project*](project.html?id=dreaming-ourselves-forward).",
       "Dr. Fan also speaks with educators and the public about AI, from teaching with generative AI at the University of Waterloo’s Centre for Teaching Excellence and on the *Podagogies* podcast to public events such as the Inaugural Groarke Debate at Trent University and the Ontario Council of University Libraries’ Beyond the Algorithm Reading Club."
     ],
     outputs: []
   },
   {
-    id: "value-of-narratives",
+    id: "trust",
+    group: "research-projects",
+    areas: ["public-trust"],
+    title: "TRuST Scholarly Network",
+    years: "2023–present",
+    type: "Research network",
+    collaborators: "Nobel Laureate Donna Strickland (Co-Director) and Dean of Engineering Mary Wells (Advising Dean)",
+    image: "",
+    summary: "Studying and promoting informed public trust in science, technology, and health.",
+    description: [
+      "New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
+      "TRuST launched at the University of Waterloo in January 2023, with inaugural Co-Directors Ashley Rose Mehlenbacher and Donna Strickland (2018 Nobel Laureate in Physics). Dr. Fan joined its inaugural Board of Directors in 2023 and became Co-Director with Dr. Strickland in 2025.",
+      "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026), which brought together 50 experts across social sectors. Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), which works with local stakeholders across research, industry, policy, and community to build infrastructures of trust."
+    ],
+    outputs: [
+      "Journal article: Mehlenbacher, Ashley Rose, Brad Mehlenbacher, Paula Nuñez de Villavicencio, Lai-Tze Fan, Justin Steinburg, Kari D. Weaver, Kieran O’Doherty, Makhan Virdi, Samantha B. Meyer, Mary Wells, and Donna Strickland. “Trust in Science: The Wicked Problem of Trust in Science and the Role of Rhetorical Problem Setting.” *POROI (Project on the Rhetoric of Inquiry)*. Accepted 2026.",
+      "Op-ed: Fan, Lai-Tze, Mary Wells, and Ashley Mehlenbacher. “It’s easier than ever for bad actors to steal women’s faces – and even their voices. We must do more to prevent it.” *The Toronto Star*. 1 October 2024.",
+      "Symposium: Co-Chair, “TRuSTing Health Care in the Age of AI.” TRuST Scholarly Network and Balsillie School of International Affairs. 5 May 2026.",
+      "Public lecture: Panelist, “Artificial Intelligence: Should It Be Trusted?” TRuST Scholarly Network Lecture Series. Perimeter Institute, Waterloo, Canada. 17 January 2024.",
+      "Grant: Principal Investigator, “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact.” University of Waterloo Global Futures Fund. 2026–2028."
+    ],
+    links: [{ label: "TRuST website", url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/" }]
+  },
+  {
+    id: "dreaming-ourselves-forward",
+    group: "research-creation",
+    areas: ["public-trust"],
+    title: "*Dreaming Ourselves Forward: The Sunnyside Wisdom Project*",
+    years: "2024",
+    type: "AI art installation",
+    collaborators: "Sunnyside Middle School students (2024 cohort), Graham Baechler, and Tatum Weicker",
+    image: "",
+    summary: "A public exhibition of AI-generated art by 250 middle school students, created through workshops on critical and creative prompt engineering.",
+    description: [
+      "In 2024, U&AI Lab workshops on creative and critical prompt engineering at Sunnyside Middle School in Kitchener brought together 250 grade 7 and 8 students. Using the Dream.AI art generator, the students made images that imagine their futures, and they reflected on what the AI tool could and could not do.",
+      "The work led to a public exhibition at the Stanley Park Community Centre in June 2024 and to an article of the same name, co-authored with the students, Graham Baechler, and Tatum Weicker in *the digital review*. It is part of Dr. Fan’s wider work on [AI literacy and public education](project.html?id=ai-literacy)."
+    ],
+    outputs: [
+      "AI installation: Sunnyside Middle School students (Kitchener-Waterloo, Canada), Graham Baechler, Lai-Tze Fan, and Tatum Weicker. *Dreaming Ourselves Forward: The Sunnyside Wisdom Project.* Dream.AI art generator. 2024. Exhibited at Stanley Park Community Centre, Kitchener-Waterloo, Canada. 3–15 June 2024.",
+      "Journal article: Lai-Tze Fan, Sunnyside Middle School students (2024 cohort), Graham Baechler, and Tatum Weicker. [“*Dreaming Ourselves Forward*: The Sunnyside Wisdom Project.”](https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html) *the digital review*, vol. 4. Special issue: “Augmenting Creativity.” 9 June 2024."
+    ],
+    links: [{ label: "Read the article", url: "https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html" }]
+  },
+  {
+    id: "critical-creative-dh",
     group: "research-projects",
     areas: ["publishing-pedagogy"],
-    title: "The Value of Narratives in a Reflexive Digital Humanities",
-    years: "2015–2018",
+    title: "Critical and Creative Digital Humanities",
+    years: "2015–present",
     type: "Research project",
     collaborators: "",
     image: "assets/img/value-of-narratives.jpg",
     imageAlt: "",
-    keywords: ["critical digital humanities", "alternative database models", "narrativity", "computational text analysis"],
-    summary: "This project approached literary studies with the objective of promoting greater humanistic and reflexive inquiry through the responsible development of digital tools.",
+    keywords: ["critical digital humanities", "alternative database models", "narrativity", "digital pedagogy", "critical making"],
+    summary: "Critical and reflexive approaches to digital tools in literary and cultural research, and creative, hands-on methods for teaching with them.",
     description: [
-      "This project approached literary studies with the objective of promoting greater humanistic and reflexive inquiry through the responsible development of digital tools.",
-      "In relation to emergent reading practices such as macro reading and [non-consumptive reading](http://www.samplereality.com/2013/05/22/the-poetics-of-non-consumptive-reading/), I proposed a novel computational method for literary engagement and text analysis. This research addresses tensions in representing elements of literary fiction—-including figurative meaning and intermedial narration—-through digital tools such as NoSQL databases and data visualization.",
-      "For the nascent stages of this research, I was honoured to receive the international ADHO’s (Alliance of Digital Humanities Organizations) 2015 [Lisa Lena Opas-Hänninen Young Scholar Prize](https://ach.org/blog/2015/06/03/lisa-lena-opas-hanninen-young-scholar-prize/)."
+      "This project brings together Dr. Fan’s work on critical and creative digital humanities: how digital tools can support humanistic and reflexive inquiry, and how students and researchers can learn to make with them critically.",
+      "In “The Value of Narratives in a Reflexive Digital Humanities” (2015–2018), Dr. Fan proposed a computational method for literary engagement and text analysis, in relation to emergent practices such as macro reading and [non-consumptive reading](http://www.samplereality.com/2013/05/22/the-poetics-of-non-consumptive-reading/). The research addresses tensions in representing elements of literary fiction, including figurative meaning and intermedial narration, through digital tools such as NoSQL databases and data visualization. Its early stages received the Alliance of Digital Humanities Organizations’ 2015 [Lisa Lena Opas-Hänninen Young Scholar Prize](https://ach.org/blog/2015/06/03/lisa-lena-opas-hanninen-young-scholar-prize/).",
+      "In “Digital Making & Practice” (2018), funded by an Outcomes-Based Education grant at Lingnan University, Hong Kong, Dr. Fan redesigned her undergraduate course “Digital Cultural Studies” around training in digital tools for humanities and cultural studies research. Student projects led to online resources and workshops on digital making and practice for other professors and departments.",
+      "Related projects include Dr. Fan’s PhD dissertation on intermediality, [*The Intermedial*](project.html?id=the-intermedial), and the special issue [“Decoding Canadian Digital Poetics”](project.html?id=decoding-canadian-digital-poetics)."
     ],
     outputs: [
       "Journal article: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1-29. DOI: [http://doi.org/10.16995/dscn.285](http://doi.org/10.16995/dscn.285)",
       "Conference presentation: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities.” Panel: “Reading and Narrativity.” Canadian Society for Digital Humanities and Association for Computers and the Humanities. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 2 June 2015.",
-      "Conference presentation: Fan, Lai-Tze. “Narrative versus Database: On Digital Narratives and Storytelling Today.” Panel: “Digital Stories.” Association of Canadian College and University Teachers of English. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 29 May 2015."
+      "Conference presentation: Fan, Lai-Tze. “Narrative versus Database: On Digital Narratives and Storytelling Today.” Panel: “Digital Stories.” Association of Canadian College and University Teachers of English. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 29 May 2015.",
+      "Pedagogy grant: “Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.” Outcomes-Based Education Fund, Lingnan University, Hong Kong. 2018.",
+      "Award: Alliance of Digital Humanities Organizations, Lisa Lena Opas-Hänninen Young Scholar Prize. 2015."
     ],
-    links: []
-  },
-  {
-    id: "digital-making-practice",
-    group: "research-projects",
-    areas: ["publishing-pedagogy"],
-    title: "Digital Making & Practice",
-    years: "2018",
-    type: "Pedagogy project",
-    collaborators: "",
-    image: "assets/img/digital-making-practice.jpg",
-    imageAlt: "",
-    keywords: [],
-    summary: "While I was a professor at Lingnan University in Hong Kong, I won an “Advancement of Outcomes Based Education” grant to develop a new pedagogical approach for today’s digitally savvy student.",
-    description: [
-      "While I was a professor at Lingnan University in Hong Kong, I won an “Advancement of Outcomes Based Education” grant to develop a new pedagogical approach for today’s digitally savvy student.",
-      "In an age when the university student is surrounded by digital devices and cultures, but does not necessarily know how to use them for critical thinking or for future skill development, I proposed to design my undergraduate course “Digital Cultural Studies” and my future pedagogical methods towards the training and application of digital tools for humanities and cultural studies research. In particular, “Digital Cultural Studies” was designed to offer students the chance to apply the critical and theoretical knowledge that they have learned as part of their liberal arts education. In turn, the outcome of the course and student projects resulted in online resources and workshops on “digital making and practice” for other professors and departments.",
-      "Today, the objective of my pedagogy in digital making and practice is to train students to use digital tools for cultural engagement and critical research, offering them a chance to apply their classroom education to surrounding citizens and communities. Some of the classroom topics include: digital writing and publication (creative, critical, and communal); online and offline spaces for knowledge transfer; digital ethnography; digital project construction and archival; and of course critical making and research-creation."
-    ],
-    outputs: [],
     links: []
   },
   {
@@ -293,6 +332,101 @@ SITE.projects = [
     ],
     outputs: [],
     links: [{ label: "Read the book (open access)", url: "https://www.fulcrum.org/concern/monographs/gh93h2880" }, { label: "Teaching resources", url: "https://entwine-collection.github.io/EnTwineCollectionResources/" }]
+  },
+  {
+    id: "memory-eternal",
+    group: "research-creation",
+    areas: ["storytelling"],
+    title: "*Memory Eternal: The Book of Mourning*",
+    years: "2023",
+    type: "VR installation",
+    collaborators: "The Decameron Collective: Jolene Armstrong, Kelly Egan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen",
+    image: "",
+    summary: "An award-winning VR world of 17 storytelling works about grief and loss, by the Decameron Collective.",
+    description: [
+      "*Memory Eternal* (Вічна Пам’ять) is a single-user virtual reality world by the [Decameron Collective](project.html?id=decameron-collective). Set in a surreal underworld bounded by rivers of woe, lamentation, and forgetfulness, it gathers 17 storytelling works--including 360-degree video, spatialized sound, film, text, and AI-generated images and video--that explore grief and loss at personal, societal, and planetary scales.",
+      "Dr. Fan contributed as a writer, researcher, and UX and UI consultant, and created two of its works, the still images “0327” and “0328.” *Memory Eternal* won the 2023 Digital Humanities Award for “Best Use of DH for Fun,” and was shortlisted for the 2023 New Media Writing Prize (UK) for interactive fiction."
+    ],
+    outputs: [
+      "VR installation: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Memory Eternal: The Book of Mourning*. Unity for VR. 2023. *Role:* Writer, researcher, UX/UI consultant.",
+      "VR installation works: Fan, Lai-Tze. “0327” and “0328.” Still images. *Memory Eternal.* 2023.",
+      "Award: Winner, 2023 Digital Humanities Awards, “Best Use of DH for Fun.” [Results](http://dhawards.org/dhawards2023/results/)",
+      "Award: Shortlisted, 2023 New Media Writing Prize (UK), “Interactive Fiction.”",
+      "Exhibition: 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. 12–15 July 2023.",
+      "Roundtable: “Mourning, Memory, and Immersive Empathy in ‘Memory Eternal’ Вічная Пам’ять: Book of Mourning.” 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. July 2023.",
+      "Conference presentation: Tschofen, Monique, Jolene Armstrong, Caitlin Fisher, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, Kelly Egan, Angela Joosse, and Lai-Tze Fan. “Digital Humanities as Memory Work: *Memory Eternal* as a Virtual Site of Mourning.” 2024 Global Digital Humanities Symposium. 20 March 2024."
+    ],
+    links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/memory-eternal-doc-2023" }]
+  },
+  {
+    id: "decameron-2-0",
+    group: "research-creation",
+    areas: ["storytelling"],
+    title: "*Decameron 2.0*",
+    years: "2022–2023",
+    type: "Virtual art gallery",
+    collaborators: "The Decameron Collective: Jolene Armstrong, Kelly Egan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen",
+    image: "",
+    summary: "An explorable virtual gallery of 100 co-created works about life in a pandemic, after Boccaccio’s *Decameron*.",
+    description: [
+      "*Decameron 2.0* is an interactive, explorable virtual gallery by the [Decameron Collective](project.html?id=decameron-collective). Inspired by Boccaccio’s *Decameron*, set in Florence during the Black Death, it gathers 100 co-created poetic thought experiments and an audio, video, and textual archive of life during the COVID-19 pandemic, centred on women’s experience.",
+      "Dr. Fan contributed as a writer, researcher, and UX and UI consultant, and co-created four of its works with members of the Collective. The gallery received an Honourable Mention for the Electronic Literature Organization’s 2023 Robert Coover Award for a Work of Electronic Literature, and has been exhibited in Italy, Japan, and Canada."
+    ],
+    outputs: [
+      "Virtual art gallery: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Decameron 2.0*. Unity for WebGL. 2022–2023. *Role:* Writer, researcher, UX/UI consultant.",
+      "Digital installations: Fan, Lai-Tze, with Caitlin Fisher (“Pi” and “Theodore Edinburgh”), Jolene Armstrong (“Hospital Bag”), and Monique Tschofen (“The Dressmaker’s Daughter”). Film and animation. *Decameron 2.0.* 2022.",
+      "Award: Honourable Mention, 2023 Robert Coover Award for a Work of Electronic Literature, Electronic Literature Organization.",
+      "Journal article: Tschofen, Monique, Siobhan O’Flynn, Jolene Armstrong, Lai-Tze Fan, Caitlin Fisher, Izabella Pruska-Oldenhof, Angela Joosse, Kari Maaren, and Kelly Egan. [“A Research-co-Creation of Care: Feminist Speculation, Collaboration, and Curation in the *Decameron 2.0* Virtual Gallery.”](https://utppublishing.com/doi/10.3138/utq.93.04.06) *University of Toronto Quarterly* vol. 93, no. 4, 2025, pp. 612-52.",
+      "Exhibition: *Decameron 2.0 Virtual Gallery.* 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 29–31 May 2022.",
+      "Panel: “Speculative Archives and World Building: The Decameron 2.0.” 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 31 May 2022.",
+      "Panel: “Decameron 2.0.” Toronto Metropolitan University Centre for Digital Humanities. Toronto, Canada. 17 March 2022.",
+      "Interview: [“In Conversation with the Decameron 2.0.”](http://electronicbookreview.com/essay/decameron-2-0/) *electronic book review*. 12 September 2021.",
+      "Grant: Co-Applicant, “Decameron 2.0: Feminist Collaborative Digital Storytelling in the New Age of the Plague.” Athabasca University Special Research Opportunities Fund. 2021. PI: Jolene Armstrong."
+    ],
+    links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/decameron2-0" }]
+  },
+  {
+    id: "dim-sum",
+    group: "research-creation",
+    areas: ["storytelling"],
+    title: "*Dim Sum* 點心",
+    years: "2024",
+    type: "Digital poetry",
+    collaborators: "Angela Chang, Biyi Wen, and Ka Lee Wong",
+    image: "",
+    summary: "A collection of digital poetry by four Chinese women in North America, served as a shared table of dim sum in English and Cantonese.",
+    description: [
+      "*Dim Sum* 點心 is a collection of poetry and prose by four Chinese women working in North America: Angela Chang, Lai-Tze Fan, Biyi Wen, and Ka Lee Wong. Written after a shared meal of Cantonese dim sum in Boston, it uses English, Cantonese characters, HTML5, and JavaScript to explore immigration, the Chinese diaspora, nostalgia, colonial histories, and women’s identities.",
+      "Each dish opens a story: from Hong Kong’s streets to Foshan’s ceramic kilns, readers can choose favourites such as har gow and siu mai, or learn the origins of Malay cake and wife cake. The work was exhibited at the Electronic Literature Organization’s 2024 conference."
+    ],
+    outputs: [
+      "Digital art installation: Chang, Angela, Lai-Tze Fan, Biyi Wen, and Ka Lee Wong. *Dim Sum* 點心. Poetry, prose, JavaScript. July 2024.",
+      "Exhibition: [2024 Meeting of the Electronic Literature Organization, (Un)linked Exhibition](https://projects.cah.ucf.edu/mediaartsexhibits/elo2024/dim-sum-). Virtual. July 2024."
+    ],
+    links: [
+      { label: "ELO 2024 exhibition page", url: "https://projects.cah.ucf.edu/mediaartsexhibits/elo2024/dim-sum-" },
+      { label: "The original work", url: "https://anjchang.com/dimsum/" }
+    ]
+  },
+  {
+    id: "metamorphoses",
+    group: "research-creation",
+    areas: ["storytelling"],
+    title: "*Metamorphoses: Love Letters to Shared Futures*",
+    years: "2025",
+    type: "AR installation",
+    collaborators: "The Decameron Collective",
+    image: "",
+    summary: "An augmented reality installation with a handmade book, lightboxes, holograms, and scents, after Ovid’s *Metamorphoses*.",
+    description: [
+      "*Metamorphoses: Love Letters to Shared Futures* is an augmented reality installation by the [Decameron Collective](project.html?id=decameron-collective). Inspired by Ovid’s *Metamorphoses* and the sixteenth-century calligraphy book *Mira Calligraphiae Monumenta*, it combines a handmade book, lightboxes, holograms, and scents. Dr. Fan was a contributing artist."
+    ],
+    outputs: [
+      "AR installation: The Decameron Collective. *Metamorphoses: Love Letters to Shared Futures*. 2025. *Role:* Contributing artist.",
+      "Exhibition: Electronic Literature Organization Media Arts Festival. Toronto, Canada. 10–13 July 2025.",
+      "Exhibition: English Research Showcase, Toronto Metropolitan University. Toronto, Canada. 31 March 2026."
+    ],
+    links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/metamorphoses-love-letters-2025" }]
   },
   {
     id: "post-digital",
@@ -379,49 +513,32 @@ SITE.projects = [
     links: [{ label: "Read “Dial”", url: "https://nickm.com/fan_montfort/dial/" }]
   },
   {
-    id: "unseen-hands",
-    group: "works-in-progress",
-    areas: ["labour"],
-    title: "*Unseen Hands*",
-    years: "2019–present",
-    type: "Monograph in development",
-    collaborators: "",
-    image: "assets/img/unseen-hands.jpg",
-    imageAlt: "",
-    keywords: ["gendered design", "reverse engineering", "history of typewriters, computers, AI", "feminist technoscience", "science and technology studies"],
-    summary: "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
-    description: [
-      "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
-      "By analyzing the gendered design of the Industrial-era typewriter (1870s to 1910s), this project will offer a better understanding of the gendering of technology that has persisted with personal computers (1970s to 1990s) and AI virtual assistants such as Apple’s “Siri,” Amazon’s “Alexa,” and Microsoft’s “Cortana” (2010 onward). In doing so, this project joins important conversations about the stories of historically marginalized and unseen women—including those in scholarly fields such as science and technology studies, gender studies, media studies, and STEM, as well as in public forums such as books, films, art, and social media."
-    ],
-    outputs: [
-      "Journal article: Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly.* Special issue: “Critical Code Studies.” In press.",
-      "Keynote: “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
-      "Keynote: “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” *2021 Meeting of the international Electronic Literature Organization.* University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
-      "Keynote: “An Electronic Room of One’s Own: Women and the History of Digital Storytelling.” Launch of the Collaborative Digital Research Space. University of Toronto, Mississauga, Canada. 2 March 2020."
-    ],
-    links: []
-  },
-  {
     id: "the-intermedial",
-    group: "works-in-progress",
+    group: "research-projects",
     areas: ["storytelling"],
     title: "*The Intermedial*",
-    years: "2018 (on hiatus)",
-    type: "Monograph in development",
+    years: "2011–2016",
+    type: "PhD dissertation",
     collaborators: "",
     image: "assets/img/the-intermedial.jpg",
     imageAlt: "",
     keywords: ["media history", "media materiality", "contemporary literature, art, and media", "interfaces and interaction"],
-    summary: "This project proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century.",
+    summary: "Dr. Fan’s PhD dissertation proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century.",
     description: [
+      "*The Intermedial* is Dr. Fan’s PhD dissertation, “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel” (Communication and Culture, York University and Toronto Metropolitan University), completed in 2016 and supported by York University’s Provost Dissertation Prize. It is one of her contributions to media theory. Related work is gathered under [Critical and Creative Digital Humanities](project.html?id=critical-creative-dh).",
       "This project proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century. Spanning print, photography, cinema, and digital media, I focus on the collaboration of older and newer media in today’s cultural imagination and practice.",
       "Particular emphasis is placed on the illusion of media immateriality as a fundamental and contiguous condition of contemporary representation. I examine cultural texts—novels, art works, film—that reflect a condition of the body done away, especially material media such as books. To be clear: the body done away does not mean that we no longer need nor want books. It means that in the privileging of information over bodies, information is no longer exclusively or even primarily found in books."
     ],
     outputs: [
+      "Dissertation: Fan, Lai-Tze. “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel.” PhD, Communication and Culture, York University and Toronto Metropolitan University, 2016.",
+      "Award: Provost Dissertation Prize, York University. 2014.",
+      "Research group: Founder and Leader, Intermediality Working Group, York and Toronto Metropolitan Universities. 2012–2015.",
       "Keynote: Fan, Lai-Tze. “The Intermedial: Residual Materiality between Book and Screen.” Book and Media Program Speaker Series. St. Michael’s College, University of Toronto, Canada. 28 Feb 2019.",
       "Journal article: Fan, Lai-Tze. “Material Matters in Digital Representation: *Tree of Codes* as a Literature of Disembodiment.” *Mosaic: An Interdisciplinary Critical Journal* vol. 51, no. 1, 2018, pp. 37-53.",
-      "Journal article: Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5-19. Special Issue: “Writing Digital: Practice, Performance, Theory.”"
+      "Journal article: Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5-19. Special Issue: “Writing Digital: Practice, Performance, Theory.”",
+      "Conference presentation: Fan, Lai-Tze. “‘As if’ it’s the Real Thing: Dematerialization and Difference on the Intermedial Screen.” International Society for Intermedial Studies. University of Montréal, Canada. 18 May 2017.",
+      "Lecture: Fan, Lai-Tze. “Reading in Between Media: The Intermedial--an Alternative Approach to Media History and Media Interactions.” Memorial University, Canada. 25 January 2017.",
+      "Guest seminar: Fan, Lai-Tze. “Media, Form, and Intermediality: A Spotlight on Jonathan Safran Foer.” York University, Canada. February 2015."
     ],
     links: []
   },
@@ -431,7 +548,9 @@ SITE.projects = [
     areas: ["storytelling"],
     title: "The Decameron Collective",
     years: "2020–present",
-    type: "Research-creation group",
+    type: "Research-creation collective",
+    ledBy: "Monique Tschofen (English, Toronto Metropolitan University)",
+    role: "Member; writer, researcher, and UX and UI consultant",
     collaborators: "",
     image: "assets/img/decameron-collective.jpg",
     imageAlt: "",
@@ -440,15 +559,14 @@ SITE.projects = [
     description: [
       "Lai-Tze Fan is an active member of the Decameron Collective, a group of nine Canadian female scholars and artists (including media artist Caitlin Fisher, media and art scholars Monique Tschofen, Jolene Armstrong, Siobhan O’Flynn, and Angela Joosse, musician Kari Maaren, filmmakers Izabella Pruska-Oldenhof and Kelly Egan) who produce interactive creative works in response to the COVID-19 pandemic.",
       "The objective of the Decameron Collective is to produce a body of creative works in visual, audio, and textual media that respond to cultural changes brought on by the COVID-19 pandemic. Established in Spring 2020, the Collective continues to develop a WebGL + VR gallery in which the group’s created works are virtually curated. This gallery adds to a rapidly growing body of global works that explore immersive storytelling as an exciting way to accelerate experiential forms of outreach, education, and GLAM (galleries, libraries, archives, museums).",
-      "Please see our [website](https://www.decameroncollective.com/), which includes some of our created, creative, collaborative works."
+      "The Collective’s works include the virtual gallery [*Decameron 2.0*](project.html?id=decameron-2-0) (2022), the award-winning VR world [*Memory Eternal*](project.html?id=memory-eternal) (2023), and the augmented reality installation [*Metamorphoses: Love Letters to Shared Futures*](project.html?id=metamorphoses) (2025). See the Collective’s [website](https://www.decameroncollective.com/) for more of its created, creative, collaborative works."
     ],
     outputs: [
-      "Digital exhibition: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *“Memory Eternal” Вічная Пам’ять: Book of Mourning.* 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. 12-15 July 2023.",
-      "Roundtable: “Mourning, Memory, and Immersive Empathy in ‘Memory Eternal’ Вічная Пам’ять: Book of Mourning.” 2023 Meeting of the international Electronic Literature Organization. Coimbra, Portugal. July 2023.",
-      "Panel: “Speculative Archives and World Building: The Decameron 2.0.” 2022 Meeting of the international Electronic Literature Organization. Lake Como, Italy. 31 May 2022.",
-      "Digital art gallery: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Decameron 2.0 Virtual Gallery.* 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 29-31 May 2022.",
-      "Panel: “Decameron 2.0.” Toronto Metropolitan University Centre for Digital Humanities. Toronto, Canada. 17 March 2022.",
-      "Interview: [“In Conversation with the Decameron 2.0.”](http://electronicbookreview.com/essay/decameron-2-0/) *electronic book review*. 12 September 2021."
+      "Virtual art gallery: [*Decameron 2.0*](project.html?id=decameron-2-0). 2022–2023.",
+      "VR installation: [*Memory Eternal: The Book of Mourning*](project.html?id=memory-eternal). 2023.",
+      "AR installation: [*Metamorphoses: Love Letters to Shared Futures*](project.html?id=metamorphoses). 2025.",
+      "Grant: Collaborator, “Digital Imaginations and the *Decameron* Storyworld (DIDS).” SSHRC Insight Development Grant. 2023–2025. PI: Jolene Armstrong.",
+      "Workshop: Co-Host, “Create-a-Thon: Digital Story-Telling Practice and Creation as Feminist Collaboration and Care, with the Decameron Collective.” Digital Literature for Social Good Unconference, Electronic Literature Organization. January 2023."
     ],
     links: [{ label: "Decameron Collective website", url: "https://www.decameroncollective.com/" }]
   },
@@ -597,5 +715,131 @@ SITE.projects = [
       "Conference presentation: Fan, Lai-Tze. “Towards a Digital Materiality: Embodied Narratives and Affect.” Panel: “Translation Palindromes: Embodied Narrative as Electronic Literature.” 2017 Meeting of the Electronic Literature Organization. Fernando Pessoa University, Porto, Portugal. 21 July 2017."
     ],
     links: []
+  },
+  {
+    id: "future-of-work",
+    group: "research-projects",
+    areas: ["public-trust"],
+    title: "Future of Work Institute: Ethics, Equity, and Responsibility",
+    years: "2025–present",
+    type: "Research institute",
+    ledBy: "Edith Law (Computer Science, University of Waterloo)",
+    role: "Co-Principal Investigator; Co-Lead, Ethics, Equity, and Responsibility",
+    collaborators: "Google",
+    image: "",
+    summary: "Dr. Fan co-leads the Ethics, Equity, and Responsibility stream of the University of Waterloo’s Future of Work Institute, partnered with Google.",
+    description: [
+      "The [Future of Work Institute](https://uwaterloo.ca/future-of-work-institute/) is a University of Waterloo initiative partnered with Google and led by Dr. Edith Law (Computer Science), with internal University of Waterloo funding (2025–2028). Dr. Fan is a Co-Principal Investigator and co-leads its stream on ethics, equity, and responsibility.",
+      "Through the Communitech Hub’s [AI@Work program](https://www.communitech.ca/programs/ai-at-work/), Dr. Fan and her postdoctoral fellow, Dr. Jin Sol Kim, run responsible AI workshops for co-operative education students. Together, they created the Responsible Consultant-in-Training Notebook, available on the [Resources](resources.html) page."
+    ],
+    outputs: [
+      "Grant: Co-Principal Investigator, “The Future of Work Institute.” University of Waterloo Global Futures Fund. 2025–2028. PI: Edith Law (Computer Science), partnered with Google.",
+      "Training tool: Fan, Lai-Tze, and Jin Sol Kim. *Responsible Consultant-in-Training Notebook*. 2026."
+    ],
+    links: [{ label: "Future of Work Institute", url: "https://uwaterloo.ca/future-of-work-institute/" }]
+  },
+  {
+    id: "center-for-digital-narrative",
+    group: "research-projects",
+    areas: ["storytelling"],
+    title: "Center for Digital Narrative",
+    years: "2023–present",
+    type: "Centre of Excellence",
+    ledBy: "Scott Rettberg and Jill Walker Rettberg (Department of Linguistic, Literary and Aesthetic Studies, University of Bergen)",
+    role: "Associate Professor II; Collaborator",
+    collaborators: "",
+    image: "",
+    summary: "A Norwegian Centre of Excellence at the University of Bergen that studies digital narrative, where Dr. Fan is Associate Professor II.",
+    description: [
+      "The [Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger) at the University of Bergen, Norway, is a Centre of Excellence funded by the Research Council of Norway (2023–2033). It studies how digital narratives, from electronic literature and games to AI-generated stories, shape and are shaped by technology and culture.",
+      "Dr. Fan has held a ten-year appointment as Associate Professor II at the Center since 2023, and is a Collaborator on its Centre of Excellence grant."
+    ],
+    outputs: [
+      "Grant: Collaborator, “Center for Digital Narrative.” Research Council of Norway, Centres of Excellence (SFF) Funding Scheme. 2023–2033. PIs: Scott Rettberg and Jill Walker Rettberg.",
+      "Lecture: Fan, Lai-Tze. “AI Storytelling out of the Black Box.” Center for Digital Narrative, University of Bergen, Norway. 18 March 2025.",
+      "Lecture: Fan, Lai-Tze. “How does Access to AI impact Human Creativity and Humanistic Research?” Center for Digital Narrative, University of Bergen, Norway. 23 August 2024."
+    ],
+    links: [{ label: "Center for Digital Narrative", url: "https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger" }]
+  },
+  {
+    id: "revue-3-0",
+    group: "research-projects",
+    areas: ["publishing-pedagogy"],
+    title: "Revue 3.0: écrire, transmettre, découvrir",
+    years: "2023–2031",
+    type: "SSHRC Partnership Grant",
+    ledBy: "Marcello Vitali-Rosati (Département des littératures de langue française, Université de Montréal)",
+    role: "Co-Applicant; Axis Director",
+    collaborators: "",
+    image: "",
+    summary: "An international partnership on the future of scholarly journals and digital publishing in the humanities and social sciences.",
+    description: [
+      "[Revue 3.0](https://revue30.org/) is an international research partnership, led from the Université de Montréal, that studies and experiments with the future of scholarly journals in the humanities and social sciences: how research is written, shared, and discovered in digital environments. Dr. Fan is a Co-Applicant on its SSHRC Partnership Grant and an Axis Director."
+    ],
+    outputs: [
+      "Grant: Co-Applicant, “Revue 3.0: écrire, transmettre, découvrir.” SSHRC Partnership Grant, Stage 2. 2024–2031. PI: Marcello Vitali-Rosati.",
+      "Grant: Co-Applicant, “Revue 3.0: écrire, transmettre, découvrir.” SSHRC Partnership Grant, Stage 1. 2023. PI: Marcello Vitali-Rosati."
+    ],
+    links: [{ label: "Revue 3.0", url: "https://revue30.org/" }]
+  },
+  {
+    id: "signal",
+    group: "research-projects",
+    areas: [],
+    title: "SIGNAL Network",
+    years: "2024–present",
+    type: "Research network",
+    ledBy: "Shana MacDonald (Communication Arts) and Brianna I. Wiens (English), University of Waterloo",
+    role: "Co-Applicant, SSHRC Partnership Development Grant (2024), when the network was called DigFemNet",
+    collaborators: "",
+    image: "",
+    summary: "Strategies for Intersectional Gender-Justice, Networked Action, and Liberation: a feminist network countering technology-facilitated gender-based violence and digital inequity.",
+    description: [
+      "The [SIGNAL Network](https://uwaterloo.ca/signal-network/) (Strategies for Intersectional Gender-Justice, Networked Action, and Liberation) counters technology-facilitated gender-based violence, online radicalization, polarization, and digital inequity through feminist, queer, anti-racist, and equity-driven approaches. It is co-directed by Shana MacDonald and Brianna I. Wiens at the University of Waterloo.",
+      "SIGNAL grew out of “Developing Scholarly Digital Feminist Networks in Canada: Resources, Toolkits, and Outreach (DigFemNet),” a 2024 SSHRC Partnership Development Grant on which Dr. Fan was a Co-Applicant."
+    ],
+    outputs: [
+      "Grant: Co-Applicant, “Developing Scholarly Digital Feminist Networks in Canada: Resources, Toolkits, and Outreach (DigFemNet).” SSHRC Partnership Development Grant. 2024–2027. PIs: Shana MacDonald and Brianna I. Wiens."
+    ],
+    links: [{ label: "SIGNAL Network", url: "https://uwaterloo.ca/signal-network/" }]
+  },
+  {
+    id: "date-a-model",
+    group: "research-projects",
+    areas: ["labour"],
+    title: "Date a Model: Exploring Feminist and Postdigital Performance Practices with AI Companions",
+    years: "2026–2028",
+    type: "SSHRC Insight Development Grant",
+    ledBy: "Kimberley McLeod (School of Theatre, English, and Creative Writing, University of Guelph)",
+    role: "Collaborator",
+    collaborators: "",
+    image: "",
+    summary: "A performance research project on the gendered scripts built into AI companions.",
+    description: [
+      "[Date a Model](https://www.dateamodel.ca/home) is a performance research project that examines the performative and affective sides of human-AI interaction, especially as they relate to gender. Through feminist intervention and improvisation, it engages critically and creatively with the gendered scripts built into the design and use of AI companions. It is funded by a SSHRC Insight Development Grant (2026–2028)."
+    ],
+    outputs: [
+      "Grant: Collaborator, “Date a Model: Exploring Feminist and Postdigital Performance Practices with AI Companions.” SSHRC Insight Development Grant. 2026–2028. PI: Kimberley McLeod."
+    ],
+    links: [{ label: "Date a Model", url: "https://www.dateamodel.ca/home" }]
+  },
+  {
+    id: "arts-ai-task-force",
+    group: "research-projects",
+    areas: ["public-trust"],
+    title: "Arts AI Task Force",
+    years: "2025–present",
+    type: "Faculty task force",
+    ledBy: "Marcel O’Gorman (Director; English) and Jennifer Whitson (Interim Director; Sociology and Legal Studies), University of Waterloo",
+    role: "Inaugural member; Co-Organizer, Responsible AI Symposium",
+    collaborators: "",
+    image: "",
+    summary: "Responding to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts through programming, resources, events, and curriculum.",
+    description: [
+      "The [Arts AI Task Force](https://uwaterloo.ca/arts-ai/about-arts-ai/arts-ai-task-force) listens to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts and responds through new programming, resources, events, and curriculum. Dr. Fan joined as an inaugural member in 2025.",
+      "With the Task Force and the Waterloo.AI Institute, Dr. Fan is co-organizing a Responsible AI symposium, forthcoming in April 2027."
+    ],
+    outputs: [],
+    links: [{ label: "Arts AI Task Force", url: "https://uwaterloo.ca/arts-ai/about-arts-ai/arts-ai-task-force" }]
   }
 ];

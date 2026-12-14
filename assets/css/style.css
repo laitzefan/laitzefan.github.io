@@ -559,3 +559,4 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media (min-width: 40rem) { [data-page="project"] .split .prose p { text-align: justify; hyphens: manual; } }
 @media (min-width: 64.01rem) { .figures.figures-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem 1.5rem; } }
 .res-sec .figures + .filters { margin-top: 0; }
+.lead-page { margin-top: 0.4rem; }

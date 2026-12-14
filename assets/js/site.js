@@ -115,6 +115,8 @@
   const groups = list(D.researchGroups);
   const groupMap = new Map(groups.map((g) => [g.id, g]));
   const projectHref = (p) => `project.html?id=${encodeURIComponent(p.id)}`;
+  /* The filter value for projects led by another Principal Investigator (those with "ledBy"). */
+  const COLLAB = "collaborations";
   const NEWS_KINDS = { event: "Event", news: "News", award: "Award", grant: "Grant", publication: "Publication" };
 
   const setTitle = (t) => { document.title = t ? `${plain(t)} | ${S.name}` : `${S.name}${S.role ? " | " + plain(S.role) : ""}`; };
@@ -318,15 +320,17 @@
       const usedAreas = areas.filter((a) => D.projects.some((p) => list(p.areas).includes(a.id)));
       const show = Number((T.projects || {}).show) || 0;
       const btns = (kind, label, items) => items.length ? `<div class="filter-row" role="group" aria-label="Filter projects by ${label.toLowerCase()}"><span class="filter-label" aria-hidden="true">${label}</span><button type="button" class="chip" data-filter="${kind}" data-value="" aria-pressed="true">All</button>${items.map((i) => `<button type="button" class="chip" data-filter="${kind}" data-value="${esc(i.id)}" aria-pressed="false">${esc(i.short || i.title)}</button>`).join("")}</div>` : "";
-      const card = (p, i) => projectCard(p, true).replace('<li class="card">', `<li class="card" data-areas="${esc(list(p.areas).join(" "))}"${show && i >= show ? ' data-extra="1" hidden' : ""}>`)
-        .replace(/(<h3 class="t">)/, `${list(p.areas).length === 1 && areaMap.get(p.areas[0]) ? `<p class="card-area">${esc(areaMap.get(p.areas[0]).title)}</p>` : ""}$1`);
+      const areaLine = (p) => [p.ledBy ? "Collaboration" : "", list(p.areas).length === 1 && areaMap.get(p.areas[0]) ? areaMap.get(p.areas[0]).title : ""].filter(Boolean).join(" · ");
+      const card = (p, i) => projectCard(p, true).replace('<li class="card">', `<li class="card" data-areas="${esc(list(p.areas).join(" "))}"${p.ledBy ? ' data-collab="1"' : ""}${show && i >= show ? ' data-extra="1" hidden' : ""}>`)
+        .replace(/(<h3 class="t">)/, `${areaLine(p) ? `<p class="card-area">${esc(areaLine(p))}</p>` : ""}$1`);
+      const collabs = D.projects.some((p) => p.ledBy) ? [{ id: COLLAB, title: (T.projects || {}).collabLabel || "Collaborations" }] : [];
       const extra = show && D.projects.length > show ? D.projects.length : 0;
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
-        `${figs(list((T.projects || {}).figures))}<div class="filters" id="project-filters">${btns("area", "Area", usedAreas)}</div>
+        `${figs(list((T.projects || {}).figures))}<div class="filters" id="project-filters">${btns("area", "Area", usedAreas.concat(collabs))}</div>
         <p class="area-note" id="area-note" hidden></p>
         <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
         <ul class="grid g4 project-grid">${D.projects.map(card).join("")}</ul>
-        <p class="empty" id="filter-empty" hidden>No projects in this area yet.</p>
+        <p class="empty" id="filter-empty" hidden>No projects here yet.</p>
         ${extra ? `<p class="show-all-row"><button type="button" class="pill" id="show-all-projects">Show all ${extra} projects</button></p>` : ""}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
@@ -339,6 +343,7 @@
         ${l.role ? `<p class="area-label">${esc(l.role)}</p>` : ""}
         ${l.short ? `<p>${rich(l.short)}</p>` : ""}
         ${list(l.text).length ? `<details class="more-details"><summary>Read more<span class="visually-hidden"> about ${emph(l.title)}</span></summary>${paras(l.text)}</details>` : ""}
+        ${l.page ? `<p class="lead-page"><a class="inline-link" href="${esc(l.page)}">${esc(l.pageText || "Project page")}<span class="visually-hidden">: ${emph(l.title)}</span></a></p>` : ""}
       </li>`).join("")}</ul>` : "") +
       (affs.length ? `<details class="more-details aff-details"><summary>Affiliations (${affs.length})</summary><ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : a.url ? extLink(a.url, rich(a.place), a.place) : rich(a.place)}</span>` : ""}</li>`).join("")}</ul></details>` : ""), "compact-sec")]);
     return head("Research", D.researchIntro) +
@@ -355,13 +360,15 @@
     const status = document.getElementById("filter-status"), empty = document.getElementById("filter-empty");
     const note = document.getElementById("area-note"), more = document.getElementById("show-all-projects");
     const areaText = new Map(list(D.researchAreas).map((a) => [a.id, a]));
+    const C = (D.researchSections || {}).projects || {};
+    areaText.set(COLLAB, { title: C.collabLabel || "Collaborations", text: C.collabNote || "" });
     const on = { area: "" };
     let all = !more;
     const update = () => {
       const filtering = on.area;
       let n = 0;
       cards.forEach((c) => {
-        const match = !on.area || c.dataset.areas.split(" ").includes(on.area);
+        const match = !on.area || (on.area === COLLAB ? Boolean(c.dataset.collab) : c.dataset.areas.split(" ").includes(on.area));
         const show = match && (filtering || all || !c.dataset.extra);
         c.hidden = !show; if (show) n++;
       });
@@ -395,6 +402,8 @@
       ["Years", esc(p.years)],
       ["Section", g ? esc(g.title) : ""],
       ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => `<a class="inline-link" href="research.html?area=${encodeURIComponent(a.id)}#projects">${emph(a.title)}</a>`).join("<br>")],
+      ["Collaboration", p.ledBy ? `Led by ${rich(p.ledBy)}<br><a class="inline-link" href="research.html?area=${COLLAB}#projects">All collaborations</a>` : ""],
+      ["Dr. Fan’s role", rich(p.role)],
       ["With", esc(p.collaborators)],
       ["Keywords", list(p.keywords).length ? `<ul class="chips">${p.keywords.map((k) => `<li class="chip">${esc(k)}</li>`).join("")}</ul>` : ""],
       ["Links", list(p.links).map((l) => extLink(l.url, esc(l.label), p.title)).join("<br>")]
@@ -482,9 +491,10 @@
       if (it) { const t = it[1].replace(/\*\*/g, ""); cvHits.push({ group: "CV", title: plain(sec[1]), url: `cv.html#${sec[0]}`, text: plain(t).slice(0, 220) + (t.length > 220 ? "…" : ""), hay: [t, sec[1]] }); }
     });
     const index = [].concat(
-      D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
+      D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, p.ledBy, p.role, p.ledBy ? "collaboration collaborations" : "", list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
       list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: `research.html?area=${encodeURIComponent(a.id)}#projects`, text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
       list(D.researchLabs).map((l) => ({ group: "Research", title: plain(l.title), url: "research.html#labs", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
+      D.projects.some((p) => p.ledBy) ? [{ group: "Research", title: "Collaborations", url: `research.html?area=${COLLAB}#projects`, text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
       [{ group: "Research", title: "Leadership, affiliations, and impact", url: "research.html#labs", text: "Leadership and affiliations, and knowledge mobilization and impact", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" "), list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],
       D.news.map((n) => ({ group: "News and events", title: plain(n.title), url: n.url || "news.html", text: plain(n.body), hay: [n.title, plain(n.body), n.location] })),
       D.media.map((r) => ({ group: "Media", title: plain(r.title), url: r.url || "news.html#media", text: plain(r.venue), hay: [r.title, r.venue, r.type] })),
