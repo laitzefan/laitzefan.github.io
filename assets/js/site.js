@@ -304,7 +304,8 @@
     const areas = list(D.researchAreas), labs = list(D.researchLabs), affs = list(D.researchAffiliations);
     const eng = D.researchEngagement || {};
     const areaMap = new Map(areas.map((a) => [a.id, a]));
-    const title = (key, fallback) => (T[key] && T[key].title) || fallback;
+    /* The shortcut buttons at the top use each section’s red label (eyebrow), or its heading if it has none. */
+    const title = (key, fallback) => (T[key] && (T[key].eyebrow || T[key].title)) || fallback;
     /* A section with a small red label (eyebrow) above its heading. */
     const sec = (id, key, fallback, body, cls) => {
       const t = T[key] || {};
