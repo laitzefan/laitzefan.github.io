@@ -90,10 +90,10 @@ SITE.researchAffiliations = [
 /* Knowledge mobilization and impact: figures first, then who the work reaches. */
 SITE.researchEngagement = {
   figures: [
-    { value: "150+", label: "talks, including 11 keynotes and plenaries" },
+    { value: "150+", label: "talks" },
+    { value: "11", label: "keynote and plenary speeches" },
     { value: "20+", label: "media stories and interviews" },
-    { value: "35+", label: "research trainees" },
-    { value: "24", label: "research-creation works" }
+    { value: "35+", label: "research trainees" }
   ],
   columns: [
     { title: "International policy", items: [
