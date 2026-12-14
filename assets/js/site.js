@@ -18,7 +18,6 @@
   need("researchGroups", []);
   need("researchSections", {});
   need("researchAreas", []);
-  need("researchPublications", []);
   need("researchLabs", []);
   need("researchAffiliations", []);
   need("researchEngagement", {});
@@ -326,17 +325,6 @@
         <nav aria-label="Project types"><ul class="chips type-jump">${typed.map(([g, ps]) => `<li><a class="chip" href="#type-${esc(g.id)}">${esc(g.title)} <span class="type-count">${ps.length}</span></a></li>`).join("")}</ul></nav>
         ${typed.map(([g, ps]) => `<div class="type-group" id="type-${esc(g.id)}"><h3 class="type-head">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="grid g4 project-grid">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`).join("")}`)]);
     }
-    const pubs = list(D.researchPublications);
-    if (pubs.length) {
-      const P = T.publications || {};
-      parts.push(["publications", title("publications", "Selected publications"), sec("publications", "publications", "Selected publications",
-        `<ul class="pub-list">${pubs.map((x) => { const pr = x.project && projects.get(x.project); return `<li>
-          <p class="pub-kind">${esc([x.kind, x.year].filter(Boolean).join(" · "))}</p>
-          <p>${rich(x.text)}${x.url ? ` ${extLink(x.url, "Read it", plain(x.text).slice(0, 80))}` : ""}</p>
-          ${pr ? `<p class="pub-part">Part of <a class="inline-link" href="${projectHref(pr)}">${emph(pr.title)}</a></p>` : ""}
-        </li>`; }).join("")}</ul>
-        ${P.outro ? `<p class="res-note pub-outro">${rich(P.outro)}</p>` : ""}`)]);
-    }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
@@ -457,7 +445,6 @@
     const index = [].concat(
       D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, p.ledBy, p.role, p.ledBy ? "collaboration collaborations" : "", list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
       list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: "research.html#projects", text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
-      list(D.researchPublications).map((x) => ({ group: "Research", title: plain(x.text).replace(/^[^“]*“|”.*$/g, "") || plain(x.text).slice(0, 80), url: "research.html#publications", text: plain(x.text), hay: [x.text, x.kind, x.year] })),
       list(D.researchLabs).map((l) => ({ group: "Research", title: plain(l.title), url: "research.html#labs", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
       D.projects.some((p) => p.ledBy) ? [{ group: "Research", title: "Collaborations", url: "research.html#type-collaborations", text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
       [{ group: "Research", title: "Leadership, affiliations, and impact", url: "research.html#labs", text: "Leadership and affiliations, and knowledge mobilization and impact", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" "), list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],

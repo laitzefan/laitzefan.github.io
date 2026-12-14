@@ -34,9 +34,8 @@ SITE.researchGroups = [
   1. Projects: the tally, then the project cards grouped by type (researchGroups above), newest first in each group.
      Each project's "group" puts it in a type. Its "type" shows as the label on its card.
      "areas" (researchAreas below) show as the research area on each project page.
-  2. Selected publications (researchPublications).
-  3. researchEngagement: impact (who the work reaches).
-  4. researchLabs and researchAffiliations: leadership and affiliations.
+  2. researchEngagement: impact (who the work reaches).
+  3. researchLabs and researchAffiliations: leadership and affiliations.
   The small red label above each section is its "eyebrow", and it names the section's button at the top.
   Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
@@ -50,7 +49,6 @@ SITE.researchSections = {
       { value: "2", label: "edited books" },
       { value: "25", label: "research-creation works: art based on research" }
     ] },
-  publications: { title: "Selected publications", eyebrow: "Publications", outro: "All publications are listed in the [CV](cv.html#cv-publications)." },
   engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
   labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
 };
@@ -68,20 +66,6 @@ SITE.researchAreas = [
     text: "Research-creation through digital art, design, installations, games, generative poetry, and collaborative and interactive storytelling." },
   { id: "publishing-pedagogy", title: "Digital publishing and pedagogy",
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
-];
-
-/* Selected publications: a short list under the project cards, newest first. "project" links the item to its project page. */
-SITE.researchPublications = [
-  { kind: "Journal article", year: "2026", text: "Mehlenbacher, Ashley Rose, et al. “Trust in Science: The Wicked Problem of Trust in Science and the Role of Rhetorical Problem Setting.” *POROI (Project on the Rhetoric of Inquiry)*. Forthcoming.", project: "trust" },
-  { kind: "Journal article", year: "2025", text: "Tschofen, Monique, et al. “A Research-co-Creation of Care: Feminist Speculation, Collaboration, and Curation in the *Decameron 2.0* Virtual Gallery.” *University of Toronto Quarterly* vol. 93, no. 4, 2025, pp. 612–52.", url: "https://utppublishing.com/doi/10.3138/utq.93.04.06", project: "decameron-2-0" },
-  { kind: "Conference proceedings", year: "2025", text: "Fan, Lai-Tze. “Interdisciplinary Approaches to Data Equity and Responsible AI Design.” *Proceedings of the 2025 IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS)*. IEEE, 2025.", url: "https://doi.org/10.1109/ETHICS65148.2025.11098309", project: "responsible-frt" },
-  { kind: "Journal article", year: "2023", text: "Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.", url: "http://www.digitalhumanities.org/dhq/vol/17/2/000700/000700.html", project: "gendered-design" },
-  { kind: "Book chapter", year: "2021", text: "Fan, Lai-Tze. “From Screen to Silicon: Reverse Engineering the Computational Infrastructure of Nick Montfort’s *Round*.” *Digital Narrative Spaces: An Interdisciplinary Examination*, edited by Daniel Punday, Routledge, 2021, pp. 88–108.", project: "ai-hardware" },
-  { kind: "Book chapter", year: "2021", text: "Fan, Lai-Tze. “*e-Waste Peep Show*: A Research-Creation Project on the (In)visibility of Technological Waste.” *Right Research*, edited by Chelsea Miya, Oliver Rossier, and Geoffrey Rockwell, Open Book Publishers, 2021, pp. 257–273.", project: "e-waste-peep-show" },
-  { kind: "Journal article", year: "2021", text: "Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. “How to Design Games that Promote Racial Equity.” *electronic book review*, 12 September 2021.", url: "https://electronicbookreview.com/essay/games-racial-equity/", project: "critical-making-critical-design" },
-  { kind: "Journal article", year: "2018", text: "Didur, Jill, and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79–107.", project: "global-urban-wilds" },
-  { kind: "Journal article", year: "2018", text: "Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1–29.", project: "critical-creative-dh" },
-  { kind: "Journal article", year: "2017", text: "Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5–19." }
 ];
 
 /* What Dr. Fan leads, and key collaborations: a short line each, with more under “Read more”. "page" links to the project page on this site. */
@@ -188,7 +172,9 @@ SITE.projects = [
       "In 2026, the U&AI Lab ran early research comparing retrieval-augmented generation (RAG) with AI agent methods for synthesizing research on ethical AI frameworks. A custom-built RAG system, which searches and cites source material rather than generating prescriptive answers, was tested against an off-the-shelf AI agent chatbot on the Lab’s collection of primary sources (2022–2026). The custom-built RAG system produced more precise and relevant results.",
       "The project is funded by a SSHRC Insight Grant (2025–2030), with earlier support from Waterloo.AI Nexus Seed Funding (2024–2025)."
     ],
-    outputs: []
+    outputs: [
+      "Conference proceedings: Fan, Lai-Tze. [“Interdisciplinary Approaches to Data Equity and Responsible AI Design.”](https://doi.org/10.1109/ETHICS65148.2025.11098309) *Proceedings of the 2025 IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS)*. IEEE, 2025."
+    ]
   },
   {
     id: "unseen-hands",
@@ -364,6 +350,7 @@ SITE.projects = [
     ],
     outputs: [
       "Journal article: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1-29. DOI: [http://doi.org/10.16995/dscn.285](http://doi.org/10.16995/dscn.285)",
+      "Journal article: Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5–19. Special issue: “Writing Digital: Practice, Performance, Theory.”",
       "Conference presentation: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities.” Panel: “Reading and Narrativity.” Canadian Society for Digital Humanities and Association for Computers and the Humanities. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 2 June 2015.",
       "Conference presentation: Fan, Lai-Tze. “Narrative versus Database: On Digital Narratives and Storytelling Today.” Panel: “Digital Stories.” Association of Canadian College and University Teachers of English. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 29 May 2015.",
       "Pedagogy grant: “Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.” Outcomes-Based Education Fund, Lingnan University, Hong Kong. 2018.",
@@ -526,7 +513,9 @@ SITE.projects = [
       "This issue on fills a global gap on using online platforms to represent theory in practice. Fan recognized that artists and research-creation scholars often have their work disseminated without the opportunity to discuss the workflows, inspirations, and reflections—except through separate forms of static, print-based scholarly publishing that risk isolating a work from its creative contexts and impacts. In response, she curated and edited the issue on the topic of research-creation production processes, so that artist-researchers could exhibit and write about their works in *tdr*, scholars could write about artist-researcher methodologies in *ebr*, and scholars and artist-researchers could explore digital outreach on production practices in both issues. These innovative contributions offered an online platform to represent and expand current approaches to theory in practice, establishing Canadian-led research-creation as an effective, recognized methodology on an international scale.",
       "Fan (as PI) received a SSHRC Connection Grant (ranked first in the national competition) to provide training for the eight highly qualified personnel (HQP, or, research assistants) at Waterloo. Over all, she led a team of sixteen people. Along with Will Luers, she provided HQP with hands-on training about the workflows and practices of professional digital publishing. Independently, Fan provided all of the HQP training on website creation through HTML5 and CSS languages, foundational methods in curating digital art, digital project management and archival, and data-driven social media marketing and outreach."
     ],
-    outputs: [],
+    outputs: [
+      "Journal article: Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. [“How to Design Games that Promote Racial Equity.”](https://electronicbookreview.com/essay/games-racial-equity/) *electronic book review*. Special issue: “Critical Making, Critical Design.” 12 September 2021."
+    ],
     links: [{ label: "*electronic book review* issue", url: "https://electronicbookreview.com/gathering/critical-making-critical-design/" }, { label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }]
   },
   {
