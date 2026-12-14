@@ -42,7 +42,15 @@ SITE.researchGroups = [
   Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
-  projects: { title: "Projects", eyebrow: "Research outputs", show: 12 },
+  projects: { title: "Projects", eyebrow: "Research outputs", show: 12,
+    /* The tally above the project cards. Counts come from the CV. */
+    figures: [
+      { value: "$27.5M", label: "in research funding, including $1.5M as Principal Investigator" },
+      { value: "32", label: "grants, 16 as Principal Investigator" },
+      { value: "21", label: "refereed publications: journal articles, book chapters, and conference proceedings" },
+      { value: "2", label: "edited books" },
+      { value: "24", label: "research-creation: artworks based on research" }
+    ] },
   engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
   labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
 };

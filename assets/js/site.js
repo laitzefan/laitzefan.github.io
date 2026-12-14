@@ -311,6 +311,8 @@
       const t = T[key] || {};
       return `<section class="wrap wide-sec res-sec${cls ? " " + cls : ""}" aria-labelledby="${id}">${t.eyebrow ? `<p class="eyebrow">${esc(t.eyebrow)}</p>` : ""}<h2 id="${id}">${esc(t.title || fallback)}</h2>${t.intro ? `<p class="res-note">${rich(t.intro)}</p>` : ""}${body}</section>`;
     };
+    /* A row of large figures (a tally). Five figures share one row on wide screens. */
+    const figs = (F) => F.length ? `<ul class="figures${F.length === 5 ? " figures-5" : ""}">${F.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : "";
     const parts = [];
     if (D.projects.length) {
       const usedAreas = areas.filter((a) => D.projects.some((p) => list(p.areas).includes(a.id)));
@@ -320,7 +322,7 @@
         .replace(/(<h3 class="t">)/, `${list(p.areas).length === 1 && areaMap.get(p.areas[0]) ? `<p class="card-area">${esc(areaMap.get(p.areas[0]).title)}</p>` : ""}$1`);
       const extra = show && D.projects.length > show ? D.projects.length : 0;
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
-        `<div class="filters" id="project-filters">${btns("area", "Area", usedAreas)}</div>
+        `${figs(list((T.projects || {}).figures))}<div class="filters" id="project-filters">${btns("area", "Area", usedAreas)}</div>
         <p class="area-note" id="area-note" hidden></p>
         <p class="visually-hidden" id="filter-status" role="status" aria-live="polite"></p>
         <ul class="grid g4 project-grid">${D.projects.map(card).join("")}</ul>
@@ -328,7 +330,7 @@
         ${extra ? `<p class="show-all-row"><button type="button" class="pill" id="show-all-projects">Show all ${extra} projects</button></p>` : ""}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
-      `${list(eng.figures).length ? `<ul class="figures">${eng.figures.map((f) => `<li><strong>${esc(f.value)}</strong><span>${rich(f.label)}</span></li>`).join("")}</ul>` : ""}
+      `${figs(list(eng.figures))}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
       ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
     if (labs.length || affs.length) parts.push(["labs", title("labs", "Leadership and affiliations"), sec("labs", "labs", "Leadership and affiliations",
