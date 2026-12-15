@@ -26,7 +26,9 @@ SITE.researchGroups = [
   { id: "books", title: "Books", description: "" },
   { id: "journal-issues", title: "Journal issues", description: "" },
   { id: "research-creation", title: "Research-creation", description: "" },
-  { id: "collaborations", title: "Collaborations", description: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member." }
+  /* The two groups below appear on the Networks page, not the Research page. */
+  { id: "leadership", title: "Leadership", page: "networks", description: "" },
+  { id: "collaborations", title: "Collaborations", page: "networks", description: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member." }
 ];
 
 /*
@@ -49,8 +51,15 @@ SITE.researchSections = {
       { value: "2", label: "edited books" },
       { value: "25", label: "research-creation works: art based on research" }
     ] },
-  engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" },
-  labs: { title: "Leadership and affiliations", eyebrow: "Leadership and affiliations" }
+  engagement: { title: "Policy, partners, and the public", eyebrow: "Impact: Who it reaches" }
+};
+
+/* The Networks page: what Dr. Fan leads, collaborations led by others, and her affiliations. */
+SITE.networksIntro = "";
+SITE.networksSections = {
+  leadership: { title: "Leadership" },
+  collaborations: { title: "Collaborations" },
+  affiliations: { title: "Affiliations" }
 };
 
 SITE.researchAreas = [
@@ -68,28 +77,28 @@ SITE.researchAreas = [
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
 ];
 
-/* What Dr. Fan leads, and key collaborations: a short line each, with more under “Read more”. "page" links to the project page on this site. */
+/* Networks page, Leadership: what Dr. Fan leads, a short line each, with more under “Read more”. "page" links to its project page on this site, which lists the website. */
 SITE.researchLabs = [
   { title: "U&AI Lab", role: "Founder and Director, since 2022",
     short: "Responsible AI design, AI literacy, and AI governance and policy.",
-    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of the research areas are its case studies."],
-    url: "https://uai-lab.github.io/", linkText: "Visit the U&AI Lab" },
+    text: ["A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of Dr. Fan’s research areas are its case studies."],
+    page: "project.html?id=uai-lab" },
   { title: "TRuST Scholarly Network", role: "Co-Director, with Nobel Laureate Donna Strickland, since 2025",
     short: "Informed public trust in science, technology, and health.",
     text: ["New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
       "TRuST hosts a public lecture series, including “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024), and symposia such as “TRuSTing Health Care in the Age of AI” with the Balsillie School of International Affairs (2026). Dr. Fan leads its project “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact” (2026–2028), and she has co-written articles on trust in science and on AI, misinformation, and trust."],
-    url: "https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/", linkText: "Visit TRuST" }
+    page: "project.html?id=trust" }
 ];
 
-/* Other affiliations: one line each. "url" links the place; "links" lists several. */
+/* Networks page, Affiliations: one line each. "page" links to a project page on this site; otherwise "url" links the website, and "links" lists several. */
 SITE.researchAffiliations = [
-  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen", url: "https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger" },
-  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google", url: "https://uwaterloo.ca/future-of-work-institute/" },
+  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen", page: "project.html?id=center-for-digital-narrative" },
+  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google", page: "project.html?id=future-of-work" },
   { role: "Faculty Researcher", place: "Waterloo.AI Institute", url: "https://uwaterloo.ca/artificial-intelligence-institute/" },
-  { role: "Axis Director", place: "Revue 3.0, Université de Montréal", url: "https://revue30.org/" },
+  { role: "Axis Director", place: "Revue 3.0, Université de Montréal", page: "project.html?id=revue-3-0" },
   { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo", url: "https://criticalmedia.uwaterloo.ca/crimelab/" },
   { role: "Board of Directors", place: "Electronic Literature Organization", url: "https://eliterature.org/" },
-  { role: "Member", place: "The Decameron Collective", url: "https://www.decameroncollective.com/" },
+  { role: "Member", place: "The Decameron Collective", page: "project.html?id=decameron-collective" },
   { role: "Faculty Researcher", place: "Games Institute, University of Waterloo", url: "https://uwaterloo.ca/games-institute/" },
   { role: "Editor", place: "*electronic book review* and *the digital review*", links: [{ label: "*electronic book review*", url: "https://electronicbookreview.com/" }, { label: "*the digital review*", url: "https://thedigitalreview.com/" }] }
 ];
@@ -140,6 +149,25 @@ SITE.researchEngagement = {
 };
 
 SITE.projects = [
+  {
+    id: "uai-lab",
+    group: "leadership",
+    areas: ["labour", "data-bias", "infrastructure", "public-trust"],
+    title: "The U&AI Lab",
+    years: "2022–present",
+    type: "Research lab",
+    role: "Founder and Director",
+    collaborators: "",
+    image: "assets/img/uai-lab.jpg",
+    imageAlt: "",
+    keywords: ["responsible AI design", "AI literacy", "AI governance and policy", "research-creation"],
+    summary: "A lab at the University of Waterloo that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy.",
+    description: [
+      "A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of Dr. Fan’s research areas are its case studies."
+    ],
+    outputs: [],
+    links: [{ label: "U&AI Lab website", url: "https://uai-lab.github.io/" }]
+  },
   {
     id: "hands-in-the-stack",
     group: "research-creation",

@@ -298,10 +298,14 @@
         ${list(B.photos).length ? `<h3 class="visually-hidden">Photos</h3><ul class="photo-pack">${B.photos.map((ph, i) => `<li><img src="${esc(ph.src)}" alt="${esc(ph.alt)}" loading="lazy"><a class="pill" href="${esc(ph.src)}" download><span>Download (JPEG)</span><span class="visually-hidden">: ${esc(ph.alt)}</span></a></li>`).join("")}</ul>` : ""}`);
   };
 
+  /* One group of project cards as a row that scrolls sideways, with arrow buttons for mouse users. */
+  const typeRow = (g, ps, id) => `<div class="type-group" id="${esc(id)}"><div class="type-top"><h3 class="type-head${g.hideTitle ? " visually-hidden" : ""}" id="${esc(id)}-h">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="${esc(id)}-h">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`;
+  const byStart = (a, b) => Number((String(b.years || "").match(/\d{4}/) || [0])[0]) - Number((String(a.years || "").match(/\d{4}/) || [0])[0]);
+
   pages.research = () => {
     setTitle("Research");
     const T = D.researchSections || {};
-    const areas = list(D.researchAreas), labs = list(D.researchLabs), affs = list(D.researchAffiliations);
+    const areas = list(D.researchAreas);
     const eng = D.researchEngagement || {};
     const areaMap = new Map(areas.map((a) => [a.id, a]));
     /* The shortcut buttons at the top use each section’s red label (eyebrow), or its heading if it has none. */
@@ -316,32 +320,52 @@
     const parts = [];
     if (D.projects.length) {
       /* Cards grouped by type (researchGroups), newest first within each group. */
-      const start = (p) => Number((String(p.years || "").match(/\d{4}/) || [0])[0]);
-      const typed = groups.map((g) => [g, D.projects.filter((p) => p.group === g.id).sort((a, b) => start(b) - start(a))]).filter(([, ps]) => ps.length);
+      /* Groups with a "page" (Leadership, Collaborations) appear on the Networks page instead. */
+      const typed = groups.filter((g) => !g.page).map((g) => [g, D.projects.filter((p) => p.group === g.id).sort(byStart)]).filter(([, ps]) => ps.length);
       const other = D.projects.filter((p) => !groupMap.has(p.group));
       if (other.length) typed.push([{ id: "more", title: "More projects" }, other]);
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
         `${figs(list((T.projects || {}).figures))}
         <nav aria-label="Project types"><ul class="chips type-jump">${typed.map(([g, ps]) => `<li><a class="chip" href="#type-${esc(g.id)}">${esc(g.title)} <span class="type-count">${ps.length}</span></a></li>`).join("")}</ul></nav>
-        ${typed.map(([g, ps]) => `<div class="type-group" id="type-${esc(g.id)}"><div class="type-top"><h3 class="type-head" id="type-h-${esc(g.id)}">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="type-h-${esc(g.id)}">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`).join("")}`)]);
+        ${typed.map(([g, ps]) => typeRow(g, ps, "type-" + g.id)).join("")}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
       ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
-    if (labs.length || affs.length) parts.push(["labs", title("labs", "Leadership and affiliations"), sec("labs", "labs", "Leadership and affiliations",
-      (labs.length ? `<ul class="lead-list">${labs.map((l) => `<li>
-        <h3>${l.url ? extLink(l.url, emph(l.title), l.title) : emph(l.title)}</h3>
-        ${l.role ? `<p class="area-label">${esc(l.role)}</p>` : ""}
-        ${l.short ? `<p>${rich(l.short)}</p>` : ""}
-        ${list(l.text).length ? `<details class="more-details"><summary>Read more<span class="visually-hidden"> about ${emph(l.title)}</span></summary>${paras(l.text)}</details>` : ""}
-        ${l.page ? `<p class="lead-page"><a class="inline-link" href="${esc(l.page)}">${esc(l.pageText || "Project page")}<span class="visually-hidden">: ${emph(l.title)}</span></a></p>` : ""}
-      </li>`).join("")}</ul>` : "") +
-      (affs.length ? `<details class="more-details aff-details"><summary>Affiliations (${affs.length})</summary><ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : a.url ? extLink(a.url, rich(a.place), a.place) : rich(a.place)}</span>` : ""}</li>`).join("")}</ul></details>` : ""), "compact-sec")]);
     return head("Research", D.researchIntro) +
       (parts.length > 1 ? `<nav class="wrap jump" aria-label="Research sections"><ul class="chips">${parts.map(([id, t]) => `<li><a class="chip" href="#${id}">${esc(t)}</a></li>`).join("")}</ul></nav>` : "") +
       parts.map((x) => x[2]).join("") +
       `<section class="wrap wide-sec res-sec res-cv"><p>For a complete record of publications, grants, talks, and service, see the <a class="inline-link" href="cv.html">CV</a>.</p></section>`;
+  };
+
+  pages.networks = () => {
+    setTitle("Networks");
+    const T = D.networksSections || {};
+    const labs = list(D.researchLabs), affs = list(D.researchAffiliations);
+    const sec = (id, fallback, body) => {
+      const t = T[id] || {};
+      return `<section class="wrap wide-sec res-sec" aria-labelledby="${id}">${t.eyebrow ? `<p class="eyebrow">${esc(t.eyebrow)}</p>` : ""}<h2 id="${id}">${esc(t.title || fallback)}</h2>${t.intro ? `<p class="res-note">${rich(t.intro)}</p>` : ""}${body}</section>`;
+    };
+    /* A link to a page on this site, or else to an outside website. */
+    const to = (x, html, label) => x.page ? `<a href="${esc(x.page)}">${html}</a>` : x.url ? extLink(x.url, html, label) : html;
+    const parts = [];
+    if (labs.length) parts.push(["leadership", (T.leadership || {}).title || "Leadership", sec("leadership", "Leadership",
+      `<ul class="lead-list">${labs.map((l) => `<li>
+        <h3>${to(l, emph(l.title), l.title)}</h3>
+        ${l.role ? `<p class="area-label">${esc(l.role)}</p>` : ""}
+        ${l.short ? `<p>${rich(l.short)}</p>` : ""}
+        ${list(l.text).length ? `<details class="more-details"><summary>Read more<span class="visually-hidden"> about ${emph(l.title)}</span></summary>${paras(l.text)}</details>` : ""}
+      </li>`).join("")}</ul>`)]);
+    const collab = groupMap.get("collaborations");
+    const collabs = D.projects.filter((p) => p.group === "collaborations").sort(byStart);
+    if (collabs.length) parts.push(["collaborations", (T.collaborations || {}).title || "Collaborations", sec("collaborations", "Collaborations",
+      `${collab && collab.description ? `<p class="res-note">${rich(collab.description)}</p>` : ""}${typeRow({ title: (T.collaborations || {}).title || "Collaborations", hideTitle: true }, collabs, "collab-row")}`)]);
+    if (affs.length) parts.push(["affiliations", (T.affiliations || {}).title || "Affiliations", sec("affiliations", "Affiliations",
+      `<ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : to(a, rich(a.place), a.place)}</span>` : ""}</li>`).join("")}</ul>`)]);
+    return head("Networks", D.networksIntro) +
+      (parts.length > 1 ? `<nav class="wrap jump" aria-label="Networks sections"><ul class="chips">${parts.map(([id, t]) => `<li><a class="chip" href="#${id}">${esc(t)}</a></li>`).join("")}</ul></nav>` : "") +
+      parts.map((x) => x[2]).join("");
   };
 
   pages.project = () => {
@@ -352,7 +376,7 @@
     const facts = [
       ["Type", esc(p.type)],
       ["Years", esc(p.years)],
-      ["Section", g ? `<a class="inline-link" href="research.html#type-${esc(g.id)}">${esc(g.title)}</a>` : ""],
+      ["Section", g ? `<a class="inline-link" href="${g.page ? `${esc(g.page)}.html#${esc(g.id)}` : `research.html#type-${esc(g.id)}`}">${esc(g.title)}</a>` : ""],
       ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => emph(a.title)).join("<br>")],
       ["Collaboration", p.ledBy ? `Led by ${rich(p.ledBy)}` : ""],
       ["Dr. Fan’s role", rich(p.role)],
@@ -361,7 +385,7 @@
       ["Links", list(p.links).map((l) => extLink(l.url, esc(l.label), p.title)).join("<br>")]
     ].filter(([, v]) => v);
     return `<article>
-      ${head(p.title, "", `<a class="back" href="research.html#projects"><span aria-hidden="true">←</span> All research</a>`, p.years ? `<p class="when">${esc(p.years)}</p>` : "")}
+      ${head(p.title, "", (g && g.page === "networks" ? `<a class="back" href="networks.html"><span aria-hidden="true">←</span> Networks</a>` : `<a class="back" href="research.html#projects"><span aria-hidden="true">←</span> All research</a>`), p.years ? `<p class="when">${esc(p.years)}</p>` : "")}
       ${p.image ? `<div class="wrap" style="margin-bottom:clamp(2rem,4vw,3rem)"><div class="project-img"><img src="${esc(p.image)}" alt="${esc(p.imageAlt || "")}"></div></div>` : ""}
       <section class="wrap"><div class="split">
         <h2 class="visually-hidden">About this project</h2>
@@ -445,9 +469,10 @@
     const index = [].concat(
       D.projects.map((p) => ({ group: "Research", title: plain(p.title), url: projectHref(p), text: plain(p.summary), hay: [p.title, p.summary, p.type, p.collaborators, p.ledBy, p.role, p.ledBy ? "collaboration collaborations" : "", list(p.description).join(" "), list(p.keywords).join(" "), list(p.outputs).join(" ")] })),
       list(D.researchAreas).map((a) => ({ group: "Research", title: plain(a.title), url: "research.html#projects", text: plain(a.subtitle || a.text), hay: [a.title, a.subtitle, a.text, a.projects] })),
-      list(D.researchLabs).map((l) => ({ group: "Research", title: plain(l.title), url: "research.html#labs", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
-      D.projects.some((p) => p.ledBy) ? [{ group: "Research", title: "Collaborations", url: "research.html#type-collaborations", text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
-      [{ group: "Research", title: "Leadership, affiliations, and impact", url: "research.html#labs", text: "Leadership and affiliations, and knowledge mobilization and impact", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" "), list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],
+      list(D.researchLabs).map((l) => ({ group: "Networks", title: plain(l.title), url: l.page || "networks.html#leadership", text: plain(l.role), hay: [l.title, l.role, list(l.text).join(" ")] })),
+      D.projects.some((p) => p.ledBy) ? [{ group: "Networks", title: "Collaborations", url: "networks.html#collaborations", text: "Projects led by another Principal Investigator", hay: ["collaborations collaboration", D.projects.filter((p) => p.ledBy).map((p) => [p.title, p.ledBy].join(" ")).join(" ")] }] : [],
+      [{ group: "Networks", title: "Affiliations", url: "networks.html#affiliations", text: "Appointments and memberships at other labs, centres, and organizations", hay: [list(D.researchAffiliations).map((a) => `${a.role} ${a.place}`).join(" ")] }],
+      [{ group: "Research", title: "Policy, partners, and the public", url: "research.html#engagement", text: "Knowledge mobilization and impact", hay: [list((D.researchEngagement || {}).columns).map((c) => list(c.items).join(" ")).join(" ")] }],
       D.news.map((n) => ({ group: "News and events", title: plain(n.title), url: n.url || "news.html", text: plain(n.body), hay: [n.title, plain(n.body), n.location] })),
       D.media.map((r) => ({ group: "Media", title: plain(r.title), url: r.url || "news.html#media", text: plain(r.venue), hay: [r.title, r.venue, r.type] })),
       [].concat(list(D.resources.tools), list(D.resources.teaching), list(D.resources.writing)).map((r) => ({ group: "Resources", title: plain(r.title), url: r.url || "resources.html", text: plain(r.description), hay: [r.title, r.description, r.type] })),
@@ -490,7 +515,7 @@
   /* ---------- header ---------- */
 
   /* The main menu, in order. The last item goes to the Lab’s own website. */
-  const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["cv.html", "CV", "cv"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
+  const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["networks.html", "Networks", "networks"], ["cv.html", "CV", "cv"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
   const navKey = { project: "research" }[page] || page;
   /* The name is set in one even weight (the U&AI Lab logo bolds its first word; this site does not). */
   const logoHtml = esc(S.name);
@@ -609,7 +634,7 @@
   if (page === "search") initSearch();
   /* Research page: each project type is a row that scrolls sideways. The arrow buttons (for mouse users)
      show only when a row has more cards than fit, and dim at either end. */
-  if (page === "research") {
+  {
     document.querySelectorAll(".type-group").forEach((g) => {
       const row = g.querySelector(".swipe-row"), box = g.querySelector(".row-btns");
       if (!row || !box) return;

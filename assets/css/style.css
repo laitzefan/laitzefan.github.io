@@ -623,3 +623,5 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
   .swipe-row .card .when { margin: 0; align-self: end; font-size: 0.8rem; }
   .swipe-row .card .t { margin: 0; align-self: start; font-size: 1rem; }
 }
+/* Networks page: the Collaborations row has no visible heading of its own, so its arrows sit at the right. */
+.type-top:has(> .type-head.visually-hidden) { justify-content: flex-end; }
