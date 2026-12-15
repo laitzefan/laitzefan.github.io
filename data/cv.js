@@ -251,7 +251,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
   - Stanley Park Community Centre. Kitchener-Waterloo, Canada. 3 – 15 June 2024.
 - [21] VR installation: Fan, Lai-Tze. “0328.” Still image. *Memory Eternal.* 2023.
 - [20] VR installation: Fan, Lai-Tze. “0327.” Still image. *Memory Eternal.* 2023.
-- [19] VR installation: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Memory Eternal: The Book of Mourning*. Unity for VR. 2023. *Role:* Writer, researcher, UX/UI consultant.
+- [19] VR application: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Memory Eternal: The Book of Mourning*. Unity for VR. 2023. *Role:* Writer, researcher, UX/UI consultant.
 *Winner of the international 2023 Digital Humanities Awards for “Best Use of DH for Fun.”* http://dhawards.org/dhawards2023/results/
 *Nominated for the 2023 UK New Media Writing Prize for “Interactive Fiction.”* https://newmediawritingprize.co.uk/opening-up-2023/
   *Exhibited at:*
@@ -268,15 +268,15 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
   *Exhibited at:*
   - 16th International Conference on Interactive Digital Storytelling (ICIDS) 2023. Kobe, Japan. 11 – 15 November 2023.
   - 2022 Meeting of the Electronic Literature Organization. Como, Italy. May 2022. https://www.elo2022.com/portfolio/tschofen-mareen-joosse-armstrong
-- [12] Mobile device application: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Swift for Apple Applications. Funded by a SSHRC Insight Grant. August 2016 – October 2021. https://appadvice.com/app/global-urban-wilds/1279277170 *Role:* Researcher and concept/narrative developer; UX and UI consultant
+- [12] iPhone app: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Swift for Apple Applications. Funded by a SSHRC Insight Grant. August 2016 – October 2021. https://appadvice.com/app/global-urban-wilds/1279277170 *Role:* Researcher and concept/narrative developer; UX and UI consultant
 - [11] Digital art installation: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. *Masked Making: Uncovering Women’s Craft Labor during COVID-19.* COVID E-Lit: Digital Art from the Pandemic. University of Aarhus, Denmark and University of Bergen, Norway. April – May 2021. Work: https://www.asdesigned.com/maskedmaking/; Exhibition: https://eliterature.org/elo2021/covid/
-- [10] Electronic literature: Fan, Lai-Tze and Nick Montfort. “Dial.” April 2020. https://nickm.com/fan_montfort/dial/
+- [10] Generative poetry: Fan, Lai-Tze and Nick Montfort. “Dial.” April 2020. https://nickm.com/fan_montfort/dial/
   *Covered in:*
   - Wright, David Thomas Henry. “Beauty in Code – 5 Ways Digital Poetry Combines Human and Computer Languages.” *The Conversation*, 16 June 2020. https://theconversation.com/beauty-in-code-5-ways-digital-poetry-combines-human-and-computer-languages-140344
 - [9] Digital poetry performance: Abrahams, Annie, Erika Fulöp, Lai-Tze Fan, Søren Bro Pold, and Andréa Catrópa. *lingagens.* Presented online at the “All about Things Language of all Sorts” Conference, Lancaster University, United Kingdom. Solicited. 20 June 2019.
-- [8] Video game (mobile and computer): *Lung Launcher*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019. *Role:* Lead narrative designer; UX designer
-- [7] Video game (mobile and computer): *PeakLeap*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019. *Role:* Lead narrative designer; UX and UI designer
-- [6] Multimedia art installation: Fan, Lai-Tze. *e-Waste Peep Show; or, on Seeing and Not Wanting to be Seen.* Film. 2 min, colour, sound. Metal, plastic, electronic waste, cardboard. 2018 – 2019.
+- [8] Interactive game: *Lung Launcher*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019. *Role:* Lead narrative designer; UX designer
+- [7] Interactive game: *PeakLeap*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019. *Role:* Lead narrative designer; UX and UI designer
+- [6] Art installation: Fan, Lai-Tze. *e-Waste Peep Show; or, on Seeing and Not Wanting to be Seen.* Film. 2 min, colour, sound. Metal, plastic, electronic waste, cardboard. 2018 – 2019.
   *Exhibited at:*
   - *Internet of Things* “Tech Meets Art” Event, Waterloo, Canada. Solicited. 20 June 2019.
   - R-CADE (Rutgers-Camden Archive of Digital Ephemera) Symposium, Rutgers University, Camden campus, United States. 19 April 2019.
