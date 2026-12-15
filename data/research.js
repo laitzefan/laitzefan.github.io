@@ -43,7 +43,6 @@ SITE.researchGroups = [
 */
 SITE.researchSections = {
   projects: { title: "Projects", eyebrow: "Research outputs",
-    intro: "Dr. Fan leads every project on this page. For collaborations led by other Principal Investigators, see [Networks](networks.html).",
     /* The tally above the project cards. Counts come from the CV. */
     figures: [
       { value: "$27.5M", label: "CAD in research funding, including $1.5M as Principal Investigator" },
