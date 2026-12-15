@@ -92,13 +92,12 @@ SITE.researchLabs = [
 
 /* Networks page, Affiliations: one line each. "page" links to a project page on this site; otherwise "url" links the website, and "links" lists several. */
 SITE.researchAffiliations = [
-  { role: "Associate Professor II", place: "Center for Digital Narrative, University of Bergen", page: "project.html?id=center-for-digital-narrative" },
-  { role: "Co-Lead, Ethics, Equity, and Responsibility", place: "Future of Work Institute, University of Waterloo and Google", page: "project.html?id=future-of-work" },
   { role: "Faculty Researcher", place: "Waterloo.AI Institute", url: "https://uwaterloo.ca/artificial-intelligence-institute/" },
-  { role: "Axis Director", place: "Revue 3.0, Université de Montréal", page: "project.html?id=revue-3-0" },
   { role: "Faculty Researcher", place: "Critical Media Lab, University of Waterloo", url: "https://criticalmedia.uwaterloo.ca/crimelab/" },
+  { role: "Board of Directors", place: "*MediaTropes* journal", url: "https://mediatropes.com/index.php/Mediatropes/about/editorialTeam" },
+  { role: "Steering Committee", place: "*MediArXiv*: The Open Archive for Media, Film, and Communication Studies", url: "https://mediarxiv.org/" },
+  { role: "Advisory Board Member", place: "Centre for Digital Humanities, Toronto Metropolitan University", url: "https://www.torontomu.ca/centre-digital-humanities/" },
   { role: "Board of Directors", place: "Electronic Literature Organization", url: "https://eliterature.org/" },
-  { role: "Member", place: "The Decameron Collective", page: "project.html?id=decameron-collective" },
   { role: "Faculty Researcher", place: "Games Institute, University of Waterloo", url: "https://uwaterloo.ca/games-institute/" },
   { role: "Editor", place: "*electronic book review* and *the digital review*", links: [{ label: "*electronic book review*", url: "https://electronicbookreview.com/" }, { label: "*the digital review*", url: "https://thedigitalreview.com/" }] }
 ];
