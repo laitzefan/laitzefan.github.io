@@ -299,7 +299,7 @@
   };
 
   /* One group of project cards as a row that scrolls sideways, with arrow buttons for mouse users. */
-  const typeRow = (g, ps, id) => `<div class="type-group" id="${esc(id)}"><div class="type-top"><h3 class="type-head${g.hideTitle ? " visually-hidden" : ""}" id="${esc(id)}-h">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="${esc(id)}-h">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`;
+  const typeRow = (g, ps, id) => `<div class="type-group" id="${esc(id)}"><div class="type-top"><h3 class="type-head" id="${esc(id)}-h">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="${esc(id)}-h">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`;
   const byStart = (a, b) => Number((String(b.years || "").match(/\d{4}/) || [0])[0]) - Number((String(a.years || "").match(/\d{4}/) || [0])[0]);
 
   pages.research = () => {
@@ -360,7 +360,7 @@
     const collab = groupMap.get("collaborations");
     const collabs = D.projects.filter((p) => p.group === "collaborations").sort(byStart);
     if (collabs.length) parts.push(["collaborations", (T.collaborations || {}).title || "Collaborations", sec("collaborations", "Collaborations",
-      `${collab && collab.description ? `<p class="res-note">${rich(collab.description)}</p>` : ""}${typeRow({ title: (T.collaborations || {}).title || "Collaborations", hideTitle: true }, collabs, "collab-row")}`)]);
+      `${collab && collab.description ? `<p class="res-note">${rich(collab.description)}</p>` : ""}<ul class="grid g4 project-grid">${collabs.map((p) => projectCard(p, true)).join("")}</ul>`)]);
     if (affs.length) parts.push(["affiliations", (T.affiliations || {}).title || "Affiliations", sec("affiliations", "Affiliations",
       `<ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : to(a, rich(a.place), a.place)}</span>` : ""}</li>`).join("")}</ul>`)]);
     return head("Networks", D.networksIntro) +
