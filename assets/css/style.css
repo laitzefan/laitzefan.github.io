@@ -562,7 +562,6 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .lead-page { margin-top: 0.4rem; }
 
 /* Research page: project cards grouped by type. */
-.type-jump { margin: 0 0 2rem; }
 .type-count { color: var(--grey); font-family: var(--font); font-size: 0.8em; font-weight: 400; }
 .type-group { border-top: 2px solid var(--ink); padding-top: 0.75rem; margin-top: 2.5rem; }
 .type-head { font-family: var(--display); font-weight: 500; font-size: 1.45rem; margin: 0 0 1rem; }

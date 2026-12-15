@@ -326,7 +326,6 @@
       if (other.length) typed.push([{ id: "more", title: "More projects" }, other]);
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
         `${figs(list((T.projects || {}).figures))}
-        <nav aria-label="Project types"><ul class="chips type-jump">${typed.map(([g, ps]) => `<li><a class="chip" href="#type-${esc(g.id)}">${esc(g.title)} <span class="type-count">${ps.length}</span></a></li>`).join("")}</ul></nav>
         ${typed.map(([g, ps]) => typeRow(g, ps, "type-" + g.id)).join("")}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
