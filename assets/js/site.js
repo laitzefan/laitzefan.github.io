@@ -323,7 +323,7 @@
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",
         `${figs(list((T.projects || {}).figures))}
         <nav aria-label="Project types"><ul class="chips type-jump">${typed.map(([g, ps]) => `<li><a class="chip" href="#type-${esc(g.id)}">${esc(g.title)} <span class="type-count">${ps.length}</span></a></li>`).join("")}</ul></nav>
-        ${typed.map(([g, ps]) => `<div class="type-group" id="type-${esc(g.id)}"><h3 class="type-head">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="grid g4 project-grid">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`).join("")}`)]);
+        ${typed.map(([g, ps]) => `<div class="type-group" id="type-${esc(g.id)}"><div class="type-top"><h3 class="type-head" id="type-h-${esc(g.id)}">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="type-h-${esc(g.id)}">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`).join("")}`)]);
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
@@ -607,6 +607,25 @@
     });
   };
   if (page === "search") initSearch();
+  /* Research page: each project type is a row that scrolls sideways. The arrow buttons (for mouse users)
+     show only when a row has more cards than fit, and dim at either end. */
+  if (page === "research") {
+    document.querySelectorAll(".type-group").forEach((g) => {
+      const row = g.querySelector(".swipe-row"), box = g.querySelector(".row-btns");
+      if (!row || !box) return;
+      const [back, fwd] = box.querySelectorAll(".row-btn");
+      const update = () => {
+        const max = row.scrollWidth - row.clientWidth;
+        box.hidden = max <= 2;
+        back.disabled = row.scrollLeft <= 2;
+        fwd.disabled = row.scrollLeft >= max - 2;
+      };
+      box.addEventListener("click", (e) => { const b = e.target.closest(".row-btn"); if (b) row.scrollBy({ left: Number(b.dataset.dir) * row.clientWidth * 0.9, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
+      row.addEventListener("scroll", update, { passive: true });
+      window.addEventListener("resize", update);
+      update();
+    });
+  }
   if (page === "cv") { const b = document.getElementById("print-cv"); if (b) b.addEventListener("click", () => window.print()); }
   italicize(document.body);
   new MutationObserver((changes) => changes.forEach((c) => c.addedNodes.forEach((x) => {

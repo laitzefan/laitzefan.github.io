@@ -600,3 +600,26 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .collapsed .hd-bar .quick.open { display: flex; order: 4; flex: 0 0 100%; flex-direction: column; gap: 0; overflow: visible; white-space: normal; padding: 0.5rem 0 0.25rem; font-size: 1.2rem; }
 .collapsed .hd-bar .quick.open a { padding-block: 0.6rem; border-top: 1px solid var(--rule); }
 @media (prefers-reduced-motion: reduce) { .hd-bar, .hd-bar .logo, .search-link svg { transition: none; } }
+
+/* Research page: each project type is one row of cards that scrolls sideways (swipe on touch screens,
+   arrow buttons or trackpad with a mouse). When the screen is narrower than two cards, the row becomes
+   a compact list (small square image beside the title), three items per column, still scrolling sideways. */
+.type-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.row-btns { display: flex; gap: 0.4rem; }
+.row-btns[hidden] { display: none; }
+.row-btn { font: inherit; font-size: 1.1rem; width: 2.5rem; height: 2.5rem; border-radius: 999px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; }
+.row-btn:hover:not(:disabled) { background: var(--ink); color: var(--paper); }
+.row-btn:disabled { opacity: 0.3; cursor: default; }
+.swipe-row { list-style: none; margin: 0; padding: 0 0 0.9rem; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 1.5rem) / 4); gap: 1.5rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.swipe-row > .card { scroll-snap-align: start; min-width: 0; }
+@media (max-width: 64rem) { .swipe-row { grid-auto-columns: calc((100% - 2 * 1.5rem) / 3); } }
+@media (max-width: 48rem) { .swipe-row { grid-auto-columns: calc((100% - 1.25rem) / 2); gap: 1.25rem; } }
+@media (max-width: 34rem) {
+  .row-btns { display: none; }
+  .swipe-row { grid-auto-flow: column; grid-template-rows: repeat(3, auto); grid-auto-columns: 86%; gap: 0.9rem 1rem; }
+  .swipe-row > .card > a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 0.8rem; align-items: center; }
+  .swipe-row .card .img { grid-row: 1 / span 2; aspect-ratio: 1; margin: 0; }
+  .swipe-row .card .img .tag { display: none; }
+  .swipe-row .card .when { margin: 0; align-self: end; font-size: 0.8rem; }
+  .swipe-row .card .t { margin: 0; align-self: start; font-size: 1rem; }
+}
