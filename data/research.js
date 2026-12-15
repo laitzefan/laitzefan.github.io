@@ -22,7 +22,7 @@ SITE.researchIntro = "";
 
 /* The sections of the Research page, in order. */
 SITE.researchGroups = [
-  { id: "research-projects", title: "Projects", description: "" },
+  { id: "research-projects", title: "Research projects", description: "" },
   { id: "books", title: "Books", description: "" },
   { id: "journal-issues", title: "Journal issues", description: "" },
   { id: "research-creation", title: "Research-creation", description: "A selection. The full list of research-creation works is in the [CV](cv.html#cv-research-creation-artistic-works)." },
@@ -42,7 +42,8 @@ SITE.researchGroups = [
   Project links should go to pages on this site: visitors are not expected to go to the U&AI Lab site.
 */
 SITE.researchSections = {
-  projects: { title: "Selected work", eyebrow: "Research outputs",
+  /* hideTitle: the heading is read by screen readers but not shown. */
+  projects: { title: "Research outputs", eyebrow: "Research outputs", hideTitle: true,
     /* The tally above the project cards. Counts come from the CV. */
     figures: [
       { value: "$27.5M", label: "CAD in research funding, including $1.5M as Principal Investigator" },
