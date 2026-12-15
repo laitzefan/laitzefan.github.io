@@ -25,7 +25,7 @@ SITE.researchGroups = [
   { id: "research-projects", title: "Research projects", description: "" },
   { id: "books", title: "Books", description: "" },
   { id: "journal-issues", title: "Journal issues", description: "" },
-  { id: "research-creation", title: "Research-creation", description: "" },
+  { id: "research-creation", title: "Research-creation", description: "A selection. The full list of research-creation works is in the [CV](cv.html#cv-research-creation-artistic-works)." },
   /* The two groups below appear on the Networks page, not the Research page. */
   { id: "leadership", title: "Leadership", page: "networks", description: "" },
   { id: "collaborations", title: "Collaborations", page: "networks", description: "Projects led by another Principal Investigator, in which Dr. Fan is a co-applicant, collaborator, or member." }
