@@ -109,7 +109,7 @@
   };
   const playerHtml = (url, title) => { const pl = playerFor(url); return pl ? `<div class="player player-${pl.h}" data-src="${esc(pl.src)}" data-title="${esc(plain(title))}"><button type="button" class="play-btn"><span aria-hidden="true">▶</span> Play here<span class="visually-hidden">: ${esc(plain(title))}</span></button><p class="player-note">Loads the ${esc(pl.host)} player, which may set cookies.</p></div>` : ""; };
   /* A link to an outside site: opens in a new tab, followed by a ↗ that is not part of the link. */
-  const extLink = (url, label, title) => `<a class="inline-link" href="${esc(url)}" target="_blank" rel="noopener">${label}<span class="visually-hidden">: ${esc(plain(title))} (opens in a new tab)</span></a><span class="ext-mark" aria-hidden="true"> ↗</span>`;
+  const extLink = (url, label, title) => `<a class="inline-link" href="${esc(url)}" target="_blank" rel="noopener">${label}<span class="visually-hidden">: ${esc(plain(title))} (opens in a new tab)</span></a><span class="ext-mark" aria-hidden="true"> ↗︎</span>`;
 
   const projects = new Map(D.projects.map((p) => [p.id, p]));
   const groups = list(D.researchGroups);
@@ -418,7 +418,7 @@
       (media.length || past.length ? `<nav class="wrap jump" aria-label="News sections"><ul class="chips"><li><a class="chip" href="#upcoming">Upcoming events</a></li>${past.length ? `<li><a class="chip" href="#news">News</a></li>` : ""}${media.length ? `<li><a class="chip" href="#media">Media</a></li>` : ""}</ul></nav>` : "") +
       wide("upcoming", "Upcoming events", up.length ? `<ul class="grid g3">${up.map(newsCard).join("")}</ul>` : `<p class="empty">No events are scheduled right now.</p>`) +
       (past.length ? wide("news", "News and past events", `<ul class="rows">${past.map(newsRow).join("")}</ul>`) : "") +
-      (media.length ? wide("media", "Media", `<p class="res-note">Recordings, interviews, and press coverage. Links marked <span aria-hidden="true">↗</span><span class="visually-hidden">with an arrow</span> open the original site in a new tab.</p>` +
+      (media.length ? wide("media", "Media", `<p class="res-note">Recordings, interviews, and press coverage. Links marked <span aria-hidden="true">↗︎</span><span class="visually-hidden">with an arrow</span> open the original site in a new tab.</p>` +
         mg.map(([k, t]) => `<h3 class="res-group" id="media-${k}">${esc(t)}</h3><ul class="rows">${media.filter((r) => r.group === k).map(mediaRow).join("")}</ul>`).join("") +
         (media.some((r) => !MEDIA_GROUPS.some(([k]) => k === r.group)) ? `<h3 class="res-group">More</h3><ul class="rows">${media.filter((r) => !MEDIA_GROUPS.some(([k]) => k === r.group)).map(mediaRow).join("")}</ul>` : "")) : "");
   };
@@ -515,11 +515,11 @@
   /* ---------- header ---------- */
 
   /* The main menu, in order. The last item goes to the Lab’s own website. */
-  const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["networks.html", "Networks", "networks"], ["cv.html", "CV", "cv"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
+  const NAV = [["biography.html", "Biography", "biography"], ["research.html", "Research", "research"], ["cv.html", "CV", "cv"], ["networks.html", "Networks", "networks"], ["resources.html", "Resources", "resources"], ["news.html", "News and events", "news"]];
   const navKey = { project: "research" }[page] || page;
   /* The name is set in one even weight (the U&AI Lab logo bolds its first word; this site does not). */
   const logoHtml = esc(S.name);
-  const labLink = S.labUrl ? `<a href="${esc(S.labUrl)}">U&amp;AI Lab<span aria-hidden="true"> ↗</span></a>` : "";
+  const labLink = S.labUrl ? `<a href="${esc(S.labUrl)}">U&amp;AI Lab<span aria-hidden="true"> ↗︎</span></a>` : "";
 
   /* The header is one bar: the search button and the name, with the menu tabs on a second line at the top of
      the page. After scrolling down, the name and search shrink to the size of the tabs and join them in one row.
