@@ -360,7 +360,7 @@
     const collab = groupMap.get("collaborations");
     const collabs = D.projects.filter((p) => p.group === "collaborations").sort(byStart);
     if (collabs.length) parts.push(["collaborations", (T.collaborations || {}).title || "Collaborations", sec("collaborations", "Collaborations",
-      `${collab && collab.description ? `<p class="res-note">${rich(collab.description)}</p>` : ""}<ul class="grid g4 project-grid">${collabs.map((p) => projectCard(p, true)).join("")}</ul>`)]);
+      `${collab && collab.description ? `<p class="res-note">${rich(collab.description)}</p>` : ""}<ul class="project-grid collab-grid">${collabs.map((p) => projectCard(p, true)).join("")}</ul>`)]);
     if (affs.length) parts.push(["affiliations", (T.affiliations || {}).title || "Affiliations", sec("affiliations", "Affiliations",
       `<ul class="aff-list">${affs.map((a) => `<li>${rich(a.role)}${a.place ? `<span class="appt-place">${list(a.links).length ? a.links.map((l) => extLink(l.url, emph(l.label), plain(l.label))).join(" and ") : to(a, rich(a.place), a.place)}</span>` : ""}</li>`).join("")}</ul>`)]);
     return head("Networks", D.networksIntro) +

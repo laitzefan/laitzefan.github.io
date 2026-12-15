@@ -623,3 +623,21 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
   .swipe-row .card .when { margin: 0; align-self: end; font-size: 0.8rem; }
   .swipe-row .card .t { margin: 0; align-self: start; font-size: 1rem; }
 }
+
+/* Networks page: Collaborations as a grid of small cards (about six across on a laptop). When two cards no
+   longer fit side by side, it becomes the same compact list as the Research rows: small square images,
+   three per column, scrolling sideways. */
+.collab-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.75rem 1.25rem; }
+.collab-grid .card .img { margin-bottom: 0.6rem; }
+.collab-grid .card .img .tag { font-size: 0.7rem; }
+.collab-grid .card .when { font-size: 0.8rem; }
+.collab-grid .card .t { font-size: 1rem; }
+@media (max-width: 25.5rem) {
+  .collab-grid { grid-template-columns: none; grid-auto-flow: column; grid-template-rows: repeat(3, auto); grid-auto-columns: 86%; gap: 0.9rem 1rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding-bottom: 0.9rem; scrollbar-width: thin; }
+  .collab-grid > .card { scroll-snap-align: start; min-width: 0; }
+  .collab-grid > .card > a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 0.8rem; align-items: center; }
+  .collab-grid .card .img { grid-row: 1 / span 2; aspect-ratio: 1; margin: 0; }
+  .collab-grid .card .img .tag { display: none; }
+  .collab-grid .card .when { margin: 0; align-self: end; }
+  .collab-grid .card .t { margin: 0; align-self: start; }
+}
