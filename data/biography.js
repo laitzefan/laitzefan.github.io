@@ -28,7 +28,7 @@ SITE.biography = {
   /* Appointments under the bio: title on the first line, place on a smaller second line. */
   appointments: [
     { title: "[Canada Research Chair](https://www.chairs-chaires.gc.ca/about_us-a_notre_sujet/index-eng.aspx) (SSHRC Tier 2)", place: "Technology and Social Change, University of Waterloo" },
-    { title: "Associate Professor", place: "Social, Political and Historical Research; Critical and Creative Humanities, University of Waterloo" },
+    { title: "Associate Professor", place: "[Social, Political and Historical Research](https://uwaterloo.ca/school-social-political-historical-research/); [Critical and Creative Humanities](https://uwaterloo.ca/school-critical-creative-humanities/), University of Waterloo" },
     { title: "Associate Professor II", place: "[Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger), University of Bergen" },
     { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
     { title: "Co-Director", place: "[TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/)" }
@@ -36,7 +36,7 @@ SITE.biography = {
 
   teaching: {
     statement: [
-      "Dr. Fan teaches undergraduate and graduate courses at the University of Waterloo, Canada, where she is cross-appointed in the School of Social, Political and Historical Research and the School of Critical and Creative Humanities. Her teaching draws on her research in science and technology studies, critical AI, and technological design, and it emphasizes interdisciplinary research and qualitative methods for students from across the Arts, Engineering, Computer Science, and other faculties. She has also taught at Lingnan University, Hong Kong, and the University of Mainz, Germany.",
+      "Dr. Fan teaches undergraduate and graduate courses at the University of Waterloo, Canada, where she is appointed to the Faculty of Arts. Her teaching draws on her research in science and technology studies, critical AI, and technological design, and it emphasizes interdisciplinary research and qualitative methods for students from across the Arts, Engineering, Computer Science, and other faculties. She has also taught at Lingnan University, Hong Kong, and the University of Mainz, Germany.",
       "Through the U&AI Lab and her funded research projects, Dr. Fan has trained more than 35 undergraduate and graduate research assistants and postdoctoral fellows. She maintains weekly Lab meetings, grant-writing workshops, co-authorship opportunities, and collaborative projects, preparing trainees in research skills that are transferable across sectors. Her former trainees now work as professors, postdoctoral fellows, and professionals in technology, policy, law, and communications, and she continues to mentor early career scholars.",
       "Dr. Fan develops cutting-edge teaching materials and guides, found on the [Resources page](resources.html#teaching)."
     ],
