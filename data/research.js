@@ -23,8 +23,7 @@ SITE.researchIntro = "";
 /* The sections of the Research page, in order. */
 SITE.researchGroups = [
   { id: "research-projects", title: "Research projects", description: "" },
-  { id: "books", title: "Books", description: "" },
-  { id: "journal-issues", title: "Journal issues", description: "" },
+  { id: "books", title: "Books and journal issues", description: "" },
   { id: "research-creation", title: "Research-creation", description: "A selection. The full list of research-creation works is in the [CV](cv.html#cv-research-creation-artistic-works)." },
   /* The two groups below appear on the Networks page, not the Research page. */
   { id: "leadership", title: "Leadership", page: "networks", description: "" },
@@ -504,12 +503,15 @@ SITE.projects = [
     keywords: ["Twine digital storytelling", "pedagogy", "research-creation"],
     summary: "This collection is about communities of practice that use the digital storytelling platform Twine to teach.",
     description: [
+      "*EnTwine* was published in November 2026 by Amherst College Press. It is open access and free to read online, with PDF, EPUB, and audiobook versions available to download.",
       "This collection is about communities of practice that use the digital storytelling platform Twine to teach. As a tool used by communities that include writers, artists, game designers, programmers, and more, Twine offers new ways to think about pedagogy as a dynamic practice, including through its subjects and communities.",
       "In this sense, this critical collection, *EnTwine*, is wound up in the dynamics of pedagogy. Across the entwined fields and epistemologies that are explored in this collection, the editors draw upon two primary frameworks: public pedagogy and critical pedagogy, especially for the ways in which they highlight the need for inclusive practices in the theorization and application of unique pedagogical modes.",
-      "More details to come."
+      "From the publisher:",
+      "*EnTwine: Critical and Creative Teaching with Twine* is the first full-length collection devoted to teaching with the popular digital story-telling platform Twine. Until now, few scholarly accounts have focused on how disparate communities use, share, and learn about Twine. Contributors to this volume demonstrate how Twine helps to forge communities of practice committed to learning and sharing together, inside and outside of classrooms. The book’s case studies range across humanities, STEM, industry, and activist contexts.",
+      "Authors from across the world share how they use Twine in teaching--whether creating Twines for students, holding workshops, or using Twine to build communities and preserve the voices of the people who use it. Readers will find practical examples in the Twine Objects featured at the end of each section as well as a wealth of open-access resources hosted in an online repository and connected to the book’s digital version. *EnTwine* invites readers, teachers, students, and makers of all kinds to learn, adapt, share, and teach with Twine."
     ],
     outputs: [],
-    links: [{ label: "Read the book (open access)", url: "https://www.fulcrum.org/concern/monographs/gh93h2880" }, { label: "Teaching resources", url: "https://entwine-collection.github.io/EnTwineCollectionResources/" }]
+    links: [{ label: "Read the book (free/open access)", url: "https://www.fulcrum.org/concern/monographs/gh93h2880" }, { label: "Teaching resources", url: "https://entwine-collection.github.io/EnTwineCollectionResources/" }]
   },
   {
     id: "memory-eternal",
@@ -654,7 +656,7 @@ SITE.projects = [
   },
   {
     id: "critical-making-critical-design",
-    group: "journal-issues",
+    group: "books",
     areas: ["publishing-pedagogy"],
     title: "“Critical Making, Critical Design”",
     years: "2021",
@@ -678,7 +680,7 @@ SITE.projects = [
   },
   {
     id: "decoding-canadian-digital-poetics",
-    group: "journal-issues",
+    group: "books",
     areas: ["storytelling"],
     title: "“Decoding Canadian Digital Poetics”",
     years: "2021",
@@ -698,7 +700,7 @@ SITE.projects = [
   },
   {
     id: "vibrant-materialities",
-    group: "journal-issues",
+    group: "books",
     title: "“Vibrant Materialities across Media, Literature, and Theory”",
     years: "2023",
     type: "Journal issue",
