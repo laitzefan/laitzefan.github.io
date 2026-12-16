@@ -680,7 +680,7 @@ SITE.projects = [
       "Fan (as PI) received a SSHRC Connection Grant (ranked first in the national competition) to provide training for the eight highly qualified personnel (HQP, or, research assistants) at Waterloo. Over all, she led a team of sixteen people. Along with Will Luers, she provided HQP with hands-on training about the workflows and practices of professional digital publishing. Independently, Fan provided all of the HQP training on website creation through HTML5 and CSS languages, foundational methods in curating digital art, digital project management and archival, and data-driven social media marketing and outreach."
     ],
     outputs: [],
-    links: [{ label: "*electronic book review* issue", url: "https://electronicbookreview.com/gatherings/critical-making-critical-design/" }, { label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }]
+    links: [{ label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }, { label: "*electronic book review* issue", url: "https://electronicbookreview.com/gatherings/critical-making-critical-design/" }]
   },
   {
     id: "decoding-canadian-digital-poetics",
