@@ -302,6 +302,7 @@
   /* A sideways-scrolling strip of photos, with the same arrow buttons as the project rows. */
   const photoRow = (id, title, photos) => `<div class="type-group photo-group" id="${esc(id)}"><div class="type-top"><h2 class="small type-head" id="${esc(id)}-h">${esc(title)}</h2><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll photos back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll photos forward</span></button></div></div><ul class="photo-strip" aria-labelledby="${esc(id)}-h">${photos.map((f) => `<li><button type="button" class="photo-open" data-credit="${esc(f.credit || "")}"><img src="${esc(f.src)}" alt="${esc(plain(f.alt || ""))}" loading="lazy"><span class="visually-hidden"> (enlarge)</span></button></li>`).join("")}</ul></div>`;
   const typeRow = (g, ps, id) => `<div class="type-group" id="${esc(id)}"><div class="type-top"><h3 class="type-head" id="${esc(id)}-h">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="${esc(id)}-h">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`;
+  /* Within a row: projects with a lower rowOrder come first (books, then journal issues, then the dissertation); then newest first. */
   const byStart = (a, b) => Number((String(b.years || "").match(/\d{4}/) || [0])[0]) - Number((String(a.years || "").match(/\d{4}/) || [0])[0]);
 
   pages.research = () => {
@@ -323,7 +324,7 @@
     if (D.projects.length) {
       /* Cards grouped by type (researchGroups), newest first within each group. */
       /* Groups with a "page" (Leadership, Collaborations) appear on the Networks page instead. */
-      const typed = groups.filter((g) => !g.page).map((g) => [g, D.projects.filter((p) => p.group === g.id).sort(byStart)]).filter(([, ps]) => ps.length);
+      const typed = groups.filter((g) => !g.page).map((g) => [g, D.projects.filter((p) => p.group === g.id).sort((a, b) => (Number(a.rowOrder) || 0) - (Number(b.rowOrder) || 0) || byStart(a, b))]).filter(([, ps]) => ps.length);
       const other = D.projects.filter((p) => !groupMap.has(p.group));
       if (other.length) typed.push([{ id: "more", title: "More projects" }, other]);
       parts.push(["projects", title("projects", "Projects"), sec("projects", "projects", "Projects",

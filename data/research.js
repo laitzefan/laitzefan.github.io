@@ -241,6 +241,7 @@ SITE.projects = [
   {
     id: "unseen-hands",
     group: "books",
+    rowOrder: 1,
     areas: ["labour"],
     title: "*Unseen Hands*",
     years: "2019–present",
@@ -490,6 +491,7 @@ SITE.projects = [
   {
     id: "entwine",
     group: "books",
+    rowOrder: 1,
     areas: ["publishing-pedagogy"],
     title: "*EnTwine: Critical and Creative Teaching with Twine*",
     years: "2021–2026",
@@ -634,6 +636,7 @@ SITE.projects = [
   {
     id: "post-digital",
     group: "books",
+    rowOrder: 1,
     areas: ["publishing-pedagogy"],
     title: "*Post-Digital: Dialogues and Debates from* electronic book review",
     years: "2020",
@@ -657,6 +660,7 @@ SITE.projects = [
   {
     id: "critical-making-critical-design",
     group: "books",
+    rowOrder: 2,
     areas: ["publishing-pedagogy"],
     title: "“Critical Making, Critical Design”",
     years: "2021",
@@ -681,6 +685,7 @@ SITE.projects = [
   {
     id: "decoding-canadian-digital-poetics",
     group: "books",
+    rowOrder: 2,
     areas: ["storytelling"],
     title: "“Decoding Canadian Digital Poetics”",
     years: "2021",
@@ -701,6 +706,7 @@ SITE.projects = [
   {
     id: "vibrant-materialities",
     group: "books",
+    rowOrder: 2,
     title: "“Vibrant Materialities across Media, Literature, and Theory”",
     years: "2023",
     type: "Journal issue",
@@ -743,6 +749,7 @@ SITE.projects = [
   {
     id: "the-intermedial",
     group: "books",
+    rowOrder: 3,
     areas: ["storytelling"],
     title: "*The Intermedial*",
     years: "2011–2016",
