@@ -444,7 +444,8 @@ SITE.projects = [
     summary: "An explorable virtual gallery of 100 co-created works about life in a pandemic, after Boccaccio’s *Decameron*.",
     description: [
       "*Decameron 2.0* is an interactive, explorable virtual gallery by the [Decameron Collective](project.html?id=decameron-collective). Inspired by Boccaccio’s *Decameron*, set in Florence during the Black Death, it gathers 100 co-created poetic thought experiments and an audio, video, and textual archive of life during the COVID-19 pandemic, centred on women’s experience.",
-      "Dr. Fan contributed as a writer, researcher, and UX and UI consultant, and co-created four of its works with members of the Collective. The gallery received an Honourable Mention for the Electronic Literature Organization’s 2023 Robert Coover Award for a Work of Electronic Literature, and has been exhibited in Italy, Japan, and Canada."
+      "Dr. Fan contributed as a writer, researcher, and UX and UI consultant, and co-created four of its works with members of the Collective. The gallery received an Honourable Mention for the Electronic Literature Organization’s 2023 Robert Coover Award for a Work of Electronic Literature, and has been exhibited in Italy, Japan, and Canada.",
+      "*Decameron 2.0* is formally archived in [The NEXT](https://the-next.org/works/2653/0/0/), the virtual museum, library, and preservation space for born-digital literature that the Electronic Literature Lab maintains for the Electronic Literature Organization, so the work will remain accessible as its software ages."
     ],
     outputs: [
       "Virtual art gallery: Armstrong, Jolene, Kelly Egan, Lai-Tze Fan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen. *Decameron 2.0*. Unity for WebGL. 2022–2023. *Role:* Writer, researcher, UX/UI consultant.",
@@ -457,7 +458,7 @@ SITE.projects = [
       "Interview: [“In Conversation with the Decameron 2.0.”](http://electronicbookreview.com/essay/decameron-2-0/) *electronic book review*. 12 September 2021.",
       "Grant: Co-Applicant, “Decameron 2.0: Feminist Collaborative Digital Storytelling in the New Age of the Plague.” Athabasca University Special Research Opportunities Fund. 2021. PI: Jolene Armstrong."
     ],
-    links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/decameron2-0" }]
+    links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/decameron2-0" }, { label: "Archived in The NEXT", url: "https://the-next.org/works/2653/0/0/" }]
   },
   {
     id: "dim-sum",
