@@ -322,7 +322,7 @@ SITE.projects = [
     ],
     outputs: [
       "Book in development: [*Unseen Hands: The Gendered Design of Technologies from Typewriters to A.I. Digital Assistants*](project.html?id=unseen-hands). Monograph.",
-      "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](http://www.digitalhumanities.org/dhq/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.",
+      "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.",
       "Keynote: “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” 2021 Meeting of the international Electronic Literature Organization. University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
       "Keynote: “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
       "Conference paper: “How ‘Dumb’ AI became Feminized: Methods in Uncovering the Gendered Design of Modern Technologies.” 2023 Colloque du CRIHN. Université de Montréal, Canada. 11 October 2023.",
@@ -474,7 +474,7 @@ SITE.projects = [
     summary: "Critical and reflexive approaches to digital tools in literary and cultural research, and creative, hands-on methods for teaching with them.",
     description: [
       "This project brings together Dr. Fan’s work on critical and creative digital humanities: how digital tools can support humanistic and reflexive inquiry, and how students and researchers can learn to make with them critically.",
-      "In “The Value of Narratives in a Reflexive Digital Humanities” (2015–2018), Dr. Fan proposed a computational method for literary engagement and text analysis, in relation to emergent practices such as macro reading and [non-consumptive reading](http://www.samplereality.com/2013/05/22/the-poetics-of-non-consumptive-reading/). The research addresses tensions in representing elements of literary fiction, including figurative meaning and intermedial narration, through digital tools such as NoSQL databases and data visualization. Its early stages received the Alliance of Digital Humanities Organizations’ 2015 [Lisa Lena Opas-Hänninen Young Scholar Prize](https://ach.org/blog/2015/06/03/lisa-lena-opas-hanninen-young-scholar-prize/).",
+      "In “The Value of Narratives in a Reflexive Digital Humanities” (2015–2018), Dr. Fan proposed a computational method for literary engagement and text analysis, in relation to emergent practices such as macro reading and [non-consumptive reading](http://www.samplereality.com/2013/05/22/the-poetics-of-non-consumptive-reading/). The research addresses tensions in representing elements of literary fiction, including figurative meaning and intermedial narration, through digital tools such as NoSQL databases and data visualization. Its early stages received the Alliance of Digital Humanities Organizations’ 2015 [Lisa Lena Opas-Hänninen Young Scholar Prize](https://ach.org/news/2015/06/lisa-lena-opas-hanninen-young-scholar-prize/).",
       "In “Digital Making & Practice” (2018), funded by an Outcomes-Based Education grant at Lingnan University, Hong Kong, Dr. Fan redesigned her undergraduate course “Digital Cultural Studies” around training in digital tools for humanities and cultural studies research. Student projects led to online resources and workshops on digital making and practice for other professors and departments.",
       "Related projects include Dr. Fan’s PhD dissertation on intermediality, [*The Intermedial*](project.html?id=the-intermedial), and the special issue [“Decoding Canadian Digital Poetics”](project.html?id=decoding-canadian-digital-poetics)."
     ],
@@ -669,12 +669,12 @@ SITE.projects = [
     keywords: ["critical making", "critical design", "electronic literature", "research-creation", "open-access digital publishing", "collaborative editing"],
     summary: "Lai-Tze Fan is the lead Editor of the special double issue “Critical Making, Critical Design,” which you can access through the journals the digital review and electronic book review.",
     description: [
-      "Lai-Tze Fan is the lead Editor of the special double issue “Critical Making, Critical Design,” which you can access through the journals [the digital review](https://thedigitalreview.com/issue01/index.html) and [electronic book review](https://electronicbookreview.com/gathering/critical-making-critical-design/). This issue received the international Electronic Literature Organization’s 2022 [N. Katherine Hayles Award for Criticism](https://eliterature.org/elo-award-winners/).",
+      "Lai-Tze Fan is the lead Editor of the special double issue “Critical Making, Critical Design,” which you can access through the journals [the digital review](https://thedigitalreview.com/issue01/index.html) and [electronic book review](https://electronicbookreview.com/gatherings/critical-making-critical-design/). This issue received the international Electronic Literature Organization’s 2022 [N. Katherine Hayles Award for Criticism](https://eliterature.org/elo-award-winners/).",
       "This issue on fills a global gap on using online platforms to represent theory in practice. Fan recognized that artists and research-creation scholars often have their work disseminated without the opportunity to discuss the workflows, inspirations, and reflections—except through separate forms of static, print-based scholarly publishing that risk isolating a work from its creative contexts and impacts. In response, she curated and edited the issue on the topic of research-creation production processes, so that artist-researchers could exhibit and write about their works in *tdr*, scholars could write about artist-researcher methodologies in *ebr*, and scholars and artist-researchers could explore digital outreach on production practices in both issues. These innovative contributions offered an online platform to represent and expand current approaches to theory in practice, establishing Canadian-led research-creation as an effective, recognized methodology on an international scale.",
       "Fan (as PI) received a SSHRC Connection Grant (ranked first in the national competition) to provide training for the eight highly qualified personnel (HQP, or, research assistants) at Waterloo. Over all, she led a team of sixteen people. Along with Will Luers, she provided HQP with hands-on training about the workflows and practices of professional digital publishing. Independently, Fan provided all of the HQP training on website creation through HTML5 and CSS languages, foundational methods in curating digital art, digital project management and archival, and data-driven social media marketing and outreach."
     ],
     outputs: [],
-    links: [{ label: "*electronic book review* issue", url: "https://electronicbookreview.com/gathering/critical-making-critical-design/" }, { label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }]
+    links: [{ label: "*electronic book review* issue", url: "https://electronicbookreview.com/gatherings/critical-making-critical-design/" }, { label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }]
   },
   {
     id: "decoding-canadian-digital-poetics",
@@ -689,12 +689,12 @@ SITE.projects = [
     keywords: ["Canadian digital poetics", "electronic literature", "open-access digital publishing"],
     summary: "In February 2021, Dani Spinosa and Lai-Tze Fan co-edited a special journal issue of *electronic book review* on “Encoding Canadian Digital Poetics” to highlight the special contributions that Canadian literary cultures and figures have made to the field of e-literature.",
     description: [
-      "In February 2021, Dani Spinosa and Lai-Tze Fan co-edited a special journal issue of *electronic book review* on [“Encoding Canadian Digital Poetics”](https://electronicbookreview.com/gathering/decoding-canadian-digital-poetics-gathering/) to highlight the special contributions that Canadian literary cultures and figures have made to the field of e-literature.",
+      "In February 2021, Dani Spinosa and Lai-Tze Fan co-edited a special journal issue of *electronic book review* on [“Encoding Canadian Digital Poetics”](https://electronicbookreview.com/gatherings/decoding-canadian-digital-poetics-gathering/) to highlight the special contributions that Canadian literary cultures and figures have made to the field of e-literature.",
       "Included in this issue are articles by key poets, writers, and artists whose works are inspired by or grounded in digital platforms and cultures. For example, there are articles about Canadian writers Jordan Abel (2017 Griffin Poetry Prize winner), J.R. Carpenter (long listed for the 2021 CBC Poetry Prize), and Darren Wershler (former Senior Editor of Coach House Books; Concordia University Research Chair).",
       "For the issue, Fan also secured interviews with two CRCs who are significant in both Canadian literary studies and the digital arts: Caitlin Fisher [YorkU, former CRC (Tier II) of Digital Culture, who Fan interviewed herself] and Bertrand Gervais [UQAM, CRC (niveau 2) sur les arts et les littératures numériques]. Spinosa and Fan’s objective in assembling this special issue was to represent contemporary Canadian initiatives in digital poetics, as well as Canadian literature and Canadian research’s role in digital poetics worldwide."
     ],
     outputs: [],
-    links: [{ label: "Read the issue", url: "https://electronicbookreview.com/gathering/decoding-canadian-digital-poetics-gathering/" }]
+    links: [{ label: "Read the issue", url: "https://electronicbookreview.com/gatherings/decoding-canadian-digital-poetics-gathering/" }]
   },
   {
     id: "vibrant-materialities",
@@ -824,7 +824,7 @@ SITE.projects = [
     ],
     outputs: [
       "VR application: Fan, Lai-Tze, Lulu Liu, and Leslie Xin. *Find Yourself.* Funded by a University of Waterloo Institute of Quantum Computing “Quantum Quest Seed Grant.” Unity. July 2022. Fan’s role: PI, lead researcher, consulting UX designer.",
-      "Project coverage: Wynn, Gabriella. [“Diverse quantum research aims to improve the accessibility and understanding of complex quantum concepts.”](https://tqt.uwaterloo.ca/research-details/diverse-quantum-research-aims-to-improve-the-accessibility-and-understanding-of-complex-quantum-concepts/) Transformative Quantum Technologies, University of Waterloo."
+      "Project coverage: Wynn, Gabriella. [“Diverse quantum research aims to improve the accessibility and understanding of complex quantum concepts.”](https://uwaterloo.ca/transformative-quantum-technologies/blog/diverse-quantum-research-aims-improve-accessibility-and) Transformative Quantum Technologies, University of Waterloo."
     ],
     links: []
   },
@@ -841,7 +841,7 @@ SITE.projects = [
     keywords: ["women’s craft labour", "research-creation", "generative writing", "feminist technoscience"],
     summary: "Masked Making tries to faithfully represent and thus uncover the faces, hands, and labor of mask making during COVID-19.",
     description: [
-      "[Masked Making](https://www.asdesigned.com/maskedmaking/) tries to faithfully represent and thus uncover the faces, hands, and labor of mask making during COVID-19. This work invites the viewer to contemplate not only the mask itself, but also the erasure of primarily women, whose collective labor has been ignored, mocked, and diminished even as the US faces a horrifying setback in gender labor equity.",
+      "[Masked Making](https://collection.eliterature.org/4/masked-making) tries to faithfully represent and thus uncover the faces, hands, and labor of mask making during COVID-19. This work invites the viewer to contemplate not only the mask itself, but also the erasure of primarily women, whose collective labor has been ignored, mocked, and diminished even as the US faces a horrifying setback in gender labor equity.",
       "By using a format in which content is constantly being generated, *Masked Making* centers both the crafted object and its crafter as ephemeral and disposable. In doing so, the work seeks to capture the marginalization of craft at a time when such domestic labor (and indeed, the confinement to the domestic) is literally life-saving."
     ],
     outputs: [
@@ -849,7 +849,7 @@ SITE.projects = [
       "Digital installation: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. [Masked Making: Uncovering Women’s Craft Labor during COVID-19.](https://eliterature.org/elo2021/covid/) COVID E-Lit: Digital Art from the Pandemic. University of Aarhus, Denmark and University of Bergen, Norway. April – May 2021.",
       "Related journal article: Fan, Lai-Tze. “Research-Creation for the Community: Pedagogy, Feminist Maker Cultures, and the Critical Work of Making Face Masks in the Time of COVID-19.” *English Studies in Canada* vol. 44, no. 4, 2021 (listed as 2018 due to backlog), pp. 39-46. Solicited."
     ],
-    links: [{ label: "View *Masked Making*", url: "https://www.asdesigned.com/maskedmaking/" }]
+    links: [{ label: "View *Masked Making*", url: "https://collection.eliterature.org/4/masked-making" }]
   },
   {
     id: "e-waste-peep-show",

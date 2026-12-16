@@ -130,25 +130,25 @@ Total funding as Principal Investigator: $1,571,734 CAD
 
 - [5] “The Ethos of the Unknown: Celebrating Alan Liu,” edited by Lai-Tze Fan. *electronic book review*. Forthcoming Summer 2027.
 - [4] “Vibrant Materialities across Media, Literature, and Theory,” edited by Monique Tschofen and Lai-Tze Fan. *Imaginations: Journal of Cross-Cultural Image Studies.* September 2023. https://imaginationsjournal.ca/index.php/imaginations/issue/view/1954
-- [3] “Critical Making, Critical Design,” edited by Lai-Tze Fan. *electronic book review* (scholarly contributions of double issue). 12 September 2021. Funded by the Canadian federal SSHRC Connection Grant. https://electronicbookreview.com/gathering/critical-making-critical-design
+- [3] “Critical Making, Critical Design,” edited by Lai-Tze Fan. *electronic book review* (scholarly contributions of double issue). 12 September 2021. Funded by the Canadian federal SSHRC Connection Grant. https://electronicbookreview.com/gatherings/critical-making-critical-design/
   *Winner of the ELO’s 2022 N. Katherine Hayles Award for Criticism of Electronic Literature.*
 - [2] “Critical Making, Critical Design,” edited by Lai-Tze Fan. *the digital review* (creative contributions of double issue). 12 September 2021. Funded by the Canadian federal SSHRC Connection Grant. https://thedigitalreview.com/issue01/index.html
   *Winner of the ELO’s 2022 N. Katherine Hayles Award for Criticism of Electronic Literature.*
-- [1] “Decoding Canadian Digital Poetics,” edited by Dani Spinosa and Lai-Tze Fan. *electronic book review*. 7 February 2021. http://electronicbookreview.com/gathering/decoding-canadian-digital-poetics-gathering
+- [1] “Decoding Canadian Digital Poetics,” edited by Dani Spinosa and Lai-Tze Fan. *electronic book review*. 7 February 2021. https://electronicbookreview.com/gatherings/decoding-canadian-digital-poetics-gathering/
 
 ### Refereed Journal Articles
 
 - [12] Mehlenbacher, Ashley Rose, Brad Mehlenbacher, Paula Nuñez de Villavicencio, Lai-Tze Fan, Justin Steinburg, Kari D. Weaver, Kieran O’Doherty, Makhan Virdi, Samantha B. Meyer, Mary Wells, and Donna Strickland. “Trust in Science: The Wicked Problem of Trust in Science and the Role of Rhetorical Problem Setting.” *POROI (Project on the Rhetoric of Inquiry)*. Accepted 15 June 2026.
 - [11] Tschofen, Monique, Siobhan O’Flynn, Jolene Armstrong, Lai-Tze Fan, Caitlin Fisher, Izabella Pruska-Oldenhof, Angela Joosse, Kari Maaren, and Kelly Egan. “A Research-co-Creation of Care: Feminist Speculation, Collaboration, and Curation in the *Decameron 2.0* Virtual Gallery.” *University of Toronto Quarterly* vol. 93, no. 4, 2025, pp. 612-52. Special issue: “Representing a (Post)Pandemic World (1722 – 2022).” https://utppublishing.com/doi/10.3138/utq.93.04.06
 - [10] Lai-Tze Fan, Sunnyside Middle School students (2024 cohort), Graham Baechler, and Tatum Weicker. “*Dreaming Ourselves Forward*: The Sunnyside Wisdom Project.” *the digital review*, vol. 4. Special issue: “Augmenting Creativity.” 9 June 2024. https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html
-- [9] Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Special issue: “Critical Code Studies.” http://www.digitalhumanities.org/dhq/vol/17/2/000700/000700.html
+- [9] Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Special issue: “Critical Code Studies.” https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html
 *Second runner up (Third Place) in the international 2023 Digital Humanities Awards for “Best DH Short Publication.”* http://dhawards.org/dhawards2023/results/
   *Covered in:*
   - Julien, Reanna. “University of Waterloo research finds Amazon’s Alexa reinforces gender stereotypes. Here’s how.” *The Toronto Star.* 11 December 2023. https://www.thestar.com/news/gta/university-of-waterloo-research-finds-amazons-alexa-reinforces-gender-stereotypes-heres-how/article_9aedf3c6-951e-11ee-ad75-43dd81a1d7a3.html
   - Media Relations. “Is Alexa sexist? In short, yes.” Waterloo News, University of Waterloo. 7 December 2023. https://uwaterloo.ca/news/media/alexa-sexist-short-yes
 - [8] Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. “How to Design Games that Promote Racial Equity.” *electronic book review*. Special issue: “Critical Making, Critical Design.” 12 September 2021. https://electronicbookreview.com/essay/games-racial-equity/
   *Covered in:*
-  - Orna, Tashfin Salam. “UW Launches Racial Equity Board Games Showcase.” *Imprint*, University of Waterloo. 11 November 2020. https://uwimprint.ca/article/uw-launches-racial-equity-board-games-showcase/
+  - Orna, Tashfin Salam. “UW Launches Racial Equity Board Games Showcase.” *Imprint*, University of Waterloo. 11 November 2020. https://archive.uwimprint.ca/article/uw-launches-racial-equity-board-games-showcase/
 - [7] Didur, Jill and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79-107. Special issue: “Geospatial Memory.”
 - [6] Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1-29.
 - [5] Fan, Lai-Tze. “Material Matters in Digital Representation: *Tree of Codes* as a Literature of Disembodiment.” *Mosaic: An Interdisciplinary Critical Journal* vol. 51, no. 1, 2018, pp. 37-53.
@@ -194,9 +194,9 @@ Total funding as Principal Investigator: $1,571,734 CAD
 
 ### Scholarly and Professional Resources
 
-- [3] Anderson, Rebecca and Lai-Tze Fan. “How to Succeed at Teaching Online and Virtual Education.” *Hook & Eye,* 26 Oct 2020. https://hookandeye.ca/2020/10/26/online-teaching/ Solicited.
+- [3] Anderson, Rebecca and Lai-Tze Fan. “How to Succeed at Teaching Online and Virtual Education.” *Hook & Eye,* 26 Oct 2020. https://web.archive.org/web/20240116195000/https://hookandeye.ca/2020/10/26/online-teaching/ Solicited.
 - [2] Fan, Lai-Tze. “A Selective Annotated Bibliography for Further Reading.” *Post-Digital: Dialogues and Debates from* electronic book review, edited by Joseph Tabbi et al., Bloomsbury Academic, 2020, pp. 429-434. Solicited.
-- [1] Fan, Lai-Tze. “How to Write an Academic Cover Letter.” *Hook & Eye,* 5 Oct 2017. https://hookandeye.ca/2018/10/05/how-to-write-an-academic-cover-letter/ Solicited. Re-posted 8 Oct 2018.
+- [1] Fan, Lai-Tze. “How to Write an Academic Cover Letter.” *Hook & Eye,* 5 Oct 2017. https://web.archive.org/web/20240116195036/https://hookandeye.ca/2018/10/05/how-to-write-an-academic-cover-letter/ Solicited. Re-posted 8 Oct 2018.
 
 ### Interviews
 
@@ -258,7 +258,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
   - 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. July 2023.
 - [18] VR application: Fan, Lai-Tze, Lulu Liu, and Leslie Xin. *Find Yourself.* Funded by a University of Waterloo Institute of Quantum Computing “Quantum Seed Grant.” Unity. July 2022. *Role:* PI, lead researcher, consulting UX designer.
   *Covered in:*
-  - Wynn, Gabriella. “Diverse Quantum Research Aims to Improve the Accessibility and Understanding of Complex Quantum Concepts.” Transformative Quantum Technologies, University of Waterloo. June 2023. https://tqt.uwaterloo.ca/research-details/diverse-quantum-research-aims-to-improve-the-accessibility-and-understanding-of-complex-quantum-concepts/
+  - Wynn, Gabriella. “Diverse Quantum Research Aims to Improve the Accessibility and Understanding of Complex Quantum Concepts.” Transformative Quantum Technologies, University of Waterloo. June 2023. https://uwaterloo.ca/transformative-quantum-technologies/blog/diverse-quantum-research-aims-improve-accessibility-and
 - [17] Digital installation: Fan, Lai-Tze and Caitlin Fisher. “Pi.” Film. 2 min, colour, sound. *Decameron 2.0.* 2022.
 - [16] Digital installation: Fan, Lai-Tze and Caitlin Fisher. “Theodore Edinburgh.” Film. 3 min, colour, sound. *Decameron 2.0.* 2022.
 - [15] Digital installation: Fan, Lai-Tze and Jolene Armstrong. “Hospital Bag.” Animation. 3 min, colour, sound. *Decameron 2.0.* 2022.
@@ -269,7 +269,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
   - 16th International Conference on Interactive Digital Storytelling (ICIDS) 2023. Kobe, Japan. 11 – 15 November 2023.
   - 2022 Meeting of the Electronic Literature Organization. Como, Italy. May 2022. https://www.elo2022.com/portfolio/tschofen-mareen-joosse-armstrong
 - [12] iPhone app: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Swift for Apple Applications. Funded by a SSHRC Insight Grant. August 2016 – October 2021. https://jilldidur.ca/home/projects/global-urban-wilds/ *Role:* Researcher and concept/narrative developer; UX and UI consultant
-- [11] Digital art installation: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. *Masked Making: Uncovering Women’s Craft Labor during COVID-19.* COVID E-Lit: Digital Art from the Pandemic. University of Aarhus, Denmark and University of Bergen, Norway. April – May 2021. Work: https://www.asdesigned.com/maskedmaking/; Exhibition: https://eliterature.org/elo2021/covid/
+- [11] Digital art installation: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. *Masked Making: Uncovering Women’s Craft Labor during COVID-19.* COVID E-Lit: Digital Art from the Pandemic. University of Aarhus, Denmark and University of Bergen, Norway. April – May 2021. Work: https://collection.eliterature.org/4/masked-making; Exhibition: https://eliterature.org/elo2021/covid/
 - [10] Generative poetry: Fan, Lai-Tze and Nick Montfort. “Dial.” April 2020. https://nickm.com/fan_montfort/dial/
   *Covered in:*
   - Wright, David Thomas Henry. “Beauty in Code – 5 Ways Digital Poetry Combines Human and Computer Languages.” *The Conversation*, 16 June 2020. https://theconversation.com/beauty-in-code-5-ways-digital-poetry-combines-human-and-computer-languages-140344
@@ -309,8 +309,8 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
 - [7] Podcast interview: “Navigating Artificial Intelligence in the Classroom.” Podagogies, Toronto Metropolitan University, 5 June 2023. https://soundcloud.com/user-305224768-967971769/navigating-artificial-intelligence-in-the-classroom
 - [6] Podcast interview: “How worried should we be about ChatGPT?” Big Thinking podcast, Canadian Federation for the Social Sciences and Humanities, 19 April 2023. https://www.federationhss.ca/en/how-worried-should-we-be-about-chatgpt
 - [5] Newsletter interview: Ahmed, Romaisa. “Professor Spotlight: Lai-Tze Fan.” *Arts Computing Office Newsletter*, University of Waterloo, Winter 2022. https://uwaterloo.ca/arts-computing-newsletter/winter-2022/feature/professor-spotlight-lai-tze-fan
-- [4] Knowledge resource: Anderson, Rebecca and Lai-Tze Fan. “How to Succeed at Teaching Online and Virtual Education.” *Hook & Eye,* 26 October 2020. https://hookandeye.ca/2020/10/26/online-teaching/ Solicited.
-- [3] Knowledge resource: Fan, Lai-Tze. “How to Write an Academic Cover Letter.” *Hook & Eye,* 5 October 2017. https://hookandeye.ca/2018/10/05/how-to-write-an-academic-cover-letter/ Solicited. Re-posted 8 Oct 2018.
+- [4] Knowledge resource: Anderson, Rebecca and Lai-Tze Fan. “How to Succeed at Teaching Online and Virtual Education.” *Hook & Eye,* 26 October 2020. https://web.archive.org/web/20240116195000/https://hookandeye.ca/2020/10/26/online-teaching/ Solicited.
+- [3] Knowledge resource: Fan, Lai-Tze. “How to Write an Academic Cover Letter.” *Hook & Eye,* 5 October 2017. https://web.archive.org/web/20240116195036/https://hookandeye.ca/2018/10/05/how-to-write-an-academic-cover-letter/ Solicited. Re-posted 8 Oct 2018.
 - [2] Newsletter interview: Concordia University. “Global Urban Wilds: Layered Explorations of Digital and Green Space.” *Pause Button*, August 2017.
 - [1] Newletter interview: Milieux Institute for Arts, Culture, and Technology. “The Future of Literature and Other Questions Lai-Tze Fan Asks Herself.” *Concordia University*, March 2017. https://milieux.concordia.ca/milieux-member-spotlight-the-future-of-literature-and-other-questions-lai-tze-fan-asks-herself/
 
