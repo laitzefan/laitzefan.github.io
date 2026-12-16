@@ -111,18 +111,18 @@ SITE.researchEngagement = {
     { src: "assets/img/projects/impact/03.jpg", alt: "Science Meets Parliament, Ottawa" },
     { src: "assets/img/projects/impact/04.jpg", alt: "Panel, Canadian Youth STEM Conference" },
     { src: "assets/img/projects/impact/05.jpg", alt: "Panel, Science Communication Collider" },
-    { src: "assets/img/projects/impact/06.jpg", alt: "Dr. Fan with colleagues" },
-    { src: "assets/img/projects/impact/07.jpg", alt: "Panel, gender and technology, Kitchener-Waterloo" },
-    { src: "assets/img/projects/impact/08.jpg", alt: "Podcast featuring Dr. Fan" },
-    { src: "assets/img/projects/impact/09.jpg", alt: "Podcast featuring Dr. Fan" },
-    { src: "assets/img/projects/impact/10.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
-    { src: "assets/img/projects/impact/11.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
-    { src: "assets/img/projects/impact/12.jpg", alt: "Poster for a talk by Dr. Fan, 2024" },
-    { src: "assets/img/projects/impact/13.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
-    { src: "assets/img/projects/impact/14.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
-    { src: "assets/img/projects/impact/15.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
-    { src: "assets/img/projects/impact/16.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
-    { src: "assets/img/projects/impact/17.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
+    { src: "assets/img/projects/impact/06.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
+    { src: "assets/img/projects/impact/07.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
+    { src: "assets/img/projects/impact/08.jpg", alt: "Panel, gender and technology, Kitchener-Waterloo" },
+    { src: "assets/img/projects/impact/09.jpg", alt: "Dr. Fan with colleagues" },
+    { src: "assets/img/projects/impact/10.jpg", alt: "Podcast featuring Dr. Fan" },
+    { src: "assets/img/projects/impact/11.jpg", alt: "Podcast featuring Dr. Fan" },
+    { src: "assets/img/projects/impact/12.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
+    { src: "assets/img/projects/impact/13.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
+    { src: "assets/img/projects/impact/14.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
+    { src: "assets/img/projects/impact/15.jpg", alt: "Poster for a talk by Dr. Fan, 2024" },
+    { src: "assets/img/projects/impact/16.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
+    { src: "assets/img/projects/impact/17.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
     { src: "assets/img/projects/impact/18.jpg", alt: "Dr. Fan speaking, IEEE ETHICS conference" }
   ],
   figures: [
@@ -223,10 +223,9 @@ SITE.projects = [
     gallery: [
       { src: "assets/img/projects/responsible-frt/01.jpg", alt: "Research poster at the IEEE ETHICS conference, 2025" },
       { src: "assets/img/projects/responsible-frt/02.jpg", alt: "U&AI Lab members at a conference" },
-      { src: "assets/img/projects/responsible-frt/03.jpg", alt: "U&AI Lab members at a conference" },
-      { src: "assets/img/projects/responsible-frt/04.jpg", alt: "op-ed with Mary Wells" },
-      { src: "assets/img/projects/responsible-frt/06.jpg", alt: "Collage of research literature on facial recognition", credit: "Book covers, from their publishers" },
-      { src: "assets/img/projects/responsible-frt/07.jpg", alt: "Dr. Fan speaking, Brock University" }
+      { src: "assets/img/projects/responsible-frt/03.jpg", alt: "Dr. Fan speaking, Brock University" },
+      { src: "assets/img/projects/responsible-frt/04.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/responsible-frt/05.jpg", alt: "op-ed with Mary Wells" }
     ],
     summary: "Research on racial bias in facial recognition technology, combining technical auditing with critical discourse analysis.",
     description: [
@@ -250,15 +249,14 @@ SITE.projects = [
     image: "assets/img/projects/unseen-hands/main.jpg",
     imageAlt: "Historical photo of a woman typing on a typewriter",
     gallery: [
-      { src: "assets/img/projects/unseen-hands/00.jpg", alt: "Dr. Fan speaking, Electronic Literature Organization keynote, 2021" },
-      { src: "assets/img/projects/unseen-hands/01.jpg", alt: "Diagram of tasks people ask Alexa to do", credit: "Amazon Echo launch image, Amazon, 2014" },
+      { src: "assets/img/projects/unseen-hands/01.jpg", alt: "Dr. Fan speaking, Electronic Literature Organization keynote, 2021" },
+      { src: "assets/img/projects/unseen-hands/02.jpg", alt: "U&AI Lab members at a conference" },
       { src: "assets/img/projects/unseen-hands/03.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
       { src: "assets/img/projects/unseen-hands/04.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
       { src: "assets/img/projects/unseen-hands/05.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
-      { src: "assets/img/projects/unseen-hands/08.jpg", alt: "Historical photo of programmers at the ENIAC computer", credit: "Programmers at ENIAC, US Army photo, c. 1946, public domain" },
-      { src: "assets/img/projects/unseen-hands/10.jpg", alt: "U&AI Lab members at a conference" },
-      { src: "assets/img/projects/unseen-hands/12.jpg", alt: "Historical photo of switchboard operators", credit: "Telephone switchboard operators, historical photograph" },
-      { src: "assets/img/projects/unseen-hands/13.jpg", alt: "Historical photo of a woman at a word processor", credit: "Woman at a word processor" }
+      { src: "assets/img/projects/unseen-hands/06.jpg", alt: "Historical photo of a woman at a word processor", credit: "Woman at a word processor" },
+      { src: "assets/img/projects/unseen-hands/07.jpg", alt: "Historical photo of programmers at the ENIAC computer", credit: "Programmers at ENIAC, US Army photo, c. 1946, public domain" },
+      { src: "assets/img/projects/unseen-hands/08.jpg", alt: "Historical photo of switchboard operators", credit: "Telephone switchboard operators, historical photograph" }
     ],
     keywords: ["gendered design", "reverse engineering", "history of typewriters, computers, AI", "feminist technoscience", "science and technology studies"],
     summary: "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
@@ -286,10 +284,9 @@ SITE.projects = [
     imageAlt: "Poster for a talk by Dr. Fan, 2026",
     gallery: [
       { src: "assets/img/projects/ai-writing-creativity/01.jpg", alt: "Artwork" },
-      { src: "assets/img/projects/ai-writing-creativity/02.jpg", alt: "Artwork" },
-      { src: "assets/img/projects/ai-writing-creativity/03.jpg", alt: "Dr. Fan speaking, Center for Digital Narrative, University of Bergen" },
-      { src: "assets/img/projects/ai-writing-creativity/04.jpg", alt: "Dr. Fan speaking, Toulouse" },
-      { src: "assets/img/projects/ai-writing-creativity/05.jpg", alt: "Dr. Fan speaking, University of Toronto Scarborough" }
+      { src: "assets/img/projects/ai-writing-creativity/02.jpg", alt: "Dr. Fan speaking, Center for Digital Narrative, University of Bergen" },
+      { src: "assets/img/projects/ai-writing-creativity/03.jpg", alt: "Dr. Fan speaking, Toulouse" },
+      { src: "assets/img/projects/ai-writing-creativity/04.jpg", alt: "Dr. Fan speaking, University of Toronto Scarborough" }
     ],
     summary: "What generative AI means for authorship, creative writing, and the value of artistic process.",
     description: [
@@ -310,16 +307,11 @@ SITE.projects = [
     image: "assets/img/projects/gendered-design/main.jpg",
     imageAlt: "Typewriter from Dr. Fan’s research archive",
     gallery: [
-      { src: "assets/img/projects/gendered-design/01.jpg", alt: "Chart of tasks people ask voice assistants to do", credit: "Chart: “Uses of Voice Assistants and Frequency of Use,” Voicebot.ai, *Smart Speaker Use Case Survey*, 2018" },
-      { src: "assets/img/projects/gendered-design/02.jpg", alt: "Alexa app screen: “Make me a sandwich”", credit: "Screenshot, Amazon Alexa app" },
-      { src: "assets/img/projects/gendered-design/03.jpg", alt: "Diagram of tasks people ask Alexa to do", credit: "Amazon Echo launch image, Amazon, 2014" },
-      { src: "assets/img/projects/gendered-design/04.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
-      { src: "assets/img/projects/gendered-design/05.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
-      { src: "assets/img/projects/gendered-design/06.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
-      { src: "assets/img/projects/gendered-design/07.jpg", alt: "Still from *Lauren*", credit: "*LAUREN*, Lauren Lee McCarthy, 2017" },
-      { src: "assets/img/projects/gendered-design/08.jpg", alt: "Diagram of Turing’s imitation game" },
-      { src: "assets/img/projects/gendered-design/09.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
-      { src: "assets/img/projects/gendered-design/10.jpg", alt: "Still from *The Listeners*", credit: "*The Listeners*, John Cayley, 2015" }
+      { src: "assets/img/projects/gendered-design/01.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/02.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/03.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/04.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
+      { src: "assets/img/projects/gendered-design/05.jpg", alt: "Diagram of Turing’s imitation game" }
     ],
     keywords: ["gendered design", "reverse engineering", "AI voice assistants", "typewriters", "feminist technoscience"],
     summary: "How technologies associated with women’s labour, from the typewriter to AI voice assistants, are gendered by design.",
@@ -472,10 +464,10 @@ SITE.projects = [
     imageAlt: "Electronic Literature Organization gathering",
     gallery: [
       { src: "assets/img/projects/critical-creative-dh/01.jpg", alt: "Artwork" },
+      { src: "assets/img/projects/critical-creative-dh/02.jpg", alt: "Electronic Literature Organization gathering" },
       { src: "assets/img/projects/critical-creative-dh/03.jpg", alt: "Electronic Literature Organization gathering" },
       { src: "assets/img/projects/critical-creative-dh/04.jpg", alt: "Electronic Literature Organization gathering" },
-      { src: "assets/img/projects/critical-creative-dh/05.jpg", alt: "Electronic Literature Organization gathering" },
-      { src: "assets/img/projects/critical-creative-dh/06.jpg", alt: "Electronic Literature Organization gathering" }
+      { src: "assets/img/projects/critical-creative-dh/05.jpg", alt: "Electronic Literature Organization gathering" }
     ],
     keywords: ["critical digital humanities", "alternative database models", "narrativity", "digital pedagogy", "critical making"],
     summary: "Critical and reflexive approaches to digital tools in literary and cultural research, and creative, hands-on methods for teaching with them.",
@@ -790,9 +782,9 @@ SITE.projects = [
     image: "assets/img/decameron-collective.jpg",
     imageAlt: "",
     gallery: [
-      { src: "assets/img/projects/decameron-collective/01.jpg", alt: "Dr. Fan with colleagues" },
-      { src: "assets/img/projects/decameron-collective/02.jpg", alt: "*Decameron 2.0*" },
-      { src: "assets/img/projects/decameron-collective/03.jpg", alt: "the Decameron Collective" }
+      { src: "assets/img/projects/decameron-collective/01.jpg", alt: "the Decameron Collective" },
+      { src: "assets/img/projects/decameron-collective/02.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/decameron-collective/03.jpg", alt: "*Decameron 2.0*" }
     ],
     keywords: ["feminist collaborative research and praxis", "research-creation", "interactive and virtual media"],
     summary: "Lai-Tze Fan is an active member of the Decameron Collective, a group of nine Canadian female scholars and artists (including media artist Caitlin Fisher, media and art scholars Monique Tschofen, Jolene Armstrong, Siobhan O’Flynn, and Angela Joosse, musician Kari Maaren, filmmakers Izabella Pruska-Oldenhof and Kelly Egan) who produce interactive creative works in response to the COVID-19 pandemic.",
