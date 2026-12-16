@@ -22,7 +22,7 @@
 window.SITE = window.SITE || {};
 
 SITE.cv = {
-  updated: "2026-12-14",
+  updated: "2026-12-16",
   lede: "",
   text: `
 ## Professional Appointments
@@ -268,7 +268,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
   *Exhibited at:*
   - 16th International Conference on Interactive Digital Storytelling (ICIDS) 2023. Kobe, Japan. 11 – 15 November 2023.
   - 2022 Meeting of the Electronic Literature Organization. Como, Italy. May 2022. https://www.elo2022.com/portfolio/tschofen-mareen-joosse-armstrong
-- [12] iPhone app: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Swift for Apple Applications. Funded by a SSHRC Insight Grant. August 2016 – October 2021. https://appadvice.com/app/global-urban-wilds/1279277170 *Role:* Researcher and concept/narrative developer; UX and UI consultant
+- [12] iPhone app: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Swift for Apple Applications. Funded by a SSHRC Insight Grant. August 2016 – October 2021. https://jilldidur.ca/home/projects/global-urban-wilds/ *Role:* Researcher and concept/narrative developer; UX and UI consultant
 - [11] Digital art installation: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. *Masked Making: Uncovering Women’s Craft Labor during COVID-19.* COVID E-Lit: Digital Art from the Pandemic. University of Aarhus, Denmark and University of Bergen, Norway. April – May 2021. Work: https://www.asdesigned.com/maskedmaking/; Exhibition: https://eliterature.org/elo2021/covid/
 - [10] Generative poetry: Fan, Lai-Tze and Nick Montfort. “Dial.” April 2020. https://nickm.com/fan_montfort/dial/
   *Covered in:*

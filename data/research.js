@@ -505,7 +505,7 @@ SITE.projects = [
     summary: "This collection is about communities of practice that use the digital storytelling platform Twine to teach.",
     description: [
       "This collection is about communities of practice that use the digital storytelling platform Twine to teach. As a tool used by communities that include writers, artists, game designers, programmers, and more, Twine offers new ways to think about pedagogy as a dynamic practice, including through its subjects and communities.",
-      "In this sense, this critical collection, *EnTwine*, is wound up in the dynamics of pedagogy. Across the entwined fields and epistemologies that are explored in this collection, we draw upon two primary frameworks: public pedagogy and critical pedagogy, especially for the ways in which they highlight the need for inclusive practices in the theorization and application of unique pedagogical modes.",
+      "In this sense, this critical collection, *EnTwine*, is wound up in the dynamics of pedagogy. Across the entwined fields and epistemologies that are explored in this collection, the editors draw upon two primary frameworks: public pedagogy and critical pedagogy, especially for the ways in which they highlight the need for inclusive practices in the theorization and application of unique pedagogical modes.",
       "More details to come."
     ],
     outputs: [],
@@ -640,14 +640,14 @@ SITE.projects = [
     image: "assets/img/post-digital.jpg",
     imageAlt: "",
     keywords: ["electronic literature", "history of digital literary studies", "electronic book review"],
-    summary: "I am a Co-Editor of the 2020 Bloomsbury collection Post-Digital: Dialogues and Debates from electronic book review.",
+    summary: "Dr. Fan is a Co-Editor of the 2020 Bloomsbury collection *Post-Digital: Dialogues and Debates from* electronic book review.",
     description: [
-      "I am a Co-Editor of the 2020 Bloomsbury collection [Post-Digital: Dialogues and Debates from electronic book review](https://www.bloomsbury.com/uk/post-digital-9781474292504/).",
+      "Dr. Fan is a Co-Editor of the 2020 Bloomsbury collection [*Post-Digital: Dialogues and Debates from* electronic book review](https://www.bloomsbury.com/uk/post-digital-9781474292504/).",
       "From the publisher:",
       "*Post-Digital* charts the history of the digital revolution and gauges its impact on contemporary literature, art, criticism, and theory.",
       "Collecting more than 20 years’ worth of major interventions from the pioneering journal *electronic book review*, this landmark 2-volume set contains close to 100 seminal articles from leading scholars, writers and digital artists, including Mark Amerika, Jan Baetens, Serge Bouchardon, Kiki Benzon, R. M. Berry, Anne Burdick, Stephen J. Burn, John Cayley, David Ciccoricco, Astrid Ensslin, David Golumbia, Paul Harris, N. Katherine Hayles, Matthew G. Kirschenbaum, Joseph McElroy, Brian McHale, Timothy Morton, Nick Montfort, Stuart Moulthrop, John Durham Peters, Scott Rettberg, Stephanie Strickland, Ronald Sukenick, Joseph Tabbi, Cary Wolfe, Laura Dassow Walls and Rob Wittig.",
       "*Post-Digital* also includes new essays chronicling the most recent, multimodal developments in the literary field, a series of introductions by several generations of *ebr* co-editors surveying the long history of thinking about the digital, and a comprehensive bibliography of further reading.",
-      "I wrote the annotated bibliography and am [happy to share it](https://laitzefan.wordpress.com/wp-content/uploads/2020/08/fan-post-digital-debates-selective-annotated-bibliography.pdf) for citation purposes. Enjoy!"
+      "Dr. Fan wrote the collection’s [annotated bibliography](https://laitzefan.wordpress.com/wp-content/uploads/2020/08/fan-post-digital-debates-selective-annotated-bibliography.pdf), which is available for citation purposes."
     ],
     outputs: [],
     links: []
@@ -755,8 +755,8 @@ SITE.projects = [
     summary: "Dr. Fan’s PhD dissertation proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century.",
     description: [
       "*The Intermedial* is Dr. Fan’s PhD dissertation, “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel” (Communication and Culture, York University and Toronto Metropolitan University), completed in 2016 and supported by York University’s Provost Dissertation Prize. It is one of her contributions to media theory. Related work is gathered under [Critical and Creative Digital Humanities](project.html?id=critical-creative-dh).",
-      "This project proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century. Spanning print, photography, cinema, and digital media, I focus on the collaboration of older and newer media in today’s cultural imagination and practice.",
-      "Particular emphasis is placed on the illusion of media immateriality as a fundamental and contiguous condition of contemporary representation. I examine cultural texts—novels, art works, film—that reflect a condition of the body done away, especially material media such as books. To be clear: the body done away does not mean that we no longer need nor want books. It means that in the privileging of information over bodies, information is no longer exclusively or even primarily found in books."
+      "This project proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century. Spanning print, photography, cinema, and digital media, it focuses on the collaboration of older and newer media in today’s cultural imagination and practice.",
+      "Particular emphasis is placed on the illusion of media immateriality as a fundamental and contiguous condition of contemporary representation. The dissertation examines cultural texts—novels, art works, film—that reflect a condition of the body done away, especially material media such as books. To be clear: the body done away does not mean that people no longer need or want books. It means that in the privileging of information over bodies, information is no longer exclusively or even primarily found in books."
     ],
     outputs: [
       "Dissertation: Fan, Lai-Tze. “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel.” PhD, Communication and Culture, York University and Toronto Metropolitan University, 2016.",
@@ -842,7 +842,7 @@ SITE.projects = [
     summary: "Masked Making tries to faithfully represent and thus uncover the faces, hands, and labor of mask making during COVID-19.",
     description: [
       "[Masked Making](https://www.asdesigned.com/maskedmaking/) tries to faithfully represent and thus uncover the faces, hands, and labor of mask making during COVID-19. This work invites the viewer to contemplate not only the mask itself, but also the erasure of primarily women, whose collective labor has been ignored, mocked, and diminished even as the US faces a horrifying setback in gender labor equity.",
-      "By using a format in which content is constantly being generated, *Masked Making* centers both the crafted object and its crafter as ephemeral and disposable. In doing so, we hope to capture the marginalization of craft at a time when such domestic labor (and indeed, the confinement to the domestic) is literally life-saving."
+      "By using a format in which content is constantly being generated, *Masked Making* centers both the crafted object and its crafter as ephemeral and disposable. In doing so, the work seeks to capture the marginalization of craft at a time when such domestic labor (and indeed, the confinement to the domestic) is literally life-saving."
     ],
     outputs: [
       "Anthology work: Fan, Lai-Tze, Anne Sullivan, and Anastasia Salter. [“Masked Making: Uncovering Women’s Craft Labor during COVID-19.”](https://collection.eliterature.org/4/masked-making) *Electronic Literature Collection 4.* Eds. Kathi Inman Berens, John Murray, Lyle Skains, Rui Torres, and Mia Zamora. July 2022.",
@@ -865,9 +865,9 @@ SITE.projects = [
     summary: "The research-creation project *e-Waste Peep Show; or, on Seeing and not Wanting to be Seen (EWPS)* is an art installation on e-waste (electronic waste).",
     description: [
       "The research-creation project *e-Waste Peep Show; or, on Seeing and not Wanting to be Seen (EWPS)* is an art installation on e-waste (electronic waste).",
-      "Behind a metal sheet wall, *EWPS* plays my video footage of an e-waste plant in Northern Hong Kong through a peephole in its walls. My camera captures a masked woman taking apart mounds of technological trash. Suddenly, she throws technological debris at me: *don’t look at me; don’t film here.*",
-      "In talks on this project and a book chapter (see below), I describe the process of constructing the installation such that spectators can experience the act of peeping onto sites and sights that they are not “supposed” to see. *EWPS* is re-built for every new installation site, using e-waste that is local, or “glocal,” to that geography and community.",
-      "Three considerations come together to produce the research-creation project: first, I research the toxicity of e-waste and the exploitation of e-waste labourers, with a focus on East, Southeast, and South Asia; second, I describe the fieldwork that I completed in December 2017 to collect video footage at an e-waste plant in Hong Kong; third, I detail the creation process of the installation and the intended experience for the spectator-as-user. In doing so, this project aligns creative methods in sustainable research with an ethical intervention into global technological consumerism."
+      "Behind a metal sheet wall, *EWPS* plays Dr. Fan’s video footage of an e-waste plant in Northern Hong Kong through a peephole in its walls. Her camera captures a masked woman taking apart mounds of technological trash. Suddenly, the woman throws technological debris at the camera: *don’t look at me; don’t film here.*",
+      "In talks on this project and a book chapter (see below), Dr. Fan describes the process of constructing the installation such that spectators can experience the act of peeping onto sites and sights that they are not “supposed” to see. *EWPS* is re-built for every new installation site, using e-waste that is local, or “glocal,” to that geography and community.",
+      "Three considerations come together to produce the research-creation project: first, Dr. Fan’s research on the toxicity of e-waste and the exploitation of e-waste labourers, with a focus on East, Southeast, and South Asia; second, the fieldwork she completed in December 2017 to collect video footage at an e-waste plant in Hong Kong; third, the creation process of the installation and the intended experience for the spectator-as-user. In doing so, this project aligns creative methods in sustainable research with an ethical intervention into global technological consumerism."
     ],
     outputs: [
       "Book chapter: Fan, Lai-Tze. [e-Waste Peep Show: A Research-Creation Project on the (In)visibility of Technological Waste.”](https://books.openbookpublishers.com/10.11647/obp.0213.pdf) *Right Research: Modelling Sustainable Research Practices in the Anthropocene*, edited by Chelsea Miya, Oliver Rossier, and Geoffrey Rockwell, Open Book Publishers, 2021, pp. 257-273.",
@@ -885,7 +885,8 @@ SITE.projects = [
     title: "*Global Urban Wilds*",
     years: "2016–2021",
     type: "iPhone app",
-    collaborators: "Jill Didur et al.",
+    role: "Postdoctoral Research Fellow (2016–2017); researcher and narrative developer; UX and UI consultant",
+    collaborators: "Jill Didur (Principal Investigator), Tony Higuchi, Emma Saboureau, and Eric Powell",
     image: "assets/img/projects/global-urban-wilds/main.jpg",
     imageAlt: "*Global Urban Wilds*",
     gallery: [
@@ -893,20 +894,19 @@ SITE.projects = [
       { src: "assets/img/projects/global-urban-wilds/02.jpg", alt: "*Global Urban Wilds*" }
     ],
     keywords: ["locative and mobile media", "digital storytelling", "sustainability", "environmental humanities"],
-    summary: "Global Urban Wilds is a mobile application that is available for download on the Apple App Store.",
+    summary: "*Global Urban Wilds* is a locative media app from the SSHRC-funded “Greening Narrative” project, led by Principal Investigator Jill Didur at Concordia University.",
     description: [
-      "[Global Urban Wilds](https://apps.apple.com/ca/app/global-urban-wilds/id1279277170) is a mobile application that is available for download on the Apple App Store.",
-      "From 2016 — 2017, I was the Postdoctoral Research Fellow for the [SSHRC-funded Insight Grant](http://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/insight_grants-subventions_savoir-eng.aspx), “Greening Narrative: Locative Media in Global Environments,” housed in the Department of English at Concordia University, Montréal, Canada.",
-      "Under the supervision of Principal Investigator Professor Jill Didur, this research-creation project develops a locative media application called “Global Urban Wilds,” which investigates how narratives in locative media can defamiliarize user assumptions about the environment, preservation, and sustainability in urban spaces.",
-      "In addition to helping to develop this app, I created and previously managed the [project website](https://greeningnarrative.wordpress.com/)."
+      "[*Global Urban Wilds*](https://jilldidur.ca/home/projects/global-urban-wilds/) is a locative media app developed through the SSHRC-funded Insight Grant “Greening Narrative: Locative Media in Global Environments,” led by Principal Investigator Jill Didur in the Department of English at Concordia University, Montréal, Canada. The app is not currently available to download.",
+      "This research-creation project investigates how narratives in locative media can defamiliarize user assumptions about the environment, preservation, and sustainability in urban spaces.",
+      "From 2016 to 2017, Dr. Fan was the project’s Postdoctoral Research Fellow, under the supervision of Professor Didur. In addition to helping to develop the app, she created and managed the [Greening Narrative project website](https://greeningnarrative.wordpress.com/)."
     ],
     outputs: [
-      "Mobile device application: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Funded by a SSHRC Insight Grant. August 2016 – October 2021. [https://appadvice.com/app/global-urban-wilds/1279277170](https://appadvice.com/app/global-urban-wilds/1279277170)",
+      "Mobile device application: Didur, Jill, Tony Higuchi, Lai-Tze Fan, Emma Saboureau, Eric Powell. *Global Urban Wilds*. Funded by a SSHRC Insight Grant. August 2016 – October 2021.",
       "*Role:* Researcher and concept/narrative developer; UX and UI consultant",
       "Digital art installation: Didur, Jill, Lai-Tze Fan, Eric Powell, and Emma Saboureau. *Lignes des désir/Desire Lines*, Greening Narrative Project. Paper, duct tape, QR codes, computer screens. ZU-TAG Theatre and Digital Arts Showcase, Concordia University, Canada. 25 – 27 April 2017.",
       "Journal article: Didur, Jill and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79-107. Special issue: “Geospatial Memory.”"
     ],
-    links: [{ label: "App Store", url: "https://apps.apple.com/ca/app/global-urban-wilds/id1279277170" }]
+    links: [{ label: "Project website", url: "https://jilldidur.ca/home/projects/global-urban-wilds/" }]
   },
   {
     id: "breathing-games",
@@ -919,11 +919,11 @@ SITE.projects = [
     image: "assets/img/breathing-games.jpg",
     imageAlt: "",
     keywords: ["health education", "sustainable resources and design", "interactive games", "free/libre movement", "open source technologies"],
-    summary: "I was previously the Research Lead of Narrative Design and UX (user experience), as well as a Lead Grant Writer for the Breathing Games Commons (BG), an international non-profit initiative.",
+    summary: "Dr. Fan was the Research Lead of Narrative Design and UX (user experience), as well as a Lead Grant Writer, for the Breathing Games Commons (BG), an international non-profit initiative.",
     description: [
-      "I was previously the Research Lead of Narrative Design and UX (user experience), as well as a Lead Grant Writer for the [Breathing Games Commons](http://breathinggames.net/?q=en) (BG), an international non-profit initiative. BG builds open source tools and interactive digital games that foster healthy respiratory behaviours and treatments for diseases such as asthma and cystic fibrosis. Our major project included a series of a smart phone games that help children with asthma better manage and live with their illness.",
+      "Dr. Fan was the Research Lead of Narrative Design and UX (user experience), as well as a Lead Grant Writer, for the [Breathing Games Commons](http://breathinggames.net/?q=en) (BG), an international non-profit initiative. BG builds open source tools and interactive digital games that foster healthy respiratory behaviours and treatments for diseases such as asthma and cystic fibrosis. Its major project included a series of smartphone games that help children with asthma better manage and live with their illness.",
       "BG’s goal is to make health technologies more available in homes, communities, and developing countries by making them locally and affordably reproducible, unlike solutions that are created in closed structures and protected by copyright. In addition, as BG’s tools collect data within the game, they gather vital information for health policy and research.",
-      "As a Lead Grant Writer, I helped to secure numerous sources of research funding, including the Canadian Institutes of Health Research’s (CIHR) Patient-Oriented Research Collaboration Grant (22,530 CAD)."
+      "As a Lead Grant Writer, Dr. Fan helped to secure numerous sources of research funding, including the Canadian Institutes of Health Research’s (CIHR) Patient-Oriented Research Collaboration Grant (22,530 CAD)."
     ],
     outputs: [
       "Video game (mobile and computer): *Lung Launcher*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019.",
@@ -946,9 +946,9 @@ SITE.projects = [
     keywords: ["media materiality", "global digital infrastructure", "planned obsolescence", "the open source movement"],
     summary: "This project composes digital narratives to address three issues that are increasingly salient in media studies: media materiality, planned obsolescence, and the open source movement.",
     description: [
-      "This project composes digital narratives to address three issues that are increasingly salient in media studies: media materiality, planned obsolescence, and the open source movement. I investigated how interactive narratives can propel user awareness of the roles of materiality in digital infrastructure—including in the production, consumerism, and reception of digital devices.",
-      "As part of the project development, I experimented with interactive storytelling methods in different media platforms and forms, including video games and media art. I developed a mini video game called “In your Phone, In their Air” that was inspired by a [Washington Post article](https://www.washingtonpost.com/classic-apps/a-trace-of-graphite-is-in-consumers-tech-in-these-chinese-villages-its-everywhere/2016/10/02/64da8158-54dc-11e6-88eb-7dda4e2f2aec_story.html) on graphite production and pollution in Northeastern China. This game provides an exploratory environment for a journalist to investigate further into graphite, which is a mineral necessary for lithium-ion batteries (used in many digital devices).",
-      "This project is on hold indefinitely, but the theme is incorporated into my graduate courses, including “Critical Media Infrastructures,” as a research and design assignment."
+      "This project composes digital narratives to address three issues that are increasingly salient in media studies: media materiality, planned obsolescence, and the open source movement. Dr. Fan investigated how interactive narratives can propel user awareness of the roles of materiality in digital infrastructure—including in the production, consumerism, and reception of digital devices.",
+      "As part of the project development, she experimented with interactive storytelling methods in different media platforms and forms, including video games and media art. She developed a mini video game called “In your Phone, In their Air” that was inspired by a [Washington Post article](https://www.washingtonpost.com/classic-apps/a-trace-of-graphite-is-in-consumers-tech-in-these-chinese-villages-its-everywhere/2016/10/02/64da8158-54dc-11e6-88eb-7dda4e2f2aec_story.html) on graphite production and pollution in Northeastern China. This game provides an exploratory environment for a journalist to investigate further into graphite, which is a mineral necessary for lithium-ion batteries (used in many digital devices).",
+      "This project is on hold indefinitely, but the theme is incorporated into her graduate courses, including “Critical Media Infrastructures,” as a research and design assignment."
     ],
     outputs: [
       "Video game: Fan, Lai-Tze. [*In your Phone, In their Air*](https://laitzefan.itch.io/in-our-phone-in-their-air). 2017.",
