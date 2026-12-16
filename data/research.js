@@ -225,7 +225,8 @@ SITE.projects = [
       { src: "assets/img/projects/responsible-frt/02.jpg", alt: "U&AI Lab members at a conference" },
       { src: "assets/img/projects/responsible-frt/03.jpg", alt: "Dr. Fan speaking, Brock University" },
       { src: "assets/img/projects/responsible-frt/04.jpg", alt: "U&AI Lab members at a conference" },
-      { src: "assets/img/projects/responsible-frt/05.jpg", alt: "op-ed with Mary Wells" }
+      { src: "assets/img/projects/responsible-frt/05.jpg", alt: "op-ed with Mary Wells" },
+      { src: "assets/img/projects/responsible-frt/06.jpg", alt: "*Toronto Star* op-ed by Lai-Tze Fan, Ashley Mehlenbacher, and Mary Wells, 2024", credit: "*Toronto Star*, 1 October 2024" }
     ],
     summary: "Research on racial bias in facial recognition technology, combining technical auditing with critical discourse analysis.",
     description: [
@@ -365,9 +366,9 @@ SITE.projects = [
     id: "ai-literacy",
     group: "research-projects",
     areas: ["public-trust"],
-    title: "AI Literacy and Public Education",
+    title: "AI Literacy and Public Engagement",
     years: "2023–present",
-    type: "Public education initiative",
+    type: "Public engagement initiative",
     collaborators: "U&AI Lab; Sunnyside Middle School, Kitchener",
     image: "assets/img/projects/ai-literacy/main.jpg",
     imageAlt: "Panel, gender and technology, Kitchener-Waterloo",
@@ -382,7 +383,7 @@ SITE.projects = [
     ],
     summary: "Helping students, educators, and the public understand how AI works, where it falls short, and how to use it critically.",
     description: [
-      "This project brings together Dr. Fan’s and the U&AI Lab’s teaching and public education on AI: workshops, talks, interviews, and classroom conversations that help students, educators, and the public understand how AI systems work, what they can and cannot do, and how to use them critically.",
+      "This project brings together Dr. Fan’s and the U&AI Lab’s teaching and public engagement on AI: workshops, talks, interviews, and classroom conversations that help students, educators, and the public understand how AI systems work, what they can and cannot do, and how to use them critically.",
       "In 2024, U&AI Lab workshops at Sunnyside Middle School in Kitchener with 250 students led to a public art exhibition and a co-authored article, [*Dreaming Ourselves Forward: The Sunnyside Wisdom Project*](project.html?id=dreaming-ourselves-forward).",
       "The initiative tests new methods in science communication, such as hands-on workshops, AI art, and public exhibitions, that invite people to explore AI for themselves rather than only hear about it. It is closely tied to the [TRuST Scholarly Network](project.html?id=trust), which Dr. Fan co-directs: through TRuST, she brings the same approach to public lectures and youth outreach, such as “Artificial Intelligence: Should It Be Trusted?” at the Perimeter Institute (2024) and the Canadian Youth STEM Conference (2024).",
       "Dr. Fan also speaks with educators and the public about AI, from teaching with generative AI at the University of Waterloo’s Centre for Teaching Excellence and on the *Podagogies* podcast to public events such as the Inaugural Groarke Debate at Trent University and the Ontario Council of University Libraries’ Beyond the Algorithm Reading Club."
