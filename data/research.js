@@ -22,7 +22,7 @@ SITE.researchIntro = "";
 
 /* The sections of the Research page, in order. */
 SITE.researchGroups = [
-  { id: "research-projects", title: "Research projects", description: "" },
+  { id: "research-projects", title: "Research programs", description: "" },
   { id: "books", title: "Books and journal issues", description: "" },
   { id: "research-creation", title: "Research-creation", description: "A selection. The full list of research-creation works is in the [CV](cv.html#cv-research-creation-artistic-works)." },
   /* The two groups below appear on the Networks page, not the Research page. */
@@ -279,7 +279,7 @@ SITE.projects = [
     areas: ["labour"],
     title: "AI, Writing, and Creativity",
     years: "2019–present",
-    type: "Research project",
+    type: "Research program",
     collaborators: "",
     image: "assets/img/projects/ai-writing-creativity/main.jpg",
     imageAlt: "Poster for a talk by Dr. Fan, 2026",
@@ -303,7 +303,7 @@ SITE.projects = [
     areas: ["labour"],
     title: "Gendered Design of Technology",
     years: "2017–present",
-    type: "Research project",
+    type: "Research program",
     collaborators: "",
     image: "assets/img/projects/gendered-design/main.jpg",
     imageAlt: "Typewriter from Dr. Fan’s research archive",
@@ -338,7 +338,7 @@ SITE.projects = [
     areas: ["infrastructure"],
     title: "AI Hardware and the Environment",
     years: "2016–present",
-    type: "Research project",
+    type: "Research program",
     collaborators: "",
     image: "assets/img/projects/ai-hardware/main.jpg",
     imageAlt: "*Hands in the Stack*",
@@ -459,7 +459,7 @@ SITE.projects = [
     areas: ["publishing-pedagogy"],
     title: "Critical and Creative Digital Humanities",
     years: "2012–present",
-    type: "Research project",
+    type: "Research program",
     collaborators: "",
     image: "assets/img/projects/critical-creative-dh/main.jpg",
     imageAlt: "Electronic Literature Organization gathering",
