@@ -22,7 +22,7 @@
 window.SITE = window.SITE || {};
 
 SITE.cv = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   lede: "",
   text: `
 ## Professional Appointments
@@ -235,7 +235,7 @@ Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Qu
 
   *Projects that have been funded or published may appear in other areas of the CV.*
 
-- [25] VR application: Fan, Lai-Tze, Caroline Huang, and Haotian Mo. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. June 2026. *Role:* Researcher, narrative writer, UX and UI designer.
+- [25] VR application: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. June 2026. *Role:* Researcher, narrative writer, UX and UI designer.
   *Exhibited at:*
   - 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.
   - “Serious Games” Arcade, Concordia University, Canada. 10 June 2026.

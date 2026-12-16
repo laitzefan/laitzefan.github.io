@@ -382,7 +382,7 @@
       ["Research area", list(p.areas).map((id) => list(D.researchAreas).find((a) => a.id === id)).filter(Boolean).map((a) => emph(a.title)).join("<br>")],
       ["Collaboration", p.ledBy ? `Led by ${rich(p.ledBy)}` : ""],
       ["Dr. Fan’s role", rich(p.role)],
-      ["With", esc(p.collaborators)],
+      ["With", rich(p.collaborators)],
       ["Keywords", list(p.keywords).length ? `<ul class="chips">${p.keywords.map((k) => `<li class="chip">${esc(k)}</li>`).join("")}</ul>` : ""],
       ["Links", list(p.links).map((l) => extLink(l.url, esc(l.label), p.title)).join("<br>")]
     ].filter(([, v]) => v);
