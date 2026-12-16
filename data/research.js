@@ -105,6 +105,26 @@ SITE.researchAffiliations = [
 
 /* Knowledge mobilization and impact: figures first, then who the work reaches. */
 SITE.researchEngagement = {
+  photos: [
+    { src: "assets/img/projects/impact/01.jpg", alt: "Science Meets Parliament, Ottawa" },
+    { src: "assets/img/projects/impact/02.jpg", alt: "Science Meets Parliament, Ottawa" },
+    { src: "assets/img/projects/impact/03.jpg", alt: "Science Meets Parliament, Ottawa" },
+    { src: "assets/img/projects/impact/04.jpg", alt: "Panel, Canadian Youth STEM Conference" },
+    { src: "assets/img/projects/impact/05.jpg", alt: "Panel, Science Communication Collider" },
+    { src: "assets/img/projects/impact/06.jpg", alt: "Dr. Fan with colleagues" },
+    { src: "assets/img/projects/impact/07.jpg", alt: "Panel, gender and technology, Kitchener-Waterloo" },
+    { src: "assets/img/projects/impact/08.jpg", alt: "Podcast featuring Dr. Fan" },
+    { src: "assets/img/projects/impact/09.jpg", alt: "Podcast featuring Dr. Fan" },
+    { src: "assets/img/projects/impact/10.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
+    { src: "assets/img/projects/impact/11.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
+    { src: "assets/img/projects/impact/12.jpg", alt: "Poster for a talk by Dr. Fan, 2024" },
+    { src: "assets/img/projects/impact/13.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
+    { src: "assets/img/projects/impact/14.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
+    { src: "assets/img/projects/impact/15.jpg", alt: "Poster for a talk by Dr. Fan, 2026" },
+    { src: "assets/img/projects/impact/16.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
+    { src: "assets/img/projects/impact/17.jpg", alt: "Dr. Fan speaking, Couchiching Conference" },
+    { src: "assets/img/projects/impact/18.jpg", alt: "Dr. Fan speaking, IEEE ETHICS conference" }
+  ],
   figures: [
     { value: "150+", label: "talks" },
     { value: "11", label: "keynote and plenary speeches" },
@@ -176,7 +196,13 @@ SITE.projects = [
     years: "2024–present",
     type: "VR application",
     collaborators: "U&AI Lab",
-    image: "",
+    image: "assets/img/projects/hands-in-the-stack/main.jpg",
+    imageAlt: "*Hands in the Stack*",
+    gallery: [
+      { src: "assets/img/projects/hands-in-the-stack/01.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/hands-in-the-stack/02.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/hands-in-the-stack/03.jpg", alt: "U&AI Lab members at a conference" }
+    ],
     summary: "An immersive VR game about the environmental and labour costs of AI hardware.",
     description: [
       "Drawing on the U&AI Lab’s research into the natural resources, unsustainable computing practices, and unethical labour behind AI hardware, *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain* responds to the design ideologies of planned obsolescence and obfuscation that keep these costs out of view. The research stems from Dr. Fan’s early work on e-waste, natural resources, and invisible labour, such as [*e-Waste Peep Show*](project.html?id=e-waste-peep-show).",
@@ -192,7 +218,16 @@ SITE.projects = [
     years: "2025–present",
     type: "SSHRC Insight Grant",
     collaborators: "Dr. Elliot Creager (Co-Principal Investigator, Electrical and Computer Engineering) and the U&AI Lab",
-    image: "",
+    image: "assets/img/projects/responsible-frt/main.jpg",
+    imageAlt: "Dr. Fan speaking, IEEE ETHICS conference, 2025",
+    gallery: [
+      { src: "assets/img/projects/responsible-frt/01.jpg", alt: "Research poster at the IEEE ETHICS conference, 2025" },
+      { src: "assets/img/projects/responsible-frt/02.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/responsible-frt/03.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/responsible-frt/04.jpg", alt: "op-ed with Mary Wells" },
+      { src: "assets/img/projects/responsible-frt/06.jpg", alt: "Collage of research literature on facial recognition", credit: "Book covers, from their publishers" },
+      { src: "assets/img/projects/responsible-frt/07.jpg", alt: "Dr. Fan speaking, Brock University" }
+    ],
     summary: "Research on racial bias in facial recognition technology, combining technical auditing with critical discourse analysis.",
     description: [
       "This project pairs a decade-long review of facial recognition auditing research, including NIST’s Facial Recognition Vendor Test, with critical discourse analysis of how facial recognition companies describe their systems, and semiotic analysis of how images of faces are labelled as data.",
@@ -212,8 +247,19 @@ SITE.projects = [
     years: "2019–present",
     type: "Monograph in development",
     collaborators: "",
-    image: "assets/img/unseen-hands.jpg",
-    imageAlt: "",
+    image: "assets/img/projects/unseen-hands/main.jpg",
+    imageAlt: "Dr. Fan speaking, Electronic Literature Organization keynote, 2021",
+    gallery: [
+      { src: "assets/img/projects/unseen-hands/01.jpg", alt: "Diagram of tasks people ask Alexa to do", credit: "Amazon Echo launch image, Amazon, 2014" },
+      { src: "assets/img/projects/unseen-hands/03.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/unseen-hands/04.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/unseen-hands/05.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/unseen-hands/07.jpg", alt: "Earlier project image" },
+      { src: "assets/img/projects/unseen-hands/08.jpg", alt: "Historical photo of programmers at the ENIAC computer", credit: "Programmers at ENIAC, US Army photo, c. 1946, public domain" },
+      { src: "assets/img/projects/unseen-hands/10.jpg", alt: "U&AI Lab members at a conference" },
+      { src: "assets/img/projects/unseen-hands/12.jpg", alt: "Historical photo of switchboard operators", credit: "Telephone switchboard operators, historical photograph" },
+      { src: "assets/img/projects/unseen-hands/13.jpg", alt: "Historical photo of a woman at a word processor", credit: "Woman at a word processor" }
+    ],
     keywords: ["gendered design", "reverse engineering", "history of typewriters, computers, AI", "feminist technoscience", "science and technology studies"],
     summary: "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
     description: [
@@ -236,7 +282,15 @@ SITE.projects = [
     years: "2019–present",
     type: "Research project",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/ai-writing-creativity/main.jpg",
+    imageAlt: "Poster for a talk by Dr. Fan, 2026",
+    gallery: [
+      { src: "assets/img/projects/ai-writing-creativity/01.jpg", alt: "Artwork" },
+      { src: "assets/img/projects/ai-writing-creativity/02.jpg", alt: "Artwork" },
+      { src: "assets/img/projects/ai-writing-creativity/03.jpg", alt: "Dr. Fan speaking, Center for Digital Narrative, University of Bergen" },
+      { src: "assets/img/projects/ai-writing-creativity/04.jpg", alt: "Dr. Fan speaking, Toulouse" },
+      { src: "assets/img/projects/ai-writing-creativity/05.jpg", alt: "Dr. Fan speaking, University of Toronto Scarborough" }
+    ],
     summary: "What generative AI means for authorship, creative writing, and the value of artistic process.",
     description: [
       "This project asks how generative AI changes what it means to write and to create. It compares AI-generated and human-edited poetry, examines creative coding as a critical practice in the writing classroom, and argues that artistic process and context matter more than ever when AI can produce remarkable-looking outcomes on demand."
@@ -253,7 +307,20 @@ SITE.projects = [
     years: "2017–present",
     type: "Research project",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/gendered-design/main.jpg",
+    imageAlt: "Typewriter from Dr. Fan’s research archive",
+    gallery: [
+      { src: "assets/img/projects/gendered-design/01.jpg", alt: "Chart of tasks people ask voice assistants to do", credit: "Chart: “Uses of Voice Assistants and Frequency of Use,” Voicebot.ai, *Smart Speaker Use Case Survey*, 2018" },
+      { src: "assets/img/projects/gendered-design/02.jpg", alt: "Alexa app screen: “Make me a sandwich”", credit: "Screenshot, Amazon Alexa app" },
+      { src: "assets/img/projects/gendered-design/03.jpg", alt: "Diagram of tasks people ask Alexa to do", credit: "Amazon Echo launch image, Amazon, 2014" },
+      { src: "assets/img/projects/gendered-design/04.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/05.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/06.jpg", alt: "Typewriter from Dr. Fan’s research archive" },
+      { src: "assets/img/projects/gendered-design/07.jpg", alt: "Still from *Lauren*", credit: "*LAUREN*, Lauren Lee McCarthy, 2017" },
+      { src: "assets/img/projects/gendered-design/08.jpg", alt: "Diagram of Turing’s imitation game" },
+      { src: "assets/img/projects/gendered-design/09.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
+      { src: "assets/img/projects/gendered-design/10.jpg", alt: "Still from *The Listeners*", credit: "*The Listeners*, John Cayley, 2015" }
+    ],
     keywords: ["gendered design", "reverse engineering", "AI voice assistants", "typewriters", "feminist technoscience"],
     summary: "How technologies associated with women’s labour, from the typewriter to AI voice assistants, are gendered by design.",
     description: [
@@ -280,7 +347,12 @@ SITE.projects = [
     years: "2016–present",
     type: "Research project",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/ai-hardware/main.jpg",
+    imageAlt: "*Hands in the Stack*",
+    gallery: [
+      { src: "assets/img/projects/ai-hardware/01.jpg", alt: "*Digital Nature*" },
+      { src: "assets/img/projects/ai-hardware/02.jpg", alt: "*Digital Nature*" }
+    ],
     keywords: ["media infrastructure", "e-waste", "planned obsolescence", "supply chains", "research-creation"],
     summary: "The natural resources, labour, and planned obsolescence behind computing and AI hardware.",
     description: [
@@ -305,7 +377,17 @@ SITE.projects = [
     years: "2023–present",
     type: "Public education initiative",
     collaborators: "U&AI Lab; Sunnyside Middle School, Kitchener",
-    image: "",
+    image: "assets/img/projects/ai-literacy/main.jpg",
+    imageAlt: "Panel, gender and technology, Kitchener-Waterloo",
+    gallery: [
+      { src: "assets/img/projects/ai-literacy/01.jpg", alt: "Podcast featuring Dr. Fan" },
+      { src: "assets/img/projects/ai-literacy/02.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
+      { src: "assets/img/projects/ai-literacy/03.jpg", alt: "Poster for a talk by Dr. Fan, 2024" },
+      { src: "assets/img/projects/ai-literacy/04.jpg", alt: "Poster for a talk by Dr. Fan, 2023" },
+      { src: "assets/img/projects/ai-literacy/05.jpg", alt: "Poster for a talk by Dr. Fan, 2025" },
+      { src: "assets/img/projects/ai-literacy/06.jpg", alt: "Dr. Fan speaking, AI literacy", credit: "Diagram from the Stanford AI Lab blog, “LinkBERT,” 2022" },
+      { src: "assets/img/projects/ai-literacy/07.jpg", alt: "Dr. Fan speaking, AI literacy" }
+    ],
     summary: "Helping students, educators, and the public understand how AI works, where it falls short, and how to use it critically.",
     description: [
       "This project brings together Dr. Fan’s and the U&AI Lab’s teaching and public education on AI: workshops, talks, interviews, and classroom conversations that help students, educators, and the public understand how AI systems work, what they can and cannot do, and how to use them critically.",
@@ -323,7 +405,18 @@ SITE.projects = [
     years: "2023–present",
     type: "Research network",
     collaborators: "Nobel Laureate Donna Strickland (Co-Director) and Dean of Engineering Mary Wells (Advising Dean)",
-    image: "",
+    image: "assets/img/projects/trust/main.jpg",
+    imageAlt: "Panel, TRuST Network AI event, 2023",
+    gallery: [
+      { src: "assets/img/projects/trust/01.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/trust/02.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/trust/03.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/trust/04.jpg", alt: "Event at the Balsillie School of International Affairs" },
+      { src: "assets/img/projects/trust/05.jpg", alt: "Panel, TRuST Network AI event, 2023" },
+      { src: "assets/img/projects/trust/06.jpg", alt: "Panel, TRuST Network AI event, 2023" },
+      { src: "assets/img/projects/trust/07.jpg", alt: "Panel, TRuST Network AI event, 2023" },
+      { src: "assets/img/projects/trust/08.jpg", alt: "Poster for a talk by Dr. Fan, 2025" }
+    ],
     summary: "Studying and promoting informed public trust in science, technology, and health.",
     description: [
       "New innovations in medicine, AI, and science--alongside declining trust in scientific and critical expertise exacerbated by misinformation and disinformation--create an urgent need for constructive conversations about trust across social sectors. The Trust in Research Undertaken in Science and Technology (TRuST) Scholarly Network (established 2023) focuses on better understanding and promoting informed public trust in science, health, and technology.",
@@ -347,7 +440,15 @@ SITE.projects = [
     years: "2024",
     type: "AI installation",
     collaborators: "Sunnyside Middle School students (2024 cohort), Graham Baechler, and Tatum Weicker",
-    image: "",
+    image: "assets/img/projects/dreaming-ourselves-forward/main.jpg",
+    imageAlt: "*Dreaming Ourselves Forward* at Sunnyside Middle School",
+    gallery: [
+      { src: "assets/img/projects/dreaming-ourselves-forward/01.jpg", alt: "*Dreaming Ourselves Forward* at Sunnyside Middle School" },
+      { src: "assets/img/projects/dreaming-ourselves-forward/02.jpg", alt: "*Dreaming Ourselves Forward* at Sunnyside Middle School" },
+      { src: "assets/img/projects/dreaming-ourselves-forward/03.jpg", alt: "*Dreaming Ourselves Forward* at Sunnyside Middle School" },
+      { src: "assets/img/projects/dreaming-ourselves-forward/04.jpg", alt: "*Dreaming Ourselves Forward* at Sunnyside Middle School" },
+      { src: "assets/img/projects/dreaming-ourselves-forward/05.jpg", alt: "*Dreaming Ourselves Forward* at Sunnyside Middle School" }
+    ],
     summary: "A public exhibition of AI-generated art by 250 middle school students, created through workshops on critical and creative prompt engineering.",
     description: [
       "In 2024, U&AI Lab workshops on creative and critical prompt engineering at Sunnyside Middle School in Kitchener brought together 250 grade 7 and 8 students. Using the Dream.AI art generator, the students made images that imagine their futures, and they reflected on what the AI tool could and could not do.",
@@ -367,8 +468,15 @@ SITE.projects = [
     years: "2012–present",
     type: "Research project",
     collaborators: "",
-    image: "assets/img/value-of-narratives.jpg",
-    imageAlt: "",
+    image: "assets/img/projects/critical-creative-dh/main.jpg",
+    imageAlt: "Electronic Literature Organization gathering",
+    gallery: [
+      { src: "assets/img/projects/critical-creative-dh/01.jpg", alt: "Artwork" },
+      { src: "assets/img/projects/critical-creative-dh/03.jpg", alt: "Electronic Literature Organization gathering" },
+      { src: "assets/img/projects/critical-creative-dh/04.jpg", alt: "Electronic Literature Organization gathering" },
+      { src: "assets/img/projects/critical-creative-dh/05.jpg", alt: "Electronic Literature Organization gathering" },
+      { src: "assets/img/projects/critical-creative-dh/06.jpg", alt: "Electronic Literature Organization gathering" }
+    ],
     keywords: ["critical digital humanities", "alternative database models", "narrativity", "digital pedagogy", "critical making"],
     summary: "Critical and reflexive approaches to digital tools in literary and cultural research, and creative, hands-on methods for teaching with them.",
     description: [
@@ -395,8 +503,11 @@ SITE.projects = [
     years: "2021–2026",
     type: "Edited book",
     collaborators: "Emily Christina Murphy",
-    image: "assets/img/entwine.jpg",
-    imageAlt: "",
+    image: "assets/img/projects/entwine/main.jpg",
+    imageAlt: "*EnTwine*",
+    gallery: [
+      { src: "assets/img/projects/entwine/01.jpg", alt: "*EnTwine*" }
+    ],
     keywords: ["Twine digital storytelling", "pedagogy", "research-creation"],
     summary: "This collection is about communities of practice that use the digital storytelling platform Twine to teach.",
     description: [
@@ -415,7 +526,13 @@ SITE.projects = [
     years: "2023",
     type: "VR application",
     collaborators: "The Decameron Collective: Jolene Armstrong, Kelly Egan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen",
-    image: "",
+    image: "assets/img/projects/memory-eternal/main.jpg",
+    imageAlt: "*Memory Eternal*",
+    gallery: [
+      { src: "assets/img/projects/memory-eternal/01.jpg", alt: "*Memory Eternal*" },
+      { src: "assets/img/projects/memory-eternal/02.jpg", alt: "*Memory Eternal*" },
+      { src: "assets/img/projects/memory-eternal/03.jpg", alt: "*Memory Eternal*" }
+    ],
     summary: "An award-winning VR world of 17 storytelling works about grief and loss, by the Decameron Collective.",
     description: [
       "*Memory Eternal* (Вічна Пам’ять) is a single-user virtual reality world by the [Decameron Collective](project.html?id=decameron-collective). Set in a surreal underworld bounded by rivers of woe, lamentation, and forgetfulness, it gathers 17 storytelling works--including 360-degree video, spatialized sound, film, text, and AI-generated images and video--that explore grief and loss at personal, societal, and planetary scales.",
@@ -440,7 +557,12 @@ SITE.projects = [
     years: "2022–2023",
     type: "Virtual art gallery",
     collaborators: "The Decameron Collective: Jolene Armstrong, Kelly Egan, Caitlin Fisher, Angela Joosse, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, and Monique Tschofen",
-    image: "",
+    image: "assets/img/projects/decameron-2-0/main.jpg",
+    imageAlt: "*Decameron 2.0*",
+    gallery: [
+      { src: "assets/img/projects/decameron-2-0/01.jpg", alt: "*Decameron 2.0*" },
+      { src: "assets/img/projects/decameron-2-0/02.jpg", alt: "*Decameron 2.0*" }
+    ],
     summary: "An explorable virtual gallery of 100 co-created works about life in a pandemic, after Boccaccio’s *Decameron*.",
     description: [
       "*Decameron 2.0* is an interactive, explorable virtual gallery by the [Decameron Collective](project.html?id=decameron-collective). Inspired by Boccaccio’s *Decameron*, set in Florence during the Black Death, it gathers 100 co-created poetic thought experiments and an audio, video, and textual archive of life during the COVID-19 pandemic, centred on women’s experience.",
@@ -468,7 +590,12 @@ SITE.projects = [
     years: "2024",
     type: "Digital poetry",
     collaborators: "Angela Chang, Biyi Wen, and Ka Lee Wong",
-    image: "",
+    image: "assets/img/projects/dim-sum/main.jpg",
+    imageAlt: "*Dim Sum*",
+    gallery: [
+      { src: "assets/img/projects/dim-sum/01.jpg", alt: "*Dim Sum*" },
+      { src: "assets/img/projects/dim-sum/02.jpg", alt: "*Dim Sum*" }
+    ],
     summary: "A collection of digital poetry by four Chinese women in North America, served as a shared table of dim sum in English and Cantonese.",
     description: [
       "*Dim Sum* 點心 is a collection of poetry and prose by four Chinese women working in North America: Angela Chang, Lai-Tze Fan, Biyi Wen, and Ka Lee Wong. Written after a shared meal of Cantonese dim sum in Boston, it uses English, Cantonese characters, HTML5, and JavaScript to explore immigration, the Chinese diaspora, nostalgia, colonial histories, and women’s identities.",
@@ -491,7 +618,13 @@ SITE.projects = [
     years: "2025",
     type: "AR installation",
     collaborators: "The Decameron Collective",
-    image: "",
+    image: "assets/img/projects/metamorphoses/main.jpg",
+    imageAlt: "*Metamorphoses*",
+    gallery: [
+      { src: "assets/img/projects/metamorphoses/01.jpg", alt: "*Metamorphoses*" },
+      { src: "assets/img/projects/metamorphoses/02.jpg", alt: "*Metamorphoses*" },
+      { src: "assets/img/projects/metamorphoses/03.jpg", alt: "*Metamorphoses*" }
+    ],
     summary: "An augmented reality installation with a handmade book, lightboxes, holograms, and scents, after Ovid’s *Metamorphoses*.",
     description: [
       "*Metamorphoses: Love Letters to Shared Futures* is an augmented reality installation by the [Decameron Collective](project.html?id=decameron-collective). Inspired by Ovid’s *Metamorphoses* and the sixteenth-century calligraphy book *Mira Calligraphiae Monumenta*, it combines a handmade book, lightboxes, holograms, and scents. Dr. Fan was a contributing artist."
@@ -536,6 +669,10 @@ SITE.projects = [
     collaborators: "",
     image: "assets/img/critical-making-critical-design.jpg",
     imageAlt: "",
+    gallery: [
+      { src: "assets/img/projects/critical-making-critical-design/01.jpg", alt: "Electronic Literature Organization award" },
+      { src: "assets/img/projects/critical-making-critical-design/02.jpg", alt: "Electronic Literature Organization award" }
+    ],
     keywords: ["critical making", "critical design", "electronic literature", "research-creation", "open-access digital publishing", "collaborative editing"],
     summary: "Lai-Tze Fan is the lead Editor of the special double issue “Critical Making, Critical Design,” which you can access through the journals the digital review and electronic book review.",
     description: [
@@ -573,8 +710,11 @@ SITE.projects = [
     years: "2023",
     type: "Journal issue",
     collaborators: "Monique Tschofen",
-    image: "",
-    imageAlt: "",
+    image: "assets/img/projects/vibrant-materialities/main.jpg",
+    imageAlt: "*Imaginations* special issue",
+    gallery: [
+      { src: "assets/img/projects/vibrant-materialities/01.jpg", alt: "*Imaginations* special issue" }
+    ],
     keywords: ["materiality", "comparative media studies", "comparative literature", "new materialism", "media theory"],
     summary: "A special issue of *Imaginations: Journal of Cross-Cultural Image Studies*, co-edited by Monique Tschofen and Lai-Tze Fan, that makes materiality the starting point for comparative literary and media studies.",
     description: [
@@ -615,6 +755,9 @@ SITE.projects = [
     collaborators: "",
     image: "assets/img/the-intermedial.jpg",
     imageAlt: "",
+    gallery: [
+      { src: "assets/img/projects/the-intermedial/01.jpg", alt: "Artwork" }
+    ],
     keywords: ["media history", "media materiality", "contemporary literature, art, and media", "interfaces and interaction"],
     summary: "Dr. Fan’s PhD dissertation proposes intermediality (the study of relations among media forms and genres) as an analytical framework for understanding how media content, form, and materiality shifted from the late 18th Century to the early 21st Century.",
     description: [
@@ -646,6 +789,11 @@ SITE.projects = [
     collaborators: "",
     image: "assets/img/decameron-collective.jpg",
     imageAlt: "",
+    gallery: [
+      { src: "assets/img/projects/decameron-collective/01.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/decameron-collective/02.jpg", alt: "*Decameron 2.0*" },
+      { src: "assets/img/projects/decameron-collective/03.jpg", alt: "the Decameron Collective" }
+    ],
     keywords: ["feminist collaborative research and praxis", "research-creation", "interactive and virtual media"],
     summary: "Lai-Tze Fan is an active member of the Decameron Collective, a group of nine Canadian female scholars and artists (including media artist Caitlin Fisher, media and art scholars Monique Tschofen, Jolene Armstrong, Siobhan O’Flynn, and Angela Joosse, musician Kari Maaren, filmmakers Izabella Pruska-Oldenhof and Kelly Egan) who produce interactive creative works in response to the COVID-19 pandemic.",
     description: [
@@ -672,6 +820,9 @@ SITE.projects = [
     collaborators: "Leslie Xin, Lulu Liu, and Jerika Sanderson",
     image: "assets/img/find-yourself.jpg",
     imageAlt: "",
+    gallery: [
+      { src: "assets/img/projects/find-yourself/01.jpg", alt: "Dr. Fan speaking, Society for Social Studies of Science (4S) conference" }
+    ],
     keywords: ["quantum entanglement", "VR interactive storytelling", "science communication"],
     summary: "Lai-Tze Fan is the PI on a research project with Waterloo’s Institute for Quantum Computing through the Transformative Quantum Technologies program.",
     description: [
@@ -742,8 +893,12 @@ SITE.projects = [
     years: "2016–2021",
     type: "iPhone app",
     collaborators: "Jill Didur et al.",
-    image: "assets/img/global-urban-wilds.jpg",
-    imageAlt: "",
+    image: "assets/img/projects/global-urban-wilds/main.jpg",
+    imageAlt: "*Global Urban Wilds*",
+    gallery: [
+      { src: "assets/img/projects/global-urban-wilds/01.jpg", alt: "*Global Urban Wilds*" },
+      { src: "assets/img/projects/global-urban-wilds/02.jpg", alt: "*Global Urban Wilds*" }
+    ],
     keywords: ["locative and mobile media", "digital storytelling", "sustainability", "environmental humanities"],
     summary: "Global Urban Wilds is a mobile application that is available for download on the Apple App Store.",
     description: [
@@ -818,7 +973,8 @@ SITE.projects = [
     ledBy: "Edith Law (Computer Science, University of Waterloo)",
     role: "Co-Principal Investigator; Co-Lead, Ethics, Equity, and Responsibility",
     collaborators: "Google",
-    image: "",
+    image: "assets/img/projects/future-of-work/main.jpg",
+    imageAlt: "Future of Work Institute logo",
     summary: "Dr. Fan co-leads the Ethics, Equity, and Responsibility stream of the University of Waterloo’s Future of Work Institute, partnered with Google.",
     description: [
       "The [Future of Work Institute](https://uwaterloo.ca/future-of-work-institute/) is a University of Waterloo initiative partnered with Google and led by Dr. Edith Law (Computer Science), with internal University of Waterloo funding (2025–2028). Dr. Fan is a Co-Principal Investigator and co-leads its stream on ethics, equity, and responsibility.",
@@ -840,7 +996,15 @@ SITE.projects = [
     ledBy: "Scott Rettberg and Jill Walker Rettberg (Department of Linguistic, Literary and Aesthetic Studies, University of Bergen)",
     role: "Associate Professor II; Collaborator",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/center-for-digital-narrative/main.jpg",
+    imageAlt: "Center for Digital Narrative, University of Bergen",
+    gallery: [
+      { src: "assets/img/projects/center-for-digital-narrative/01.jpg", alt: "Center for Digital Narrative, University of Bergen" },
+      { src: "assets/img/projects/center-for-digital-narrative/02.jpg", alt: "Center for Digital Narrative, University of Bergen" },
+      { src: "assets/img/projects/center-for-digital-narrative/03.jpg", alt: "Dr. Fan with colleagues" },
+      { src: "assets/img/projects/center-for-digital-narrative/04.jpg", alt: "Workshop at the Center for Digital Narrative, 2024" },
+      { src: "assets/img/projects/center-for-digital-narrative/05.jpg", alt: "Workshop at the Center for Digital Narrative, 2024" }
+    ],
     summary: "A Norwegian Centre of Excellence at the University of Bergen that studies digital narrative, where Dr. Fan is Associate Professor II.",
     description: [
       "The [Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger) at the University of Bergen, Norway, is a Centre of Excellence funded by the Research Council of Norway (2023–2033). It studies how digital narratives, from electronic literature and games to AI-generated stories, shape and are shaped by technology and culture.",
@@ -863,7 +1027,11 @@ SITE.projects = [
     ledBy: "Marcello Vitali-Rosati (Département des littératures de langue française, Université de Montréal)",
     role: "Co-Applicant; Axis Director",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/revue-3-0/main.jpg",
+    imageAlt: "Revue 3.0 logo, French",
+    gallery: [
+      { src: "assets/img/projects/revue-3-0/01.jpg", alt: "Revue 3.0 logo, English" }
+    ],
     summary: "An international partnership on the future of scholarly journals and digital publishing in the humanities and social sciences.",
     description: [
       "[Revue 3.0](https://revue30.org/) is an international research partnership, led from the Université de Montréal, that studies and experiments with the future of scholarly journals in the humanities and social sciences: how research is written, shared, and discovered in digital environments. Dr. Fan is a Co-Applicant on its SSHRC Partnership Grant and an Axis Director."
@@ -884,7 +1052,8 @@ SITE.projects = [
     ledBy: "Shana MacDonald (Communication Arts) and Brianna I. Wiens (English), University of Waterloo",
     role: "Co-Applicant, SSHRC Partnership Development Grant (2024), when the network was called DigFemNet",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/signal/main.jpg",
+    imageAlt: "SIGNAL Network banner",
     summary: "Strategies for Intersectional Gender-Justice, Networked Action, and Liberation: a feminist network countering technology-facilitated gender-based violence and digital inequity.",
     description: [
       "The [SIGNAL Network](https://uwaterloo.ca/signal-network/) (Strategies for Intersectional Gender-Justice, Networked Action, and Liberation) counters technology-facilitated gender-based violence, online radicalization, polarization, and digital inequity through feminist, queer, anti-racist, and equity-driven approaches. It is co-directed by Shana MacDonald and Brianna I. Wiens at the University of Waterloo.",
@@ -905,7 +1074,8 @@ SITE.projects = [
     ledBy: "Kimberley McLeod (School of Theatre, English, and Creative Writing, University of Guelph)",
     role: "Collaborator",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/date-a-model/main.jpg",
+    imageAlt: "Date a Model logo",
     summary: "A performance research project on the gendered scripts built into AI companions.",
     description: [
       "[Date a Model](https://www.dateamodel.ca/home) is a performance research project that examines the performative and affective sides of human-AI interaction, especially as they relate to gender. Through feminist intervention and improvisation, it engages critically and creatively with the gendered scripts built into the design and use of AI companions. It is funded by a SSHRC Insight Development Grant (2026–2028)."
@@ -925,7 +1095,8 @@ SITE.projects = [
     ledBy: "Marcel O’Gorman (Director; English) and Jennifer Whitson (Interim Director; Sociology and Legal Studies), University of Waterloo",
     role: "Inaugural member; Co-Organizer, Responsible AI Symposium",
     collaborators: "",
-    image: "",
+    image: "assets/img/projects/arts-ai-task-force/main.jpg",
+    imageAlt: "Arts AI Task Force banner",
     summary: "Responding to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts through programming, resources, events, and curriculum.",
     description: [
       "The [Arts AI Task Force](https://uwaterloo.ca/arts-ai/about-arts-ai/arts-ai-task-force) listens to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts and responds through new programming, resources, events, and curriculum. Dr. Fan joined as an inaugural member in 2025.",

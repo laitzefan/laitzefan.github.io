@@ -299,6 +299,8 @@
   };
 
   /* One group of project cards as a row that scrolls sideways, with arrow buttons for mouse users. */
+  /* A sideways-scrolling strip of photos, with the same arrow buttons as the project rows. */
+  const photoRow = (id, title, photos) => `<div class="type-group photo-group" id="${esc(id)}"><div class="type-top"><h2 class="small type-head" id="${esc(id)}-h">${esc(title)}</h2><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll photos back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll photos forward</span></button></div></div><ul class="photo-strip" aria-labelledby="${esc(id)}-h">${photos.map((f) => `<li><button type="button" class="photo-open" data-credit="${esc(f.credit || "")}"><img src="${esc(f.src)}" alt="${esc(plain(f.alt || ""))}" loading="lazy"><span class="visually-hidden"> (enlarge)</span></button></li>`).join("")}</ul></div>`;
   const typeRow = (g, ps, id) => `<div class="type-group" id="${esc(id)}"><div class="type-top"><h3 class="type-head" id="${esc(id)}-h">${esc(g.title)} <span class="type-count">(${ps.length})</span></h3><div class="row-btns" hidden><button type="button" class="row-btn" data-dir="-1"><span aria-hidden="true">←</span><span class="visually-hidden">Scroll ${esc(g.title)} back</span></button><button type="button" class="row-btn" data-dir="1"><span aria-hidden="true">→</span><span class="visually-hidden">Scroll ${esc(g.title)} forward</span></button></div></div>${g.description ? `<p class="res-note">${rich(g.description)}</p>` : ""}<ul class="project-grid swipe-row" aria-labelledby="${esc(id)}-h">${ps.map((p) => projectCard(p, true)).join("")}</ul></div>`;
   const byStart = (a, b) => Number((String(b.years || "").match(/\d{4}/) || [0])[0]) - Number((String(a.years || "").match(/\d{4}/) || [0])[0]);
 
@@ -331,7 +333,8 @@
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
-      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
+      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}
+      ${list(eng.photos).length ? photoRow("impact-photos", "Photos", eng.photos) : ""}`)]);
     return head("Research", D.researchIntro) +
       parts.map((x) => x[2]).join("") +
       `<section class="wrap wide-sec res-sec res-cv"><p>For a complete record of publications, grants, talks, and service, see the <a class="inline-link" href="cv.html">CV</a>.</p></section>`;
@@ -384,13 +387,14 @@
     ].filter(([, v]) => v);
     return `<article>
       ${head(p.title, "", (g && g.page === "networks" ? `<a class="back" href="networks.html"><span aria-hidden="true">←</span> Networks</a>` : `<a class="back" href="research.html#projects"><span aria-hidden="true">←</span> All research</a>`), p.years ? `<p class="when">${esc(p.years)}</p>` : "")}
-      ${p.image ? `<div class="wrap" style="margin-bottom:clamp(2rem,4vw,3rem)"><div class="project-img"><img src="${esc(p.image)}" alt="${esc(p.imageAlt || "")}"></div></div>` : ""}
+      ${p.image ? `<div class="wrap" style="margin-bottom:clamp(2rem,4vw,3rem)"><div class="project-img"><button type="button" class="photo-open" data-credit="${esc(p.imageCredit || "")}"><img src="${esc(p.image)}" alt="${esc(plain(p.imageAlt || ""))}"><span class="visually-hidden"> (enlarge)</span></button></div></div>` : ""}
       <section class="wrap"><div class="split">
         <h2 class="visually-hidden">About this project</h2>
         <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
         <div class="prose">${list(p.description).length ? paras(p.description) : `<p>${rich(p.summary)}</p>`}</div>
       </div></section>
       ${list(p.outputs).length ? wide("outputs", "Selected outputs", `<ul class="plain-list arrow-list">${p.outputs.map((o) => `<li><p>${rich(o)}</p></li>`).join("")}</ul>`, true) : ""}
+      ${list(p.gallery).length ? `<section class="wrap wide-sec">${photoRow("photos", "Photos", p.gallery)}</section>` : ""}
     </article>`;
   };
 
@@ -630,11 +634,63 @@
     });
   };
   if (page === "search") initSearch();
+  /* Enlarged photos: clicking a photo (in a photo strip or at the top of a project page) opens it over a
+     dimmed page, with its credit underneath. Left and right arrow keys or the on-screen arrows move through
+     the strip; clicking the photo again, clicking outside it, the close button, or Escape closes it. */
+  {
+    const opens = document.querySelectorAll(".photo-open");
+    if (opens.length) {
+      const dlg = document.createElement("dialog");
+      dlg.className = "lightbox";
+      dlg.setAttribute("aria-label", "Enlarged photo");
+      dlg.innerHTML = `<button type="button" class="lb-btn lb-close"><span aria-hidden="true">✕</span><span class="visually-hidden">Close</span></button>
+        <button type="button" class="lb-btn lb-prev"><span aria-hidden="true">←</span><span class="visually-hidden">Previous photo</span></button>
+        <figure class="lb-fig"><img alt=""><figcaption></figcaption></figure>
+        <button type="button" class="lb-btn lb-next"><span aria-hidden="true">→</span><span class="visually-hidden">Next photo</span></button>
+        <p class="lb-count" aria-live="polite"></p>`;
+      document.body.append(dlg);
+      const img = dlg.querySelector("img"), cap = dlg.querySelector("figcaption"), count = dlg.querySelector(".lb-count");
+      const prev = dlg.querySelector(".lb-prev"), next = dlg.querySelector(".lb-next");
+      let set = [], at = 0, opener = null;
+      const show = (i) => {
+        at = (i + set.length) % set.length;
+        const b = set[at], src = b.querySelector("img");
+        img.src = src.currentSrc || src.src;
+        img.alt = src.alt;
+        cap.innerHTML = emph(b.dataset.credit || "");
+        cap.hidden = !b.dataset.credit;
+        count.textContent = set.length > 1 ? `${at + 1} of ${set.length}` : "";
+        prev.hidden = next.hidden = set.length < 2;
+      };
+      const close = () => { if (dlg.open) dlg.close(); };
+      opens.forEach((b) => b.addEventListener("click", () => {
+        const strip = b.closest(".photo-strip");
+        set = strip ? [...strip.querySelectorAll(".photo-open")] : [b];
+        opener = b;
+        show(set.indexOf(b));
+        document.documentElement.classList.add("lb-on");
+        dlg.showModal();
+      }));
+      dlg.addEventListener("close", () => {
+        document.documentElement.classList.remove("lb-on");
+        if (opener) { opener.focus(); opener.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+      });
+      prev.addEventListener("click", () => show(at - 1));
+      next.addEventListener("click", () => show(at + 1));
+      dlg.querySelector(".lb-close").addEventListener("click", close);
+      dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target === img || e.target.classList.contains("lb-fig")) close(); });
+      dlg.addEventListener("keydown", (e) => {
+        if (set.length < 2) return;
+        if (e.key === "ArrowLeft") { e.preventDefault(); show(at - 1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); show(at + 1); }
+      });
+    }
+  }
   /* Research page: each project type is a row that scrolls sideways. The arrow buttons (for mouse users)
      show only when a row has more cards than fit, and dim at either end. */
   {
     document.querySelectorAll(".type-group").forEach((g) => {
-      const row = g.querySelector(".swipe-row"), box = g.querySelector(".row-btns");
+      const row = g.querySelector(".swipe-row, .photo-strip"), box = g.querySelector(".row-btns");
       if (!row || !box) return;
       const [back, fwd] = box.querySelectorAll(".row-btn");
       const update = () => {
@@ -645,6 +701,7 @@
       };
       box.addEventListener("click", (e) => { const b = e.target.closest(".row-btn"); if (b) row.scrollBy({ left: Number(b.dataset.dir) * row.clientWidth * 0.9, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
       row.addEventListener("scroll", update, { passive: true });
+      row.querySelectorAll("img").forEach((i) => i.addEventListener("load", update));
       window.addEventListener("resize", update);
       update();
     });
