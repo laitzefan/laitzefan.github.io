@@ -332,9 +332,9 @@
     }
     if (list(eng.columns).length || list(eng.figures).length) parts.push(["engagement", title("engagement", "Policy, partners, and the public"), sec("engagement", "engagement", "Policy, partners, and the public",
       `${figs(list(eng.figures))}
+      ${list(eng.photos).length ? photoRow("impact-photos", "Photos", eng.photos) : ""}
       <div class="eng-grid">${list(eng.columns).map((c) => `<div><h3>${esc(c.title)}</h3><ul class="eng-list">${list(c.items).map((i) => `<li>${rich(i)}</li>`).join("")}</ul></div>`).join("")}</div>
-      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}
-      ${list(eng.photos).length ? photoRow("impact-photos", "Photos", eng.photos) : ""}`)]);
+      ${list(eng.links).length ? `<p class="eng-links">${eng.links.map((l) => `<a class="pill" href="${esc(l.href)}">${esc(l.text)}</a>`).join("")}</p>` : ""}`)]);
     return head("Research", D.researchIntro) +
       parts.map((x) => x[2]).join("") +
       `<section class="wrap wide-sec res-sec res-cv"><p>For a complete record of publications, grants, talks, and service, see the <a class="inline-link" href="cv.html">CV</a>.</p></section>`;

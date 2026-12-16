@@ -666,11 +666,10 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .lb-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .lb-btn[hidden] { display: none; }
 .lb-close { top: 1rem; right: 1rem; }
-.lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
-.lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+.lb-prev { top: 1rem; right: 7.5rem; }
+.lb-next { top: 1rem; right: 4.25rem; }
 .lb-count { position: fixed; bottom: 0.75rem; left: 0; right: 0; margin: 0; text-align: center; font-size: 0.85rem; color: #d9d9d9; }
 @media (max-width: 34rem) {
   .lb-fig { padding: 3.75rem 0.75rem 4.5rem; }
-  .lb-prev, .lb-next { top: auto; bottom: 0.6rem; transform: none; }
-  .lb-count { bottom: 1.4rem; }
 }
+.photo-group + .eng-grid { margin-top: 2.5rem; }
