@@ -142,7 +142,7 @@
     const href = n.url || (page === "news" || noLink ? "" : "news.html");
     return `
     <li class="card">${href ? `<a href="${esc(href)}">` : "<div>"}
-      <div class="img">${art(plain(n.title))}</div>
+      <div class="img">${visual(n.image, plain(n.title), n.imageAlt)}</div>
       <p class="when">${dateRange(n)}${n.time ? `, ${esc(n.time)}` : ""}</p>
       <h3 class="t">${emph(n.title)}</h3>
       ${n.location ? `<p class="sub">${esc(n.location)}</p>` : ""}
