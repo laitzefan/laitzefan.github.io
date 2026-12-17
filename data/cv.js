@@ -215,22 +215,6 @@ Total funding as Principal Investigator: $1,571,734 CAD
 - [2] *across & beyond – A Transmediale Reader on Post-Digital Practices, Concepts and Institutions,* edited by Ryan Bishop, Kristoffer Gansing, Jussi Parikka, and Elvia Wilk. *Theory, Culture and Society*, 2018, n.p. Refereed.
 - [1] *Track Changes: A Literary History of Word Processing,* by Matthew G. Kirschenbaum. *Papers of the Bibliographical Society of Canada* vol. 55, no. 1, 2017, pp. 136-139. Solicited.
 
-## Works in Progress
-
-### Refereed Academic Works
-
-Journal article: Fan, Lai-Tze, Tatum Weicker, and Cecilia A.W. Martin. “Access and the API Economy: On the Downfall of AI Assistants; on the Rise of LLMs.” Submitted to *The International Journal of Communication*.
-Journal article: Jin Sol Kim, Amanda Yu, and Lai-Tze Fan. “A Means to an End? Ethical Methdologies for Ethical Facial Recognition Technologies.” Submitted to *IEEE Technology & Society Magazine.*
-Manuscript: Fan, Lai-Tze. *Unseen Hands: The Gendered Design of Technologies from Typewriters to A.I. Digital Assistants.* To be submitted to MIT Press. Researching and writing.
-Journal article: Fan, Lai-Tze, Ashley Rose Mehlenbacher, Makhan Virdi, Justin Steinburg, Jin Sol Kim, Kari Weaver, Kate Mercer, Kelly Grindrod, Carla Fehr, Anindya Sen, Mary Wells, Donna Strickland. “AI, Misinformation, and Trust—or, How to Facilitate Public Trust in Generative AI Systems.” To be submitted to *AI & Society.*
-Journal article: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Quantum Literacy+: Enhanced Understandings of Quantum Entanglement through Visualization, Experiential Learning, and Immersion in a VR Experiment.”
-
-## Research Tools
-
-  *Projects that have been funded or published may appear in other areas of the CV.*
-
-- [1] Retrieval augmented generation (RAG) system: Anat, Alisha, Jin Sol Kim, Caroline Huang, Elliot Creager, and Lai-Tze Fan. PRRISM: Policy Retrieval, Research, and Information Synthesis Model. 2026.
-
 ## Research-Creation & Artistic Works
 
   *Projects that have been funded or published may appear in other areas of the CV.*
@@ -632,65 +616,75 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **F 2015/16** Media Studies: From the “Old” to the Digital (06.008.0032)
 - **F 2015/16** *Schriftliche Textproduktion* (Composition in English) (06.008.0013)
 
-### York University, Teaching Assistant. *Department of Communication and Media Studies*
-
-- **F/W 2013/14** Introduction to Communications (COMN 1000). Instructor: Prof. David Skinner
-- **S 2013** Television and Culture (COMN 3751). Instructor: Dr. Robert Gill
-- **S 2013** Television and Communication (COMN 3750). Instructor: Dr. Robert Gill
-- **F/W 2012/13** Media, Culture, and Society (COMN 2700). Instructor: Prof. Natalie Coulter
-- **F/W 2011/12** Introduction to Communications (COMN 1310). Instructor: Prof. David Skinner
-
-### Wilfrid Laurier University, Teaching Assistant. *Department of English and Film Studies*
-
-- **W 2010** Film and Genre (FS 103). Instructor: Prof. Phillipa Gates
-- **F 2009** Film and Narrative (FS 102). Instructor: Prof. Katherine Spring
-
-### Instructor and Private Tutor
-
-- **08/2010–06/2011** Rainbow Learning Centre. Toronto, Canada. Subjects: English literature, TOEFL (Test of English as a Foreign Language)
-Languages of instruction: English and Cantonese
-
 ## Supervision and Committee Work
 
-*Names of supervised students and postdoctoral fellows are listed with their permission. Add them here.*
+### Postdoctoral Supervision
+
+- **2025–2027** Dr. Kiera Obbard, “Relatability is the New Sentimentality: The Feminization and Denigration of Women’s Writing, Cultural Production and Labour, and Publishing Technologies.” Departments of Sociology and English, University of Waterloo. Funded by a SSHRC Postdoctoral Fellowship Grant.
+- **2025–2027** Dr. Jin Sol Kim, “Interdisciplinary Approaches toward Responsible Facial Recognition AI: Developing Technical, Ethical, and Regulatory Recommendations for Policymaking in Canada.” Departments of Sociology and Electrical and Computer Engineering, University of Waterloo. Funded by a SSHRC Insight Grant.
+- **2025–2026** Dr. Karmvir Padda, “Platform Governance and Gendered Misinformation.” Digital Policy Hub, Centre for International Governance Innovation (CIGI). Funded by CIGI and the Mitacs Accelerate Research Program.
+  - 2026–: SSHRC Postdoctoral Fellow, Department of Sociology, University of Toronto, Canada.
+- **2025–2026** Dr. Michael Iantorno, “Longplay: Cultivating Economically Sustainable Game Studios in Canada.” Departments of Sociology, Communication Arts, and English, University of Waterloo. Funded by the Baby Ghosts non-profit organization and the Mitacs Accelerate Research Program.
+  - 2026–: Assistant Professor of Critical and Creative Industries, University College Dublin, Ireland.
+- **2024–2026** Dr. Paula Nuñez de Villavicencio, “Trust in Research Undertaken in Science and Technology.” Departments of English and Mechanical and Mechatronics Engineering, University of Waterloo. Funded by a Provost Interdisciplinary Scholar Fellowship.
+  - 2026–: Limited Term Appointment Assistant Professor of AI, Department of Communications, Wilfrid Laurier University, Canada.
+
+### Doctoral Supervision
+
+- **2026** Serinha Murgorgo, “Operationalising Responsible AI Principles in Organisations.” International visiting PhD Candidate from the Norwegian University of Science and Technology, Norway.
+- **2026** René González Medina, “The Configuration of Artificial Intelligence Policy in Chile.” International visiting PhD Candidate from Universidad Alberto Hurtado, Chile.
+- **2025–present** Yan Qiu, “Chinese Newcomers’ Digital Identities Under Siege in Canada: Algorithmic Misrepresentation, Societal Fragmentation, and the Crisis of Trust.” Department of Sociology and Legal Studies, University of Waterloo.
+- **2023–present** Jasmine Mattey, “‘Dear Africa/You have many narratives’: Emerging Forms of E-Literature Beyond the South African Novel.” Department of Linguistic, Literary, and Aesthetic Studies, University of Bergen, Norway. Co-supervised with Jill Walker Rettberg and Tasnim Qutait (SOAS, UK). Funded by the Norway SFF Scheme.
+- **2019–present** Rebecca Anderson, “Being There: Tracing Media and Modal Immersion through Aesthetics, Interface, and Embodiment.” Department of English, University of Waterloo. Co-supervised with CRC Ashley Rose Mehlenbacher. Funded by SSHRC and OGS.
+- **2021–2025** Dr. Jin Sol Kim, “Fade to White: Constructions of Racial Subjectivity in (Digital) Photography.” Department of English, University of Waterloo. Co-supervised with Aimée Morrison. Funded by SSHRC and OGS. Defended 20 October 2025.
+- **2019–2025** Dr. Kem-Laurin Lubin, “Ethotic Heuristics in Artificial Intelligence: A Rhetorical Framework for Guiding Responsible Data Design Praxis in Healthcare and Surveillance.” Department of English, University of Waterloo. Co-supervised with Randy Harris. Funded by OGS (part-time student; not eligible for SSHRC). Defended 21 November 2025.
+  - 2026–: Postdoctoral Fellow, Digital Policy Hub, Centre for International Governance Innovation, Canada.
+
+### Doctoral Committees
+
+- **2025–present** Justin Lahey, “Addressing Demographic Bias in Facial Recognition Technology: A Framework Analysis of Key Epistemic Views.” Department of Sociology and Legal Studies, University of Waterloo.
+- **2022–present** Jessica K. Gill, “Mapping a History of #HighSchoolToo.” Department of Sociology and Legal Studies, University of Waterloo. Funded by OGS.
+- **2022–present** Stacey Colliver, “Democratizing Online Communities and Content Moderation.” Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS.
+- **2019–present** Jonathan Baltrusaitis, “Space, Time and Story: Cultural Memory in Civic Spaces and Narrative Opportunities of Locative Augmented Reality.” Department of English, University of Waterloo.
+- **2019–present** Alexander Fleck, “Blackbox Design and Consumer Electronics: Understanding Video Game Platforms through Community Engagement.” Department of English, University of Waterloo.
+- **2021–2025** Dr. Jerika Sanderson, “Investigating Representations of Biovalue in Science Journalism and Science Fiction.” Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 10 December 2025.
+- **2024–2025** Dr. Karmvir Padda, “Misogyny and Extremism Across Forums, Podcasts, and Manifestos: A Mixed-Methods Study.” Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS. Defended 1 December 2025.
+- **2016–2024** Dr. Kenneth Alba, “Literary Informatics.” Department of English, Boston University, United States. Funded by the MIT Funk Fellowship. Defended 2 December 2024.
+- **2020–2024** Dr. Shannon Lodoen, “Subjectivity Under the Smartphone: The Rhetorical Construction of Subjects through Digital Communications Technology.” Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 28 June 2024.
+
+### Doctoral Area and Comprehensive Exams
+
+- **2025** Saf Al-Amry, Area Exam in “Educational and Parenting with New Technologies and Media.” Chair of Committee. Department of Sociology and Legal Studies, University of Waterloo.
+- **2024** Saf Al-Amry, Area Exam in “Educational Reform and Technological Advancement.” Department of Sociology and Legal Studies, University of Waterloo.
+- **2021** Tabinda Khan, Area Exam in “Discourse Analysis.” Department of English, University of Waterloo.
+- **2019** Valerie Uher, Area Exam in “Discourse Analysis.” Department of English, University of Waterloo.
+
+### Master’s Supervision
+
+- **2026–present** Amy Lim. Thesis. School of Public Health, University of Waterloo.
+- **2025–present** Ambreesh Parthasarathy. Thesis. Department of Electrical and Computer Engineering, University of Waterloo. Co-supervised with Elliot Creager.
+- **2025–present** Brooke Sutcliffe. Major Research Paper. Department of Sociology and Legal Studies, University of Waterloo.
+- **2025–present** Hannah Vines. Thesis. Department of Sociology and Legal Studies, University of Waterloo. Co-supervised with Galen Watts.
+- **2022** Stefani Starivlah, “What are Virtual YouTubers (Vtubers)?: Toward an Embodied Internet of Technology, Transcendence, and the Transhuman.” Major Research Project. Department of English, University of Waterloo.
+- **2021** Rafia Moienuddin Qaisar, “Artificial Intelligence and Cyborg Feminism: Reimagining the Posthuman Techno-Bodies in *Ex Machina* and *Westworld*.” Major Research Project. Department of English, University of Waterloo.
+- **2021** Brandon Petryna, “Animated Life Writing.” Major Research Project. Department of English, University of Waterloo. Co-supervised with KC Collins, Carleton University.
+- **2021** Neha Ravella, “‘Found’ Data: Provenance and Resilience.” Major Research Project. Department of English, University of Waterloo. Co-supervised with CRC Ashley Rose Mehlenbacher.
+
+### Master’s Committees
+
+- **2020** Marion Gruner, “Reader Worlds: Constructing Context with Google Tour Builder.” Major Research Project. Department of English, University of Waterloo.
+
+### Master’s Defences and Reviews
+
+- **2021** External reviewer for Angus Dunn, Julie Niu, and Meghan Won. M.Arch Thesis Research and Design Studio (proposal review). School of Architecture, University of Waterloo.
+
+### Undergraduate Thesis Supervision
+
+- **2025–present** Liam MacArthur, “MindMate: Mental Health Education and Resources for Athletes.” Thesis. Department of Knowledge Integration, University of Waterloo.
 
 ### Other Supervision and Mentorship Roles
 
 - **01/2022** Schulich Leader Scholarship “Luminary” (Mentor), University of Waterloo.
-- **07/2026** Communihacks non-profit organization (student-led), Greater Waterloo Region
-
-## Major Awards and Honours—Shortlists and Nominations
-
-- **2015** Fulbright Traditional Student Award (Association) Shortlist *Nominated by the Fulbright Canada Adjudication Committee* Supervisor: Distinguished Professor Alan Liu (UCSB)
-- **2014** Fulbright Traditional Student Award (Association) Shortlist *Nominated by the Fulbright Canada Adjudication Committee* Supervisor: Distinguished Professor Alan Liu (UCSB)
-- **2013** American Comparative Literature Association Nominee Horst Frenz Best Graduate Student Paper Prize (Association)
-- **2012** Vanier Canada Graduate Scholarship (SSHRC) (National) Shortlist
-- **2010** Wilfrid Laurier University: Department candidate for the Governor General’s Gold Medal (Institutional)
-
-## Additional Awards and Grants
-
-- **2019** Canadian Federation for the Humanities and Social Sciences: 2000 CAD Aid for Interdisciplinary Sessions Fund
-- **2017** Oxford University Global Ecosystem Challenge: Montréal division Winner *(with Breathing Games)*
-- **2016** Digital Humanities Summer Institute: Tuition Scholarship 800 CAD
-- **2015** Canadian Media Research Consortium: Research Grant 250 CAD
-- **2015** MLA: Travel Grant 400 USD
-- **2014** York University: Provost Prize Research Grant 1000 CAD
-- **2014** Ontario Graduate Scholarship 15,000 CAD *Declined in favour of the Provost Dissertation Prize*
-- **2014** Communication and Culture GSA: Event Fund 300 CAD
-- **2014** York University: Graduate Development Fund 200 CAD
-- **2013** Ontario Graduate Scholarship 15,000 CAD
-- **2013** University of Göttingen: Travel Grant 1000 EURO
-- **2013** York University: Graduate Development Fund 300 CAD
-- **2013** York University: Faculty of Graduate Studies Bursary 370 CAD
-- **2013** CUPE 3903: Graduate Bursary 250 CAD
-- **2012** York University: Faculty of Graduate Studies Bursary 600 CAD
-- **2012** CUPE 3903: Graduate Bursary 300 CAD
-- **2011** Ontario Graduate Scholarship 15,000 CAD
-- **2011** NeMLA: Graduate Student Caucus Travel Award 175 USD
-- **2010** University of Montréal: English Graduate Students Society Finalist paper competition
-- **2009** Wilfrid Laurier University: Graduate Scholarship 3000 CAD
-- **2009** York University: Academic Achievement Award
-- **2008** York University: Academic Achievement Award
 
 ## Service to the Profession
 
@@ -761,46 +755,6 @@ Languages of instruction: English and Cantonese
 - **09/2009–09/2010** Advocacy and Student Issues Committee, Graduate Students’ Association, Wilfrid Laurier University.
 - **09/2009–05/2010** Master’s Representative to the Department-in-Council, Department of English and Film Studies, Wilfrid Laurier University.
 
-### Conference Service
 
-- **03/2026** Abstract Peer-Review Reader, Canadian Society of Digital Humanities. 5 abstracts.
-- **03/2025** Abstract Peer-Review Reader, 2025 Meeting of the Electronic Literature Organization. 20 abstracts.
-- **05/2024** Abstract Peer-Review Reader, 2024 ACM Hypertext Conference. 3 abstracts.
-- **02/2024** Abstract Peer-Review Reader, 2024 Meeting of the Electronic Literature Organization. 6 abstracts.
-- **02/2023** Abstract Peer-Review Reader, Canadian Society for Digital Humanities. Congress 2023 of the Humanities and Social Sciences. 1 abstract.
-- **12/2022** Abstract Peer-Review Reader, 2023 Meeting of the Electronic Literature Organization. 3 abstracts.
-- **03/2021** Abstract Peer-Review Reader, 2022 Meeting of the Electronic Literature Organization. 2 abstracts.
-- **02/2020** Abstract Peer-Review Reader, 2021 Meeting of the Electronic Literature Organization. 4 abstracts.
-- **04/2019** Session Chair, “Agency, Emotion, Performance.” “The Nature of Experiment: Intelligence, Life, and the Human” Conference, University of Waterloo.
-- **01/2019** Abstract Peer-Review Reader, Canadian Society for Digital Humanities. Congress 2019 of the Humanities and Social Sciences. 4 abstracts.
-- **01/2018** Abstract Peer-Review Reader, Canadian Society for Digital Humanities. Congress 2018 of the Humanities and Social Sciences. 2 abstracts.
-- **01/2017** Abstract Peer-Review Reader, Canadian Society for Digital Humanities. Congress 2017 of the Humanities and Social Sciences. 5 abstracts.
-- **05/2016** Session Chair, “Mediating Literature: Cross-Temporal Text and Metadata Analysis.” Canadian Society for Digital Humanities. Congress 2016 of the Humanities and Social Sciences.
-- **01/2016** Abstract Peer-Review Reader, Canadian Society for Digital Humanities. Congress 2016 of the Humanities and Social Sciences. 4 abstracts.
-- **08/2015** Session Chair, “Partnering Digital Arts and Humanities to Teach Abstract Concepts in Literary Studies” panel. Digital Pedagogy Institute 2015: Improving the Student Experience. University of Toronto; Toronto Metropolitan University; Brock University.
-- **03/2015** Session Chair, “Performance, Film, and Culture” panel. “Intersections: Thresholds” Communication and Culture Graduate Student Conference, York and Toronto Metropolitan Universities.
-- **05/2014** Session Chair, “Remediating Literature: Multi-Layered Texts” panel. “Interface: Transmediating Culture” Conference, Institute for Comparative Studies in Literature, Art, and Culture, Carleton University.
-- **04/2014** Session Chair, “Thinking Thinking” panel. “Intersections: Thinking | Feeling” Communication and Culture Graduate Student Conference, York and Toronto Metropolitan Universities.
-- **12/2013** Abstract Peer-Review Reader, Association of Canadian College and University Teachers of English. Congress 2014 of the Humanities and Social Sciences. 3 abstracts.
-- **06/2013** Session Chair, “Temporalities of the Secular” panel. Association of Canadian College and University Teachers of English. Congress 2013 of the Humanities and Social Sciences.
-- **06/2013** Session Chair, “Unstable Times” panel. Association of Canadian College and University Teachers of English. Congress 2013 of the Humanities and Social Sciences.
-- **04/2013** Volunteer, 2013 Annual Meeting of the Humanities, Arts, Science, and Technology Advanced Collaboratory.
-- **04/2013** Session Chair, “Art, Politics, and Play” panel. “Intersections: Politics of Play” Communication and Culture Graduate Student Conference, York and Toronto Metropolitan Universities.
-- **09/2012–04/2013** Volunteer, “Politics of Play” Communication and Culture Graduate Student Conference, York and Toronto Metropolitan Universities.
-- **11/2012** Session Chair, “The Camera’s Eye” panel. 2012 Annual Meeting of the Canadian Association for American Studies.
-- **04/2012** Session Chair, “Action, Occupation, Change” panel. “Intersections: Occupation” Communication and Culture Graduate Student Conference, York and Toronto Metropolitan Universities.
-
-## Languages
-
-  - English, Cantonese – native speaker
-  - German, Mandarin – conversational; reading knowledge
-  - American Sign Language – conversational
-
-## Technical Skills
-
-  - Web development and platforms: HTML5, CSS, WordPress.com, WordPress.org, Alexa Skills Kit, Unity (basics)
-  - Coding: Markdown, Processing (beginner proficiency), JavaScript (beginner proficiency)
-  - Creative software and tools: Twine, ARIS, Inkle, Inform7, Arduino, Raspberry Pi
-  - Graphic design: Adobe Photoshop
 `
 };
