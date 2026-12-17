@@ -73,7 +73,7 @@ SITE.researchAreas = [
     text: "Responsible AI, informed public trust in science and technology, and critical AI literacy for students, educators, policymakers, and the public." },
   { id: "storytelling", title: "Digital storytelling, electronic literature, and research-creation",
     text: "Research-creation through digital art, design, installations, games, generative poetry, and collaborative and interactive storytelling." },
-  { id: "ai-creativity", title: "Digital storytelling, generative AI, and theories of creativity",
+  { id: "ai-creativity", title: "Generative AI, AI storytelling, machine textuality, and creativity",
     text: "How generative AI changes authorship, storytelling, and what counts as creative work." },
   { id: "publishing-pedagogy", title: "Digital publishing and pedagogy",
     text: "Open-access scholarly publishing, editing, and critical and creative teaching with digital tools." }
