@@ -140,16 +140,17 @@ SITE.researchEngagement = {
       "Delegate, Science Meets Parliament (2024), consulting Members of Parliament on AI governance",
       "Advisory group, AI Early Warning System working group, Public Health Agency of Canada",
       "Doctoral Research Supervisor, Digital Policy Hub, Centre for International Governance Innovation",
-      "Panelist on responsible AI and trust, AI & Freshwater Forum, Canada Water Agency (2026)"
+      "Panelist on responsible AI and trust, AI & Freshwater Forum, Canada Water Agency (2026)",
+      "Canadian International Council, panelist on AI and diplomacy at the Couchiching Conference (2024)"
     ] },
-    { title: "Partners and organizations", items: [
+    { title: "Industry, research, and community partners", items: [
       "Google, through the Future of Work Institute",
       "Cohere AI",
       "Communitech Hub, with responsible AI workshops for co-operative education students in its AI@Work program",
       "Canadian Association of Science Centres",
       "Royal Canadian Institute for Science",
-      "Canadian International Council, at the Couchiching Conference",
       "Amnesty International and UNICEF (University of Waterloo chapters)",
+      "The GLOCAL Foundation of Canada",
       "Perimeter Institute for Theoretical Physics",
       "Balsillie School of International Affairs, with the TRuST Network",
       "Centre for International Governance Innovation"
@@ -239,7 +240,6 @@ SITE.projects = [
       "The project is funded by a SSHRC Insight Grant (2025–2030), with earlier support from Waterloo.AI Nexus Seed Funding (2024–2025)."
     ],
     outputs: [
-      "Conference proceedings: Fan, Lai-Tze. [“Interdisciplinary Approaches to Data Equity and Responsible AI Design.”](https://doi.org/10.1109/ETHICS65148.2025.11098309) *Proceedings of the 2025 IEEE International Symposium on Ethics in Engineering, Science, and Technology (ETHICS)*. IEEE, 2025.",
       "Plenary: Fan, Lai-Tze. “Interdisciplinary Approaches to Responsible AI Development and Regulation.” Créativités artificielles: approches critiques de l’IA. CRIHN and Université Côte d’Azur. Nice and Cannes, France. 27 April 2026.",
       "Plenary: Fan, Lai-Tze. “Can Facial Recognition AI be both Racially Diverse and Ethical?: Interdisciplinary Approaches to Responsible AI Development and Regulation.” IEEE-ETHICS Conference. Northwestern University, Evanston, USA. 7 June 2025.",
       "Keynote: Fan, Lai-Tze. “AI and Ethics: Responsible Approaches to Data Collection.” Marilyn Rose Lecture: “AI and Ethics Symposium.” Brock University, Canada. 26 February 2025.",
@@ -274,12 +274,13 @@ SITE.projects = [
     summary: "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
     description: [
       "This project addresses a gap in the study of women’s labour in science and technology: the ways in which technologies associated with gendered labour are already, in fact, gendered by design—and have been so since the Industrial era.",
-      "By analyzing the gendered design of the Industrial-era typewriter (1870s to 1910s), this project will offer a better understanding of the gendering of technology that has persisted with personal computers (1970s to 1990s) and AI virtual assistants such as Apple’s “Siri,” Amazon’s “Alexa,” and Microsoft’s “Cortana” (2010 onward). In doing so, this project joins important conversations about the stories of historically marginalized and unseen women—including those in scholarly fields such as science and technology studies, gender studies, media studies, and STEM, as well as in public forums such as books, films, art, and social media."
+      "By analyzing the gendered design of the Industrial-era typewriter (1870s to 1910s), this project will offer a better understanding of the gendering of technology that has persisted with personal computers (1970s to 1990s) and AI virtual assistants such as Apple’s “Siri,” Amazon’s “Alexa,” and Microsoft’s “Cortana” (2010 onward). The research was funded by a SSHRC Insight Development Grant (2020–2023). In doing so, this project joins important conversations about the stories of historically marginalized and unseen women—including those in scholarly fields such as science and technology studies, gender studies, media studies, and STEM, as well as in public forums such as books, films, art, and social media."
     ],
     outputs: [
-      "Journal article: Fan, Lai-Tze. “Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.” *Digital Humanities Quarterly.* Special issue: “Critical Code Studies.” In press.",
+      "Grant: Principal Investigator, “Unseen Hands: A Material History of the Gendered Design of Technologies from Typewriters to AI Virtual Assistants.” SSHRC Insight Development Grant. 2020–2023.",
+      "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Special issue: “Critical Code Studies.”",
       "Keynote: Fan, Lai-Tze. “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
-      "Keynote: Fan, Lai-Tze. “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” *2021 Meeting of the international Electronic Literature Organization.* University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
+      "Keynote: Fan, Lai-Tze. [“Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.”](https://vimeo.com/555311411) *2021 Meeting of the international Electronic Literature Organization.* University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
       "Keynote: Fan, Lai-Tze. “An Electronic Room of One’s Own: Women and the History of Digital Storytelling.” Launch of the Collaborative Digital Research Space. University of Toronto, Mississauga, Canada. 2 March 2020."
     ],
     links: []
@@ -305,10 +306,10 @@ SITE.projects = [
       "This project asks how generative AI changes what it means to write and to create. It compares AI-generated and human-edited poetry, examines creative coding as a critical practice in the writing classroom, and argues that artistic process and context matter more than ever when AI can produce remarkable-looking outcomes on demand."
     ],
     outputs: [
+      "Keynote: Fan, Lai-Tze. [“Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.”](https://vimeo.com/555311411) 2021 Meeting of the international Electronic Literature Organization. University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
       "Book chapter: Fan, Lai-Tze. “Symbiotic Authorship: A Comparative Textual Criticism of AI-Generated and Human-Edited Poetry.” *ReRites: Responses*, edited by Stephanie Strickland, Anteism, 2019, pp. 57–64.",
       "Special issue: Spinosa, Dani, and Lai-Tze Fan, editors. [“Decoding Canadian Digital Poetics.”](project.html?id=decoding-canadian-digital-poetics) *electronic book review*. 7 February 2021.",
       "Plenary: Fan, Lai-Tze. “How does Access to AI impact Human Creativity and Humanistic Research?” 2024 Meeting of the Canadian Society for Digital Humanities. Congress 2024 of the Humanities and Social Sciences. 21 June 2024.",
-      "Keynote: Fan, Lai-Tze. “Access and Accessibility in Commercialized Platforms.” 2024 ELO UnConference: Access Works! 18 January 2024.",
       "Lecture: Fan, Lai-Tze. “Supports, gestes, écritures après l’intelligence artificielle.” Laboratoire Patrimoine, Littérature, Histoire. Université de Toulouse, France. 21 March 2025.",
       "Lecture: Fan, Lai-Tze. “AI Storytelling out of the Black Box.” Center for Digital Narrative, University of Bergen, Norway. 18 March 2025.",
       "Panelist: Fan, Lai-Tze. “Show Your Work!” Panel: “Authorship and the Human.” Intelligence Humanities: Authorship, Auctoritas, and Generative AI. Northwestern University, Chicago, USA. 19 November 2026.",
@@ -342,7 +343,7 @@ SITE.projects = [
     outputs: [
       "Book in development: Fan, Lai-Tze. [*Unseen Hands: The Gendered Design of Technologies from Typewriters to A.I. Digital Assistants*](project.html?id=unseen-hands). Monograph.",
       "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Third place, Best DH Short Publication, 2023 Digital Humanities Awards.",
-      "Keynote: Fan, Lai-Tze. “Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.” 2021 Meeting of the international Electronic Literature Organization. University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
+      "Keynote: Fan, Lai-Tze. [“Unseen Hands: On the Gendered Design of Virtual Assistants and the Limits of Creative AI.”](https://vimeo.com/555311411) 2021 Meeting of the international Electronic Literature Organization. University of Bergen, Norway, and Aarhus University, Denmark. 26 May 2021.",
       "Keynote: Fan, Lai-Tze. “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
       "Conference paper: Fan, Lai-Tze. “How ‘Dumb’ AI became Feminized: Methods in Uncovering the Gendered Design of Modern Technologies.” 2023 Colloque du CRIHN. Université de Montréal, Canada. 11 October 2023.",
       "Lecture: Fan, Lai-Tze. “Gendered by Design: Uncovering a Material History of Women in Technocapitalism.” University of Guelph, Canada. 23 March 2023.",
@@ -378,7 +379,6 @@ SITE.projects = [
       "Installation: Fan, Lai-Tze. [*e-Waste Peep Show; or, on Seeing and Not Wanting to be Seen*](project.html?id=e-waste-peep-show). 2018–2019.",
       "Game: Fan, Lai-Tze. [Open (Re)source](project.html?id=open-resource). 2016.",
       "Conference paper: Fan, Lai-Tze. “*e-Waste Peep Show*: The Aesthetics and Politics of Trash.” 2019 R-CADE Symposium, Rutgers University, Camden, USA. 19 April 2019.",
-      "Lecture: Fan, Lai-Tze. “Talking Trash: Creating the Research-Creation Project *e-Waste Peep Show*.” Critical Media Lab Speaker Series, University of Waterloo, Canada. 27 March 2019.",
       "Conference presentation: Fan, Lai-Tze. “Everyone’s IKEA Table: Re-Thinking Material Objects and Material Residue in Maker Culture.” Panel: “Beyond Making 2: Remaking, Counterfunctionality, and Crapentry.” 2018 Meeting of the Society of Literature, Science, and the Arts. Toronto, Canada. 16 November 2018.",
       "Conference presentation: Fan, Lai-Tze. “Smarter than ‘Smart’: Using Interactive Narratives to Represent the Life Cycles of Digital Devices.” Panel: “Narrative Palindromes I: Beginnings.” 2018 Meeting of the Electronic Literature Organization. University of Québec at Montréal, Canada. 15 August 2018."
     ]
@@ -445,10 +445,10 @@ SITE.projects = [
     ],
     outputs: [
       "Journal article: Mehlenbacher, Ashley Rose, Brad Mehlenbacher, Paula Nuñez de Villavicencio, Lai-Tze Fan, Justin Steinburg, Kari D. Weaver, Kieran O’Doherty, Makhan Virdi, Samantha B. Meyer, Mary Wells, and Donna Strickland. “Trust in Science: The Wicked Problem of Trust in Science and the Role of Rhetorical Problem Setting.” *POROI (Project on the Rhetoric of Inquiry)*. Accepted 2026.",
-      "Op-ed: Fan, Lai-Tze, Mary Wells, and Ashley Rose Mehlenbacher. “It’s easier than ever for bad actors to steal women’s faces – and even their voices. We must do more to prevent it.” *The Toronto Star*. 1 October 2024.",
+      "Op-ed: Fan, Lai-Tze, Mary Wells, and Ashley Rose Mehlenbacher. [“It’s easier than ever for bad actors to steal women’s faces – and even their voices. We must do more to prevent it.”](https://www.thestar.com/opinion/contributors/its-easier-than-ever-for-bad-actors-to-steal-womens-faces-and-even-their-voices/article_a46b2bf4-7aaf-11ef-bd0c-07598cce42f2.html) *The Toronto Star*. 1 October 2024.",
       "Symposium: Co-Chair, “TRuSTing Health Care in the Age of AI.” TRuST Scholarly Network and Balsillie School of International Affairs. 5 May 2026.",
-      "Public lecture: Fan, Lai-Tze, panelist. “Artificial Intelligence: Should It Be Trusted?” TRuST Scholarly Network Lecture Series. Perimeter Institute, Waterloo, Canada. 17 January 2024.",
-      "Panelist: Fan, Lai-Tze. “Trust Issues: Science, Skepticism, & Showing Up.” Royal Canadian Institute for Science and the Gairdner Foundation. 9 October 2025.",
+      "Public lecture: Fan, Lai-Tze, panelist. [“Artificial Intelligence: Should It Be Trusted?”](https://www.youtube.com/watch?v=NXZnX5k2m3A) TRuST Scholarly Network Lecture Series. Perimeter Institute, Waterloo, Canada. 17 January 2024.",
+      "Panelist: Fan, Lai-Tze. [“Trust Issues: Science, Skepticism, & Showing Up.”](https://www.youtube.com/watch?v=H7-NrDum03M) Royal Canadian Institute for Science and the Gairdner Foundation. 9 October 2025.",
       "Panelist: Fan, Lai-Tze. “Navigating Misinformation: Trust in Information in the Digital Age.” University of Waterloo Libraries Alumni Event. 3 October 2024.",
       "Panelist: Fan, Lai-Tze. “Trust in Research Undertaken in Science and Technology.” Canadian Youth STEM Conference. Waterloo, Canada. 15 June 2024.",
       "Grant: Principal Investigator, “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact.” University of Waterloo Global Futures Fund. 2026–2028."
@@ -481,7 +481,7 @@ SITE.projects = [
       "AI installation: Sunnyside Middle School students (Kitchener-Waterloo, Canada), Graham Baechler, Lai-Tze Fan, and Tatum Weicker. *Dreaming Ourselves Forward: The Sunnyside Wisdom Project.* Dream.AI art generator. 2024. Exhibited at Stanley Park Community Centre, Kitchener-Waterloo, Canada. 3–15 June 2024.",
       "Journal article: Lai-Tze Fan, Sunnyside Middle School students (2024 cohort), Graham Baechler, and Tatum Weicker. [“*Dreaming Ourselves Forward*: The Sunnyside Wisdom Project.”](https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html) *the digital review*, vol. 4. Special issue: “Augmenting Creativity.” 9 June 2024."
     ],
-    links: [{ label: "Read the article", url: "https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html" }]
+    links: [{ label: "Read the article", url: "https://thedigitalreview.com/issue04/sunnyside-wisdom/index.html" }, { label: "Original project website", url: "https://sites.google.com/wrdsb.ca/sunnysidewisdomproject/home" }]
   },
   {
     id: "critical-creative-dh",
@@ -510,18 +510,17 @@ SITE.projects = [
       "Related projects include Dr. Fan’s PhD dissertation on intermediality, [*The Intermedial*](project.html?id=the-intermedial), and the special issue [“Decoding Canadian Digital Poetics”](project.html?id=decoding-canadian-digital-poetics)."
     ],
     outputs: [
+      "Conference: Co-Chair, 2025 Meeting of the Electronic Literature Organization. University of Waterloo and York University, Canada. 10–13 July 2025.",
       "Journal article: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1-29. DOI: [http://doi.org/10.16995/dscn.285](http://doi.org/10.16995/dscn.285)",
       "Journal article: Didur, Jill, and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79–107. Special issue: “Geospatial Memory.”",
       "Journal article: Fan, Lai-Tze. “Writing while Wandering: Material and Spatial Contingency in Locative Media Narratives.” *Convergence: The International Journal of Research into New Media Technologies* vol. 23, no. 1, 2017, pp. 5–19. Special issue: “Writing Digital: Practice, Performance, Theory.”",
       "Journal article: Fan, Lai-Tze. “Moving through the Narrative: Spatial Form Theory and the Space of Electronic Literature.” *The Refractory: A Journal of Entertainment Media* vol. 21, 2012, n.p. Special issue: “Digital Cartography: Screening Space.”",
-      "Essay: Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. [“How to Design Games that Promote Racial Equity.”](https://electronicbookreview.com/essay/games-racial-equity/) *electronic book review*. Special issue: “Critical Making, Critical Design.” 12 September 2021.",
+      "Journal article: Fan, Lai-Tze, Kishonna L. Gray, and Aynur Kadir. [“How to Design Games that Promote Racial Equity.”](https://electronicbookreview.com/essay/games-racial-equity/) *electronic book review*. Special issue: “Critical Making, Critical Design.” 12 September 2021.",
       "Book chapter: Tschofen, Monique, Nataleah Hunter-Young, Lai-Tze Fan, and Dan Browne. “Reforming Critique: Critical Making as Method and Practice.” *Comparative Literature in Canada: Issues of Scholarship, Pedagogy and Publishing in the Contemporary Conjuncture*, edited by Susan Ingram and Irene Sywenky, Lexington Books, 2020, pp. 135–157.",
       "Keynote: Fan, Lai-Tze. “An Electronic Room of One’s Own: Women and the History of Digital Storytelling.” Launch of the Collaborative Digital Research Space. University of Toronto, Mississauga, Canada. 2 March 2020.",
-      "Conference presentation: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities.” Panel: “Reading and Narrativity.” Canadian Society for Digital Humanities and Association for Computers and the Humanities. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 2 June 2015.",
-      "Conference presentation: Fan, Lai-Tze. “Narrative versus Database: On Digital Narratives and Storytelling Today.” Panel: “Digital Stories.” Association of Canadian College and University Teachers of English. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 29 May 2015.",
+      "Conference presentation: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities.” Panel: “Reading and Narrativity.” Canadian Society for Digital Humanities and Association for Computers and the Humanities. Congress 2015 of the Humanities and Social Sciences. Ottawa, Canada. 2 June 2015. *Awarded the Alliance of Digital Humanities Organizations’ Lisa Lena Opas-Hänninen Young Scholar Prize (2015).*",
       "Workshop: Fan, Lai-Tze. “Twine as a Platform for Digital Storytelling.” Launch of the Collaborative Digital Research Space. University of Toronto, Mississauga, Canada. 2 March 2020.",
-      "Pedagogy grant: Fan, Lai-Tze. “Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.” Outcomes-Based Education Fund, Lingnan University, Hong Kong. 2018.",
-      "Award: Alliance of Digital Humanities Organizations, Lisa Lena Opas-Hänninen Young Scholar Prize. 2015."
+      "Pedagogy grant: Fan, Lai-Tze. “Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.” Outcomes-Based Education Fund, Lingnan University, Hong Kong. 2018."
     ],
     links: []
   },
@@ -869,6 +868,7 @@ SITE.projects = [
       "Dr. Fan led the HQP through creative applications of their engineering skill sets, collaboratively designing a VR application (made in Unity for Oculus headsets) of the phenomenon of quantum entanglement called *Find Yourself*."
     ],
     outputs: [
+      "Conference presentation: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Quantum Interaction and Literacy in *Find Yourself*: VR Modelling of Social and Ethical Responsibility.” 2023 Meeting of 4S: Society for Social Studies of Science. 9 November 2023.",
       "VR application: Fan, Lai-Tze, Lulu Liu, and Leslie Xin. *Find Yourself.* Funded by a University of Waterloo Institute of Quantum Computing “Quantum Quest Seed Grant.” Unity. July 2022. Dr. Fan’s role: PI, lead researcher, consulting UX designer.",
       "Project coverage: Wynn, Gabriella. [“Diverse quantum research aims to improve the accessibility and understanding of complex quantum concepts.”](https://uwaterloo.ca/transformative-quantum-technologies/blog/diverse-quantum-research-aims-improve-accessibility-and) Transformative Quantum Technologies, University of Waterloo."
     ],
@@ -1050,6 +1050,7 @@ SITE.projects = [
       "Dr. Fan has held a ten-year appointment as Associate Professor II at the Center since 2023, and is a Collaborator on its Centre of Excellence grant."
     ],
     outputs: [
+      "Workshop: Fan, Lai-Tze. “CDN Kimchi Workshop.” Center for Digital Narrative, University of Bergen, Norway. 21 August 2024.",
       "Grant: Collaborator, “Center for Digital Narrative.” Research Council of Norway, Centres of Excellence (SFF) Funding Scheme. 2023–2033. PIs: Scott Rettberg and Jill Walker Rettberg.",
       "Lecture: Fan, Lai-Tze. “AI Storytelling out of the Black Box.” Center for Digital Narrative, University of Bergen, Norway. 18 March 2025.",
       "Lecture: Fan, Lai-Tze. “How does Access to AI impact Human Creativity and Humanistic Research?” Center for Digital Narrative, University of Bergen, Norway. 23 August 2024."

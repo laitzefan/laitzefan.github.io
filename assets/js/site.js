@@ -229,6 +229,33 @@
 
   /* ---------- pages ---------- */
 
+  /* Outputs are listed newest first. Each one's date is the latest year it mentions
+     (for a range such as 2020–2023, its first year), with the month and day when given.
+     Outputs with the same date keep their order in the data file. */
+  const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+  const outputDate = (o) => {
+    const t = plain(o);
+    const re = /(?:(\d{1,2})\s+)?(?:(January|February|March|April|May|June|July|August|September|October|November|December)\s+)?\b((?:19|20)\d{2})\b(?:\s*[–-]\s*(?:(?:19|20)\d{2}|present)\b)?/gi;
+    let best = 0, m;
+    while ((m = re.exec(t))) {
+      const month = m[2] ? MONTHS.indexOf(m[2].toLowerCase()) + 1 : 0;
+      const key = Number(m[3]) * 10000 + month * 100 + (month && m[1] ? Number(m[1]) : 0);
+      if (key > best) best = key;
+    }
+    return best;
+  };
+  /* An output with no year (such as a "Role:" line) stays right after the output before it;
+     one with no year at the top of the list (such as a book in development) stays first. */
+  const byNewest = (items) => {
+    const groups = [];
+    list(items).forEach((o, i) => {
+      const d = outputDate(o);
+      if (!d && groups.length) groups[groups.length - 1].items.push(o);
+      else groups.push({ d: d || Infinity, i, items: [o] });
+    });
+    return groups.sort((a, b) => b.d - a.d || a.i - b.i).flatMap((g) => g.items);
+  };
+
   const pages = {};
 
   pages.home = () => {
@@ -388,7 +415,7 @@
         <dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
         <div class="prose">${list(p.description).length ? paras(p.description) : `<p>${rich(p.summary)}</p>`}</div>
       </div></section>
-      ${list(p.outputs).length ? wide("outputs", "Selected outputs", `<ul class="plain-list arrow-list">${p.outputs.map((o) => `<li><p>${rich(o)}</p></li>`).join("")}</ul>`, true) : ""}
+      ${list(p.outputs).length ? wide("outputs", "Selected outputs", `<ul class="plain-list arrow-list">${byNewest(p.outputs).map((o) => `<li><p>${rich(o)}</p></li>`).join("")}</ul>`, true) : ""}
       ${list(p.gallery).length ? `<section class="wrap wide-sec">${photoRow("photos", "Photos", p.gallery)}</section>` : ""}
     </article>`;
   };
