@@ -209,10 +209,10 @@ SITE.projects = [
       { src: "assets/img/projects/hands-in-the-stack/02.jpg", alt: "U&AI Lab members at a conference" },
       { src: "assets/img/projects/hands-in-the-stack/03.jpg", alt: "U&AI Lab members at a conference" }
     ],
-    summary: "An immersive VR game about the environmental and labour costs of AI hardware.",
+    summary: "An immersive VR application about the environmental and labour costs of AI hardware.",
     description: [
       "Drawing on the U&AI Lab’s research into the natural resources, unsustainable computing practices, and unethical labour behind AI hardware, *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain* responds to the design ideologies of planned obsolescence and obfuscation that keep these costs out of view. The research stems from Dr. Fan’s early work on e-waste, natural resources, and invisible labour, such as [*e-Waste Peep Show*](project.html?id=e-waste-peep-show).",
-      "The game was built in three stages: a visual storyboard translating research into narrative, an HTML proof of concept for play testing, and an immersive VR game built in Unity. Lab members first assessed how well the research translated into story, and 25 participants then evaluated the proof of concept through an anonymous survey on time spent in the game, narrative clarity, and knowledge gained. A final version is in progress."
+      "The application was built in three stages: a visual storyboard translating research into narrative, an HTML proof of concept for play testing, and an immersive VR application built in Unity. Lab members first assessed how well the research translated into story, and 25 participants then evaluated the proof of concept through an anonymous survey on time spent in the application, narrative clarity, and knowledge gained. A final version is in progress."
     ],
     outputs: [
       "VR application: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. U&AI Lab. June 2026.",
@@ -381,12 +381,12 @@ SITE.projects = [
     summary: "The natural resources, labour, and planned obsolescence behind computing and AI hardware.",
     description: [
       "This project traces the natural resources, labour, and planned obsolescence behind computing and AI hardware, and the design ideologies that keep those costs out of view. Dr. Fan combines reverse engineering of hardware and media infrastructure studies with research-creation, making games and installations that show audiences what is usually hidden.",
-      "It began with Dr. Fan’s research-creation on electronic waste, [Open (Re)source](project.html?id=open-resource) and [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), and continues in the U&AI Lab’s VR game [*Hands in the Stack*](project.html?id=hands-in-the-stack)."
+      "It began with Dr. Fan’s research-creation on electronic waste, [Open (Re)source](project.html?id=open-resource) and [*e-Waste Peep Show*](project.html?id=e-waste-peep-show), and continues in the U&AI Lab’s VR application [*Hands in the Stack*](project.html?id=hands-in-the-stack)."
     ],
     outputs: [
       "Book chapter: Fan, Lai-Tze. “From Screen to Silicon: Reverse Engineering the Computational Infrastructure of Nick Montfort’s *Round*.” *Digital Narrative Spaces: An Interdisciplinary Examination*, edited by Daniel Punday, Routledge, 2021, pp. 88–108.",
       "Book chapter: Fan, Lai-Tze. “*e-Waste Peep Show*: A Research-Creation Project on the (In)visibility of Technological Waste.” *Right Research: Modelling Sustainable Research Practices in the Anthropocene*, edited by Chelsea Miya, Oliver Rossier, and Geoffrey Rockwell, Open Book Publishers, 2021, pp. 257–273.",
-      "VR game: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. [*Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*](project.html?id=hands-in-the-stack). U&AI Lab, 2024–present. Tool demonstration at the 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.",
+      "VR application: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. [*Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*](project.html?id=hands-in-the-stack). U&AI Lab, 2024–present. Tool demonstration at the 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.",
       "Installation: Fan, Lai-Tze. [*e-Waste Peep Show; or, on Seeing and Not Wanting to be Seen*](project.html?id=e-waste-peep-show). 2018–2019.",
       "Game: Fan, Lai-Tze. [Open (Re)source](project.html?id=open-resource). 2016.",
       "Conference paper: Fan, Lai-Tze. “*e-Waste Peep Show*: The Aesthetics and Politics of Trash.” 2019 R-CADE Symposium, Rutgers University, Camden, USA. 19 April 2019.",
