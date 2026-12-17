@@ -17,10 +17,9 @@ window.SITE = window.SITE || {};
 SITE.biography = {
   lede: "",
   bio: [
-    "Lai-Tze Fan is an interdisciplinary researcher who combines media studies, science and technology studies, science communication, interactive storytelling, critical design, and research-creation to understand complex systems of technology and to communicate their benefits and risks.",
-    "Dr. Fan founded and directs the U&AI Lab, which studies the unseen social implications of AI. With Nobel Laureate Donna Strickland, she co-directs the TRuST Network, which focuses on public trust in science, technology, and health research. She is an Editor of *electronic book review* and *the digital review*, and she serves on the Board of Directors of the Electronic Literature Organization.",
-    "Dr. Fan also consults on AI. Internationally, she has advised the International Science Council and the United Nations Development and Environment Programmes. In Canada, she was a 2024 Science Meets Parliament delegate, consulting parliamentarians and federal policymakers on AI governance.",
-    "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), Waterloo’s Arts Award for Excellence in Research (2023), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015)."
+    "Lai-Tze Fan is an interdisciplinary researcher who combines media studies, science and technology studies, science communication, critical design, and research-creation to understand complex systems of technology and to communicate their benefits and risks.",
+    "Dr. Fan founded and directs the U&AI Lab, which studies the unseen social implications of AI, and co-directs the TRuST Network with Nobel Laureate Donna Strickland. She has advised the International Science Council and United Nations programmes on AI, and in 2024 she consulted federal policymakers as a Science Meets Parliament delegate.",
+    "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026) and the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022)."
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
   /* The photo beside the bio on this page (the home page uses the headshot in home.js). */
