@@ -502,7 +502,7 @@ SITE.projects = [
     type: "Research program",
     collaborators: "",
     image: "assets/img/projects/critical-creative-dh/main.jpg",
-    imageAlt: "Electronic Literature Organization gathering",
+    imageAlt: "Signature wall at ELO @25: Love Letters to Past and Futures, the 2025 Electronic Literature Organization conference",
     gallery: [
       { src: "assets/img/projects/critical-creative-dh/01.jpg", alt: "Artwork" },
       { src: "assets/img/projects/critical-creative-dh/02.jpg", alt: "Electronic Literature Organization gathering" },
