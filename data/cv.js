@@ -3,7 +3,7 @@
   The whole CV is the Markdown text between the two backticks (`) below. Edit it like a plain text file.
 
   How the text is laid out
-  - "## Heading" starts a section; each one is listed under “On this page”.
+  - "## Heading" starts a section. The “On this page” list is set under "toc", below these notes.
   - "### Heading" is a smaller heading inside a section.
   - "- " at the start of a line is an entry. If the entry starts with a date in **double asterisks**,
     the date shows in the left column: - **07/2025–present** Co-Director, ...
@@ -25,6 +25,21 @@ window.SITE = window.SITE || {};
 SITE.cv = {
   updated: "2026-12-17",
   lede: "",
+  /* The "On this page" list. Each link jumps to the CV heading named after "to" (write it exactly as in the text). */
+  toc: [
+    { label: "Appointments", to: "Professional Appointments" },
+    { label: "Education", to: "Education" },
+    { label: "Affiliations and Consultation", to: "Research Affiliations" },
+    { label: "Funding", to: "Research Funding" },
+    { label: "Awards and Honours", to: "Major Awards and Honours" },
+    { label: "Publications", to: "Publications" },
+    { label: "Research-Creation and Art", to: "Research-Creation & Artistic Works" },
+    { label: "Knowledge Mobilization", to: "Community Research & Knowledge Mobilization" },
+    { label: "Talks and Presentations", to: "Invited Talks – Solo" },
+    { label: "Organized Events", to: "Organized Conferences & Events" },
+    { label: "Teaching and Supervision", to: "Courses Taught" },
+    { label: "Service", to: "Service to the Profession" }
+  ],
   /* Students and trainees: their names get a dotted underline in the sections listed below.
      Add a "url" to link the name (for example, to a U&AI Lab profile). Write each way the name appears. */
   traineeNote: ["[[Dotted underline]]: student or trainee supervised by Dr. Fan.", "Names of U&AI Lab members link to their Lab profiles."],
