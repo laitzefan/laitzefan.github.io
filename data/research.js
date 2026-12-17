@@ -299,7 +299,7 @@ SITE.projects = [
   {
     id: "ai-writing-creativity",
     group: "research-projects",
-    areas: ["labour"],
+    areas: ["storytelling"],
     title: "AI, Writing, and Creativity",
     years: "2019–present",
     type: "Research program",
