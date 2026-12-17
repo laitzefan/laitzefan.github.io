@@ -436,7 +436,11 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **03/2017** Panelist: “Navigating Racialization in Academia.” Joint PhD in Communication Conference, Concordia University, Université de Montréal, and Université du Québec à Montréal, Canada. 27 March 2017.
 - **06/2015** Roundtable speaker: “Spaces of Translation in the Digital Episteme: Digital Humanities Approaches to Literature, the Environment, and the Archive.” Glendon Translation Research Summer School. Glendon College, York University, Canada. 23 June 2015.
 - **05/2014** Roundtable speaker: “Comparative Media Studies and the Parameters of the Literary.” Roundtable: “Comparative Literature, Today and Tomorrow.” Canadian Comparative Literature Association. Congress 2014 of the Humanities and Social Sciences. St. Catharines, Canada. 25 May 2014.
-CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)*
+
+## Conference Presentations
+
+*Solo-authored unless otherwise indicated.*
+
 - **01/2027** Kim, Jin Sol, Leah Govia, and Lai-Tze Fan. “Beyond Ethics: Redefining the Arts within the AI Boom.” International Conference on Arts & Humanities. Honolulu, Hawaii, USA. Forthcoming 9 January 2027.
 - **10/2026** Kim, Jin Sol, Alisha Anat, Caroline Huang, Deacon Sham, Elliot Creager, and Lai-Tze Fan. “From RAGs to Informational Riches: Using A Context-Based LLM to Inform Policymaking for Facial Recognition Systems.” 2026 Meeting of 4S: Society for Social Studies of Science. Toronto, Canada, October 2026.
 - **06/2025** Nguyen, Chloe, Jin Sol Kim, Lai-Tze Fan, and Elliot Creager. “Out of Sight, Out of Mind: Problems Perpetuated by Training on Facial Images Collected by De Facto Consent.” IEEE-ETHICS Conference. Northwestern University, USA. 7 June 2025.
@@ -497,7 +501,6 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 ## Poster or Tool Presentations
 
 - **10/2026** Tool demonstration: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.
-- **10/2026** Tool demonstration: Kim, Jin Sol, Alisha Anat, Caroline Huang, Elliot Creager, and Lai-Tze Fan. “From RAGs to Informational Riches: Using A Context-Based LLM to Inform Policymaking for Facial Recognition Systems.” 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.
 - **06/2025** Poster: Kim, Jin Sol, Amanda Yu, Chloe Nguyen, and Lai-Tze Fan. “Analyzing Technosolutionism in Image-Based Synthetic Data Companies.” IEEE-ETHICS Conference, Northwestern University, USA. 8 June 2025.
 - **03/2017** Poster: Balli, Fabio and Lai-Tze Fan. “Health Education: Playing and Creating Games.” Department of Education Graduate Symposium, Concordia University, Canada.
 
