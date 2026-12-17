@@ -149,7 +149,7 @@ Canada Research Chair in Technology and Social Change.
   *Completed.*
 
 Total funding as Principal Investigator: {{$1,571,734 CAD}}
-Total funding awarded: {{$27,538,666 CAD}}
+Total funding awarded: {{$27,527,316 CAD}}
 
 † *Declined due to institution change and because funds were not transferable.*
 ‡ *In-kind funds only.*
@@ -176,7 +176,6 @@ Total funding awarded: {{$27,538,666 CAD}}
 
 ### Edited Special Issues of Refereed Journals
 
-- [5] “The Ethos of the Unknown: Celebrating Alan Liu,” edited by Lai-Tze Fan. *electronic book review*. Forthcoming Summer 2027.
 - [4] “Vibrant Materialities across Media, Literature, and Theory,” edited by Monique Tschofen and Lai-Tze Fan. *Imaginations: Journal of Cross-Cultural Image Studies.* September 2023. https://imaginationsjournal.ca/index.php/imaginations/issue/view/1954
 - [3] “Critical Making, Critical Design,” edited by Lai-Tze Fan. *electronic book review* (scholarly contributions of double issue). 12 September 2021. Funded by the Canadian federal SSHRC Connection Grant. https://electronicbookreview.com/gatherings/critical-making-critical-design/
   *Winner of the ELO’s 2022 N. Katherine Hayles Award for Criticism of Electronic Literature.*
