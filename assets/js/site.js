@@ -224,6 +224,8 @@
       /* A line indented under an entry (without a dash) shows as an indented note. */
       if (items && /^\s{2,}\S/.test(line)) { items[items.length - 1].more.push({ text: line.trim(), indent: true }); return; }
       if (items) { items[items.length - 1].more.push(line.trim()); return; }
+      /* A line on its own ending in {{amount}} (such as a funding total) is right-aligned with the amounts above. */
+      if ((m = line.trim().match(/^(.*?)\s*\{\{(.+)\}\}$/))) { html += `<p class="cv-total">${mdInline(m[1])} ${mdInline(m[2].trim())}</p>`; return; }
       html += `<p class="cv-para">${mdInline(line.trim())}</p>`;
     });
     close();

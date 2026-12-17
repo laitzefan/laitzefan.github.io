@@ -148,8 +148,9 @@ Canada Research Chair in Technology and Social Change.
 “Breathing Games: Respiratory Health Knowledge through Collaborative Design and Interactive Games and Storytelling.” PI: Fabio Balli.
   *Completed.*
 
-Total funding awarded: $27,538,666 CAD
-Total funding as Principal Investigator: $1,571,734 CAD
+Total funding as Principal Investigator: {{$1,571,734 CAD}}
+Total funding awarded: {{$27,538,666 CAD}}
+
 † *Declined due to institution change and because funds were not transferable.*
 ‡ *In-kind funds only.*
 
