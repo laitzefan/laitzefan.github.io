@@ -234,6 +234,7 @@
   pages.home = () => {
     setTitle("");
     const upcoming = D.news.filter(isUpcoming).sort((a, b) => parseDate(a.date) - parseDate(b.date));
+    const latest = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc).slice(0, 3);
     return `
     <section class="wrap hero" aria-labelledby="intro-title">
       <div class="hero-text">
@@ -254,7 +255,12 @@
         <a class="arrow" href="${esc(S.labUrl)}"><span aria-hidden="true">➝</span> Visit the U&amp;AI Lab</a>
       </div>
       <div class="img${S.labImage ? " photo" : ""}">${S.labImage ? `<img src="${esc(S.labImage)}" alt="${esc(plain(S.labImageAlt || ""))}" loading="lazy">` : art("uai-lab-promo")}</div>
-    </div></section>` : ""}`;
+    </div></section>` : ""}
+    ${latest.length ? `<section class="wrap sec" aria-labelledby="s-news">
+      <h2 class="sec-title" id="s-news">News</h2>
+      <ul class="grid g3 home-grid">${latest.map((n) => newsCard(n, true)).join("")}</ul>
+      ${arrow("news.html", "All news and events")}
+    </section>` : ""}`;
   };
 
   pages.biography = () => {
