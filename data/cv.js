@@ -509,6 +509,7 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **01/2026** Workshop co-Organizer with Anastasia Salter, John Murray, and the Electronic Literature Organization. “Distant Coding for the Digital Humanities.” 2026 Meeting of the MLA (Modern Language Association). Toronto, Canada.
 - **07/2024–07/2025** Conference Co-Chair, 2025 Meeting of the Electronic Literature Organization. University of Waterloo and York University, Canada. 10 – 13 July 2025.
 - **06/2024–09/2025** Program Committee, “Critiques” track, 2025 Computing (X) Crisis Conference. Aarhus University, Denmark. August 2025.
+- **08/2024** Workshop Organizer and Host. “CDN Kimchi Workshop.” Center for Digital Narrative, University of Bergen, Norway. 21 August 2024.
 - **01/2024–09/2024** Program Committee, “Communities of Digital Practices” track, 2024 ACM Hypertext Conference. Poznan, Poland. 10 – 14 September 2024.
 - **01/2023–07/2023** Scientific Committee Member, 2023 Meeting of the Electronic Literature Organization. University of Coimbra, Portugal. July 2023.
 - **01/2023** Workshop Co-Host: “Create-a-Thon: Digital Story-Telling Practice and Creation as Feminist Collaboration and Care, with the Decameron Collective.” Digital Literature for Social Good Unconference, Electronic Literature Organization, the British Library, and Bournemouth University, UK. 17 January 2023.
