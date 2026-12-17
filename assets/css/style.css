@@ -718,3 +718,7 @@ a.trainee:hover { color: var(--red); }
   .hero-photo figcaption { text-align: center; }
 }
 @media (min-width: 48.01rem) and (orientation: landscape) { .hero { min-height: calc(100svh - 4.5rem); } }
+/* Footer: small logos in place of the arrow for profile links. */
+.arrow-list li.has-icon { padding-left: 0; }
+.arrow-list li.has-icon::before { content: none; }
+.ft-icon { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.17em; margin-right: 0.45em; }

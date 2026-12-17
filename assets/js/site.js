@@ -658,6 +658,15 @@
     S.lastUpdated ? `<span>Last updated <time datetime="${esc(String(S.lastUpdated).slice(0, 7))}">${esc(parseDate(S.lastUpdated).toLocaleDateString("en-CA", { month: "long", year: "numeric" }))}</time></span>` : ""
   ].filter(Boolean).join("");
   const elsewhere = list(S.links).filter((l) => l && l.url);
+  /* Small one-colour marks for footer links (drawn here, so no third-party files load). */
+  const ICONS = {
+    linkedin: '<rect x="1" y="1" width="22" height="22" rx="3.5"/><g fill="var(--panel)"><circle cx="6.6" cy="6.7" r="1.9"/><rect x="4.9" y="9.6" width="3.4" height="9.6"/><path d="M10.6 9.6h3.2v1.4c.6-1 1.8-1.7 3.4-1.7 2.6 0 3.6 1.6 3.6 4.4v5.5h-3.4v-4.9c0-1.4-.4-2.2-1.6-2.2-1.3 0-1.9.9-1.9 2.2v4.9h-3.3z"/></g>',
+    scholar: '<path d="M12 1.5 1 9.6h5.1a7 7 0 0 0 11.8 0H23z"/><circle cx="12" cy="16" r="6.5"/><circle cx="12" cy="16" r="3.4" fill="var(--panel)"/>',
+    orcid: '<circle cx="12" cy="12" r="11"/><g fill="var(--panel)"><circle cx="7.6" cy="6.9" r="1.3"/><rect x="6.6" y="9.1" width="2" height="8.6"/><path d="M10.6 9.1h3.3c3 0 4.8 1.8 4.8 4.3s-1.8 4.3-4.8 4.3h-3.3zm2 1.8v5h1.2c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5z"/></g>'
+  };
+  const linkItem = (l) => ICONS[l.icon]
+    ? `<li class="has-icon"><a href="${esc(l.url)}"><svg class="ft-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">${ICONS[l.icon]}</svg>${esc(l.label)}</a></li>`
+    : `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`;
   document.getElementById("site-footer").innerHTML = `
     <div class="wrap ft-grid">
       <div>
@@ -666,7 +675,7 @@
         ${S.email ? `<p style="margin-top:0.75rem"><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>` : ""}
       </div>
       <nav aria-labelledby="ft-nav"><h2 id="ft-nav">Explore</h2><ul>${NAV.map(([h, l]) => `<li><a href="${h}">${esc(l)}</a></li>`).join("")}${labLink ? `<li>${labLink}</li>` : ""}<li><a href="biography.html#bios">Speaker and media kit</a></li></ul></nav>
-      ${elsewhere.length ? `<nav aria-labelledby="ft-links"><h2 id="ft-links">Elsewhere</h2><ul class="arrow-list">${elsewhere.map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul></nav>` : ""}
+      ${elsewhere.length ? `<nav aria-labelledby="ft-links"><h2 id="ft-links">Elsewhere</h2><ul class="arrow-list">${elsewhere.map(linkItem).join("")}</ul></nav>` : ""}
       ${S.landAcknowledgement ? `<div><h2>Land acknowledgement</h2><p class="land-ack">${esc(S.landAcknowledgement)}</p></div>` : ""}
     </div>
     <div class="wrap ft-legal">${legal}</div>`;

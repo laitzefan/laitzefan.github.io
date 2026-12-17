@@ -31,11 +31,11 @@ SITE.site = {
   labImage: "assets/img/uai-lab-group.jpg",
   labImageAlt: "Dr. Fan with U&AI Lab members and colleagues around a restaurant table",
   labBlurb: "Dr. Fan founded and directs the U&AI Lab (pronounced “you and AI”) at the University of Waterloo, which uncovers the biases and harms built into AI software, data, and hardware.",
-  /* Footer links. A link with an empty url is hidden. */
+  /* Footer links. A link with an empty url is hidden. "icon" (linkedin, scholar, or orcid) shows a small logo. */
   links: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/lai-tze-fan-20675828b/" },
-    { label: "Google Scholar", url: "https://scholar.google.com/citations?user=a15bzcIAAAAJ&hl=en" },
-    { label: "ORCID", url: "https://orcid.org/0000-0001-7271-2160" },
+    { label: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/in/lai-tze-fan-20675828b/" },
+    { label: "Google Scholar", icon: "scholar", url: "https://scholar.google.com/citations?user=a15bzcIAAAAJ&hl=en" },
+    { label: "ORCID", icon: "orcid", url: "https://orcid.org/0000-0001-7271-2160" },
     { label: "Waterloo profile (Sociology)", url: "https://uwaterloo.ca/sociology-and-legal-studies/profiles/lai-tze-fan" },
     { label: "Waterloo profile (English)", url: "https://uwaterloo.ca/english/profiles/lai-tze-fan" }
   ],
