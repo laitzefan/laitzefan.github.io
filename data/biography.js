@@ -30,7 +30,7 @@ SITE.biography = {
   appointments: [
     { title: "[Canada Research Chair](https://www.chairs-chaires.gc.ca/about_us-a_notre_sujet/index-eng.aspx) (SSHRC Tier 2)", place: "Technology and Social Change, University of Waterloo" },
     { title: "Associate Professor", place: "[Social, Political and Historical Research](https://uwaterloo.ca/school-social-political-historical-research/); [Critical and Creative Humanities](https://uwaterloo.ca/school-critical-creative-humanities/), University of Waterloo" },
-    { title: "Associate Professor II", place: "[Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger), University of Bergen" },
+    { title: "Associate Professor II", place: "[Center for Digital Narrative](https://www.uib.no/forskning/forskningssentre/senter-for-digitale-fortellinger), University of Bergen, Norway" },
     { title: "Founder and Director", place: "[U&AI Lab](https://uai-lab.github.io/)" },
     { title: "Co-Director", place: "[TRuST Network](https://uwaterloo.ca/trust-research-undertaken-science-technology-scholarly-network/)" }
   ],
