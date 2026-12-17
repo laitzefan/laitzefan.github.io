@@ -103,6 +103,21 @@ SITE.cv = {
 - **11/2024** Consultant, United Nations Development Programme (UNDP). *Focus:* Landscape Paper for the UNDP Strategic Plan (2026 – 2029)
 - **06/2024** AI Consultant, International Science Council (ISC) Global Science Policy Unit and United Nations Environment Programme (UNEP). *Focus:* UNEP-ISC Environmental Report
 
+## Other Research Positions
+
+- **2025** Visiting Professor, Département de Lettres modernes, Cinéma, et Occitan; Laboratoire de Patrimoine Littérature Histoire, Université de Toulouse, France. *Research foci:* Interdisciplinary approaches to AI, AI tools, and human creativity
+- **02/2024–03/2024** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA.
+*Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
+- **10/2022** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA. *Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
+- **09/2020–06/2022** Co-Lead of Media & Materialities Team, Comparative Materialities Research Group, CCLA (Canadian Comparative Literature Association), Canada.
+- **08/2017–present** Associated Faculty, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada.
+- **06/2018–08/2018** Visiting Researcher, Milieux Institute for Arts, Culture, and Technology, Concordia University, Canada. *Research foci:* Media materiality; writing technologies
+- **10/2015–04/2016** Visiting Researcher, Faculty of Translation, Linguistics, and Cultural Studies, Johannes Gutenberg University of Mainz (Germersheim campus), Germany. *Research project:* “Text Analysis in the German Digital Humanities” (Advisor: Professor Dr. Jutta Ernst)
+- **07/2015** Visiting Researcher, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada. *Research foci:* narrativity and the digital humanities; locative media devices and applications; dynamic narratives
+- **10/2012–04/2015** Founder and Leader, Intermediality Working Group, York & Toronto Metropolitan Universities, Canada. *Research foci:* comparative media; theories and methodologies of intermediality, transmediality, and adaptation studies
+- **01/2014–09/2014** Digital Archivist; Research Member, Modern Literature/Culture Research Centre (MLC), Toronto Metropolitan University, Canada. *Research foci:* digital archiving and database creation i) structuring the MLC Digital Image Archive Database ii) reorganizing the MLC periodical archive
+- **01/2012–04/2014** Research Member, Centre for Research on Language Contact, York University, Canada. *Research foci:* digital communication
+
 ## Research Funding {{count}}
 
 - **2026–2028** **PI** · University of Waterloo: Global Futures Fund {{183,662 CAD}}
@@ -385,21 +400,6 @@ Total funding awarded: {{$27,527,316 CAD}}
 - [3] Knowledge resource: Fan, Lai-Tze. “How to Write an Academic Cover Letter.” *Hook & Eye,* 5 October 2017. https://web.archive.org/web/20240116195036/https://hookandeye.ca/2018/10/05/how-to-write-an-academic-cover-letter/ Solicited. Re-posted 8 Oct 2018.
 - [2] Newsletter interview: Concordia University. “Global Urban Wilds: Layered Explorations of Digital and Green Space.” *Pause Button*, August 2017.
 - [1] Newletter interview: Milieux Institute for Arts, Culture, and Technology. “The Future of Literature and Other Questions Lai-Tze Fan Asks Herself.” *Concordia University*, March 2017. https://milieux.concordia.ca/milieux-member-spotlight-the-future-of-literature-and-other-questions-lai-tze-fan-asks-herself/
-
-## Other Research Positions
-
-- **2025** Visiting Professor, Département de Lettres modernes, Cinéma, et Occitan; Laboratoire de Patrimoine Littérature Histoire, Université de Toulouse, France. *Research foci:* Interdisciplinary approaches to AI, AI tools, and human creativity
-- **02/2024–03/2024** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA.
-*Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
-- **10/2022** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA. *Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
-- **09/2020–06/2022** Co-Lead of Media & Materialities Team, Comparative Materialities Research Group, CCLA (Canadian Comparative Literature Association), Canada.
-- **08/2017–present** Associated Faculty, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada.
-- **06/2018–08/2018** Visiting Researcher, Milieux Institute for Arts, Culture, and Technology, Concordia University, Canada. *Research foci:* Media materiality; writing technologies
-- **10/2015–04/2016** Visiting Researcher, Faculty of Translation, Linguistics, and Cultural Studies, Johannes Gutenberg University of Mainz (Germersheim campus), Germany. *Research project:* “Text Analysis in the German Digital Humanities” (Advisor: Professor Dr. Jutta Ernst)
-- **07/2015** Visiting Researcher, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada. *Research foci:* narrativity and the digital humanities; locative media devices and applications; dynamic narratives
-- **10/2012–04/2015** Founder and Leader, Intermediality Working Group, York & Toronto Metropolitan Universities, Canada. *Research foci:* comparative media; theories and methodologies of intermediality, transmediality, and adaptation studies
-- **01/2014–09/2014** Digital Archivist; Research Member, Modern Literature/Culture Research Centre (MLC), Toronto Metropolitan University, Canada. *Research foci:* digital archiving and database creation i) structuring the MLC Digital Image Archive Database ii) reorganizing the MLC periodical archive
-- **01/2012–04/2014** Research Member, Centre for Research on Language Contact, York University, Canada. *Research foci:* digital communication
 
 ## Invited Talks – Solo {{count}}
 
