@@ -424,7 +424,7 @@
     setTitle("CV");
     const C = D.cv;
     const { html, toc } = renderCv(C.text);
-    return head("Curriculum vitae", C.lede, "", C.updated ? `<p class="when">Updated ${timeTag(C.updated)}</p>` : "") +
+    return head("Curriculum vitae", C.lede, "", C.updated ? `<p class="when">Updated <time datetime="${esc(String(C.updated).slice(0, 7))}">${esc(parseDate(C.updated).toLocaleDateString("en-CA", { month: "long", year: "numeric" }))}</time></p>` : "") +
       `<div class="wrap cv-tools"><button type="button" class="pill" id="print-cv">Print or save as PDF</button></div>
       <div class="wrap cv-layout">
         ${toc.length ? `<nav class="cv-toc" aria-labelledby="cv-toc-title"><h2 id="cv-toc-title">On this page</h2><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${mdInline(t)}</a></li>`).join("")}</ol></nav>` : ""}
