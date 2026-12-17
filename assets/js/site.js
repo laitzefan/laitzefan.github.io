@@ -220,7 +220,7 @@
     const endSec = () => { if (inSec) { html = html.replace(COUNT, `(${secItems.length})`) + "</section>"; } };
     /* An entry ending in {{amount}} (or {{amount | second line}}) shows the amount in a right-hand column. */
     const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${md(it.text, it)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${md(m.text || m, it)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${md(x, it)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
-    const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; secItems.push(...items); items = null; } };
+    const close = () => { if (items) { html += `<ul class="rows cv-rows${items.some((it) => it.amt) ? " cv-amts" : ""}">${items.map(item).join("")}</ul>`; secItems.push(...items); items = null; } };
     String(src || "").split("\n").forEach((raw) => {
       const line = raw.replace(/\s+$/, "");
       if (!line.trim()) { close(); return; }

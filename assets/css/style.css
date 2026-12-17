@@ -690,11 +690,11 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media (max-width: 52rem) { .promo .img.photo { aspect-ratio: 16 / 9; } }
 .cv-note.cv-indent { padding-left: 1.5rem; }
 /* CV entries with an amount (Research Funding): amount in a right-hand column; the project line in normal text. */
-.cv-rows > li.has-amt { grid-template-columns: 7rem minmax(0, 1fr) minmax(7.5rem, auto); }
-.cv-rows > li.has-amt .cv-note:not(.cv-indent) { color: var(--ink); font-size: inherit; }
+.cv-amts > li { grid-template-columns: 7rem minmax(0, 1fr) minmax(7.5rem, auto); }
+.cv-amts > li .cv-note:not(.cv-indent) { color: var(--ink); font-size: inherit; }
 .cv-amt { text-align: right; font-variant-numeric: tabular-nums; font-size: 0.95rem; white-space: nowrap; }
 .cv-amt span { display: block; color: var(--grey); font-size: 0.85rem; }
-@media (max-width: 36rem) { .cv-rows > li.has-amt { grid-template-columns: minmax(0, 1fr); } .cv-amt { text-align: left; } .cv-amt span { display: inline; margin-left: 0.4em; } }
+@media (max-width: 36rem) { .cv-amts > li { grid-template-columns: minmax(0, 1fr); } .cv-amt { text-align: left; } .cv-amt span { display: inline; margin-left: 0.4em; } }
 .cv-total { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; margin-bottom: 0.35rem; }
 .cv-rows + .cv-total { margin-top: 2rem; }
 .cv-total + .cv-para { margin-top: 1.5rem; }

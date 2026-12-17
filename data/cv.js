@@ -181,16 +181,17 @@ Total funding awarded: {{$27,527,316 CAD}}
 
 ## Major Awards and Honours
 
-- **2026** Canadian Society for Digital Humanities (CSDH-SCHN): Outstanding Early Career Award
-- **2024** Canadian Federation for the Humanities and Social Sciences: Nominee for the Canadian Governor General’s Innovation Award
-- **2024** Canadian Science Policy Centre; Government of Canada: Delegate for the [Science Meets Parliament Program](https://sciencepolicy.ca/programs/science-meets-parliament/science-meets-parliament-2024/smp-2024-delegates-selected/).
-- **2023** International Electronic Literature Organization: *With the Decameron Collective:* Honourable Mention for the Robert Coover Award for Work of Electronic Literature.
-- **2023** University of Waterloo: Arts Award for Excellence in Research
-- **2023** University of Waterloo: Outstanding Performance Award
-- **2022** International Electronic Literature Organization: N. Katherine Hayles 1000 USD Award for Criticism in Electronic Literature
-- **2019** International Electronic Literature Organization: Fellowship 500 USD
-- **2015** International Alliance of Digital Humanities Organzations (ADHO): 500 GBP Lisa Lena Opas-Hänninen Young Scholar Prize
-- **2014** York University: Provost Dissertation Prize 21,000 CAD; + 7000 in kind
+- **2026** **Outstanding Early Career Award** · Canadian Society for Digital Humanities (CSDH-SCHN)
+- **2024** **Nominee, Governor General’s Innovation Award** · Canadian Federation for the Humanities and Social Sciences
+- **2024** **Delegate, [Science Meets Parliament Program](https://sciencepolicy.ca/programs/science-meets-parliament/science-meets-parliament-2024/smp-2024-delegates-selected/)** · Canadian Science Policy Centre; Government of Canada
+- **2023** **Honourable Mention, Robert Coover Award for a Work of Electronic Literature** · International Electronic Literature Organization
+  *With the Decameron Collective.*
+- **2023** **Arts Award for Excellence in Research** · University of Waterloo
+- **2023** **Outstanding Performance Award** · University of Waterloo
+- **2022** **N. Katherine Hayles Award for Criticism of Electronic Literature** · International Electronic Literature Organization {{1,000 USD}}
+- **2019** **Fellowship** · International Electronic Literature Organization {{500 USD}}
+- **2015** **Lisa Lena Opas-Hänninen Young Scholar Prize** · International Alliance of Digital Humanities Organizations (ADHO) {{500 GBP}}
+- **2014** **Provost Dissertation Prize** · York University {{21,000 CAD | + 7,000 CAD in kind}}
 
 ## Publications
 
