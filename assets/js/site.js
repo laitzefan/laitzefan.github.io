@@ -196,7 +196,8 @@
   const renderCv = (src) => {
     const toc = [];
     let html = "", items = null, inSec = false;
-    const item = (it) => `<li${it.date ? "" : ' class="undated"'}>${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div></li>`;
+    /* An entry ending in {{amount}} (or {{amount | second line}}) shows the amount in a right-hand column. */
+    const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
     const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; items = null; } };
     String(src || "").split("\n").forEach((raw) => {
       const line = raw.replace(/\s+$/, "");
@@ -215,7 +216,8 @@
       if ((m = line.match(/^-\s+(.*)$/))) {
         items = items || [];
         const d = m[1].match(/^\*\*([^*]+)\*\*\s*(.*)$/);
-        items.push({ date: d ? d[1] : "", text: d ? d[2] : m[1], more: [], subs: [] });
+        const t = d ? d[2] : m[1], am = t.match(/^(.*?)\s*\{\{(.+)\}\}\s*$/);
+        items.push({ date: d ? d[1] : "", text: am ? am[1] : t, amt: am ? am[2] : "", more: [], subs: [] });
         return;
       }
       if ((m = line.match(/^\s+-\s+(.*)$/)) && items) { items[items.length - 1].subs.push(m[1]); return; }
