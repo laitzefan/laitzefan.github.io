@@ -707,3 +707,6 @@ a.trainee:hover { color: var(--red); }
 .cv-key p { margin: 0 0 0.4rem; }
 .cv-key .trainee { color: var(--ink); }
 @media print { .trainee { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+/* Lists dated by single years only (such as awards) get a narrower year column. */
+.cv-amts.cv-years > li { grid-template-columns: 4rem minmax(0, 1fr) minmax(7.5rem, auto); }
+@media (max-width: 36rem) { .cv-amts.cv-years > li { grid-template-columns: minmax(0, 1fr); } }
