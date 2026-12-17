@@ -499,7 +499,7 @@ SITE.projects = [
   {
     id: "critical-creative-dh",
     group: "research-projects",
-    areas: ["publishing-pedagogy"],
+    areas: ["storytelling"],
     title: "Critical and Creative Digital Humanities",
     years: "2012–present",
     type: "Research program",
@@ -513,7 +513,7 @@ SITE.projects = [
       { src: "assets/img/projects/critical-creative-dh/04.jpg", alt: "Electronic Literature Organization gathering" },
       { src: "assets/img/projects/critical-creative-dh/05.jpg", alt: "Electronic Literature Organization gathering" }
     ],
-    keywords: ["critical digital humanities", "alternative database models", "narrativity", "digital pedagogy", "critical making"],
+    keywords: ["critical digital humanities", "electronic literature", "digital storytelling", "locative media", "critical making", "digital pedagogy"],
     summary: "Critical and reflexive approaches to digital tools in literary and cultural research, and creative, hands-on methods for teaching with them.",
     description: [
       "This project brings together Dr. Fan’s work on critical and creative digital humanities: how digital tools can support humanistic and reflexive inquiry, how students and researchers can learn to make with them critically, and how electronic literature can be read and theorized.",
