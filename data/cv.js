@@ -109,14 +109,9 @@ SITE.cv = {
 - **02/2024–03/2024** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA.
 *Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
 - **10/2022** Visiting Researcher, Trope Tank; Department of Comparative Media Studies & Writing, MIT, USA. *Research foci:* mixed-media archival analysis, electronic literature archival analysis, interactive narrative
-- **09/2020–06/2022** Co-Lead of Media & Materialities Team, Comparative Materialities Research Group, CCLA (Canadian Comparative Literature Association), Canada.
-- **08/2017–present** Associated Faculty, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada.
 - **06/2018–08/2018** Visiting Researcher, Milieux Institute for Arts, Culture, and Technology, Concordia University, Canada. *Research foci:* Media materiality; writing technologies
 - **10/2015–04/2016** Visiting Researcher, Faculty of Translation, Linguistics, and Cultural Studies, Johannes Gutenberg University of Mainz (Germersheim campus), Germany. *Research project:* “Text Analysis in the German Digital Humanities” (Advisor: Professor Dr. Jutta Ernst)
 - **07/2015** Visiting Researcher, TAG Lab (Technoculture, Art, and Games), Concordia University, Canada. *Research foci:* narrativity and the digital humanities; locative media devices and applications; dynamic narratives
-- **10/2012–04/2015** Founder and Leader, Intermediality Working Group, York & Toronto Metropolitan Universities, Canada. *Research foci:* comparative media; theories and methodologies of intermediality, transmediality, and adaptation studies
-- **01/2014–09/2014** Digital Archivist; Research Member, Modern Literature/Culture Research Centre (MLC), Toronto Metropolitan University, Canada. *Research foci:* digital archiving and database creation i) structuring the MLC Digital Image Archive Database ii) reorganizing the MLC periodical archive
-- **01/2012–04/2014** Research Member, Centre for Research on Language Contact, York University, Canada. *Research foci:* digital communication
 
 ## Research Funding {{count}}
 
@@ -777,6 +772,8 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **08/2017–09/2020** Associate Editor, *electronic book review* (peer-reviewed, open-access journal)
 
 ### Academic Committees and Delegations
+
+- **09/2020–06/2022** Co-Lead of Media & Materialities Team, Comparative Materialities Research Group, CCLA (Canadian Comparative Literature Association), Canada.
 
 ### Professional
 
