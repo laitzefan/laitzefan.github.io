@@ -18,7 +18,7 @@ SITE.biography = {
   lede: "",
   bio: [
     "Lai-Tze Fan is an interdisciplinary researcher who combines media studies, science and technology studies, science communication, critical design, and research-creation to understand complex systems of technology and to communicate their benefits and risks.",
-    "Dr. Fan founded and directs the U&AI Lab, which studies the unseen social implications of AI, and co-directs the TRuST Network with Nobel Laureate Donna Strickland. She has advised the International Science Council and United Nations programmes on AI, and in 2024 she consulted federal policymakers as a Science Meets Parliament delegate.",
+    "Dr. Fan founded and directs the U&AI Lab, which studies the unseen social implications of AI, and co-directs the TRuST Network with Nobel Laureate Donna Strickland. She has advised the International Science Council and United Nations programmes on AI, and in 2024 she consulted Canadian federal policymakers as a Science Meets Parliament delegate.",
     "Her awards include the Canadian Society for Digital Humanities’ Outstanding Early Career Award (2026), the Electronic Literature Organization’s N. Katherine Hayles Award for Criticism (2022), and the Alliance of Digital Humanities Organizations’ Young Scholar Prize (2015)."
   ],
   /* The Pronunciation button plays audio (a recording in assets/audio/); url is the fallback page. */
