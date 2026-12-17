@@ -140,20 +140,21 @@ SITE.researchEngagement = {
       "Delegate, Science Meets Parliament (2024), consulting Members of Parliament on AI governance",
       "Advisory group, AI Early Warning System working group, Public Health Agency of Canada",
       "Doctoral Research Supervisor, Digital Policy Hub, Centre for International Governance Innovation",
-      "Panelist on responsible AI and trust, AI & Freshwater Forum, Canada Water Agency (2026)",
-      "Canadian International Council, panelist on AI and diplomacy at the Couchiching Conference (2024)"
+      "Speaker, AI & Freshwater Forum, Canada Water Agency (2026)",
+      "Speaker, Couchiching Conference, Canadian International Council (2024)"
     ] },
     { title: "Industry, research, and community partners", items: [
       "Google, through the Future of Work Institute",
       "Cohere AI",
-      "Communitech Hub, with responsible AI workshops for co-operative education students in its AI@Work program",
-      "Canadian Association of Science Centres",
+      "Communitech Hub: AI@Work program",
       "Royal Canadian Institute for Science",
-      "Amnesty International and UNICEF (University of Waterloo chapters)",
-      "The GLOCAL Foundation of Canada",
       "Perimeter Institute for Theoretical Physics",
-      "Balsillie School of International Affairs, with the TRuST Network",
-      "Centre for International Governance Innovation"
+      "Canadian Association of Science Centres",
+      "Balsillie School of International Affairs",
+      "Centre for International Governance Innovation",
+      "Canadian Science Policy Centre",
+      "Amnesty International and UNICEF (University of Waterloo chapters)",
+      "The GLOCAL Foundation of Canada"
     ] },
     { title: "Youth and the public", items: [
       "Sunnyside Middle School, Kitchener, leading to a public exhibition and a co-authored article",
