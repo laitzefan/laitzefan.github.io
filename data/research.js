@@ -186,7 +186,11 @@ SITE.projects = [
     description: [
       "A lab at the University of Waterloo, funded by the Canada Foundation for Innovation, that uses interdisciplinary and creative methods for responsible AI design, AI literacy, and AI governance and policy. Four of Dr. Fan’s research areas are its case studies."
     ],
-    outputs: [],
+    outputs: [
+      "Canada Research Chair (SSHRC Tier 2) in Technology and Social Change. 2022–2027.",
+      "Grant: Principal Investigator, “Unseen-AI (U&AI) Lab.” Canada Foundation for Innovation, John R. Evans Leaders Fund. 2023–2028. Joint with the Ontario Research Fund.",
+      "Grant: Principal Investigator, “Unseen-AI (U&AI) Lab.” Ontario Research Fund, Research Infrastructure. 2023–2028. Joint with the Canada Foundation for Innovation."
+    ],
     links: [{ label: "U&AI Lab website", url: "https://uai-lab.github.io/" }]
   },
   {
@@ -240,6 +244,9 @@ SITE.projects = [
       "The project is funded by a SSHRC Insight Grant (2025–2030), with earlier support from Waterloo.AI Nexus Seed Funding (2024–2025)."
     ],
     outputs: [
+      "Grant: Principal Investigator, “Interdisciplinary Approaches toward Responsible Facial Recognition AI: Developing Technical, Ethical, and Regulatory Recommendations for Policymaking in Canada.” SSHRC Insight Grant. 2025–2030.",
+      "Grant: Principal Investigator, “Interdisciplinary Approaches toward Responsible Facial Recognition AI.” University of Waterloo, Bob Harding and Lois Claxton Humanities and Social Sciences Endowment Fund. 2025–2026.",
+      "Grant: Principal Investigator, “Can Facial Recognition Technologies be both Racially Diverse and Ethical?: Interdisciplinary Approaches to Data Collection and AI Design.” Waterloo.AI Institute, Nexus Seed Funding. 2024–2025.",
       "Plenary: Fan, Lai-Tze. “Interdisciplinary Approaches to Responsible AI Development and Regulation.” Créativités artificielles: approches critiques de l’IA. CRIHN and Université Côte d’Azur. Nice and Cannes, France. 27 April 2026.",
       "Plenary: Fan, Lai-Tze. “Can Facial Recognition AI be both Racially Diverse and Ethical?: Interdisciplinary Approaches to Responsible AI Development and Regulation.” IEEE-ETHICS Conference. Northwestern University, Evanston, USA. 7 June 2025.",
       "Keynote: Fan, Lai-Tze. “AI and Ethics: Responsible Approaches to Data Collection.” Marilyn Rose Lecture: “AI and Ethics Symposium.” Brock University, Canada. 26 February 2025.",
@@ -277,6 +284,9 @@ SITE.projects = [
       "By analyzing the gendered design of the Industrial-era typewriter (1870s to 1910s), this project will offer a better understanding of the gendering of technology that has persisted with personal computers (1970s to 1990s) and AI virtual assistants such as Apple’s “Siri,” Amazon’s “Alexa,” and Microsoft’s “Cortana” (2010 onward). The research was funded by a SSHRC Insight Development Grant (2020–2023). In doing so, this project joins important conversations about the stories of historically marginalized and unseen women—including those in scholarly fields such as science and technology studies, gender studies, media studies, and STEM, as well as in public forums such as books, films, art, and social media."
     ],
     outputs: [
+      "Grant: Principal Investigator, “Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” SSHRC Explore Seed Grant, University of Waterloo. 2019–2020.",
+      "Grant: Principal Investigator, “Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” Hong Kong Research Grants Council, Early Career Scheme. 2018–2020. Declined because of a change of institution; the funds could not be transferred.",
+      "Grant: Principal Investigator, “Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” Lingnan University, Hong Kong, Faculty Research Grant. 2017–2018. Declined because of a change of institution; the funds could not be transferred.",
       "Grant: Principal Investigator, “Unseen Hands: A Material History of the Gendered Design of Technologies from Typewriters to AI Virtual Assistants.” SSHRC Insight Development Grant. 2020–2023.",
       "Journal article: Fan, Lai-Tze. [“Reverse Engineering the Gendered Design of Amazon’s Alexa: Methods in Testing Closed-Source Code in Grey and Black Box Systems.”](https://dhq.digitalhumanities.org/vol/17/2/000700/000700.html) *Digital Humanities Quarterly* vol. 17, no. 2, 2023. Special issue: “Critical Code Studies.”",
       "Keynote: Fan, Lai-Tze. “Playing an Imitation Game with Apple’s Siri: E.Q., I.Q., and the Gendered Design of Artificial and Automated Intelligence.” 2023 Digital Humanities Summer Institute. University of Victoria, Canada. 15 June 2023.",
@@ -510,6 +520,7 @@ SITE.projects = [
       "Related projects include Dr. Fan’s PhD dissertation on intermediality, [*The Intermedial*](project.html?id=the-intermedial), and the special issue [“Decoding Canadian Digital Poetics”](project.html?id=decoding-canadian-digital-poetics)."
     ],
     outputs: [
+      "Grant: Principal Investigator, “The Electronic Literature Organization @25 International Conference.” SSHRC Connection Grant. 2025–2026.",
       "Conference: Co-Chair, 2025 Meeting of the Electronic Literature Organization. University of Waterloo and York University, Canada. 10–13 July 2025.",
       "Journal article: Fan, Lai-Tze. “On the Value of Narratives in a Reflexive Digital Humanities: Towards Representing Figurative Meaning in the Database.” *Digital Studies/Le champ numérique* vol. 8, no. 1, 2018, pp. 1-29. DOI: [http://doi.org/10.16995/dscn.285](http://doi.org/10.16995/dscn.285)",
       "Journal article: Didur, Jill, and Lai-Tze Fan. “Between Landscape and the Screen: Locative Media, Transitive Reading, and Environmental Storytelling.” *Media Theory* vol. 2, no. 1, 2018, pp. 79–107. Special issue: “Geospatial Memory.”",
@@ -715,7 +726,9 @@ SITE.projects = [
       "This issue on fills a global gap on using online platforms to represent theory in practice. Dr. Fan recognized that artists and research-creation scholars often have their work disseminated without the opportunity to discuss the workflows, inspirations, and reflections—except through separate forms of static, print-based scholarly publishing that risk isolating a work from its creative contexts and impacts. In response, she curated and edited the issue on the topic of research-creation production processes, so that artist-researchers could exhibit and write about their works in *tdr*, scholars could write about artist-researcher methodologies in *ebr*, and scholars and artist-researchers could explore digital outreach on production practices in both issues. These innovative contributions offered an online platform to represent and expand current approaches to theory in practice, establishing Canadian-led research-creation as an effective, recognized methodology on an international scale.",
       "Dr. Fan (as PI) received a SSHRC Connection Grant (ranked first in the national competition) to provide training for the eight highly qualified personnel (HQP, or, research assistants) at Waterloo. Over all, she led a team of sixteen people. Along with Will Luers, she provided HQP with hands-on training about the workflows and practices of professional digital publishing. Independently, Dr. Fan provided all of the HQP training on website creation through HTML5 and CSS languages, foundational methods in curating digital art, digital project management and archival, and data-driven social media marketing and outreach."
     ],
-    outputs: [],
+    outputs: [
+      "Grant: Principal Investigator, “Critical Making, Critical Design: Uncovering the Processes of Research-Creation Production through Open-Access Digital Publishing and Dissemination.” SSHRC Connection Grant. 2021–2022. The application ranked first in the national competition."
+    ],
     links: [{ label: "*the digital review* issue", url: "https://thedigitalreview.com/issue01/index.html" }, { label: "*electronic book review* issue", url: "https://electronicbookreview.com/gatherings/critical-making-critical-design/" }]
   },
   {
@@ -868,6 +881,7 @@ SITE.projects = [
       "Dr. Fan led the HQP through creative applications of their engineering skill sets, collaboratively designing a VR application (made in Unity for Oculus headsets) of the phenomenon of quantum entanglement called *Find Yourself*."
     ],
     outputs: [
+      "Grant: Principal Investigator, “Using Interactive Digital Storytelling to Represent Transformative Quantum Technologies in Augmented/Extended Reality Environments.” University of Waterloo Transformative Quantum Technologies Program, Quantum Quest Seed Fund. 2021–2023.",
       "Conference presentation: Fan, Lai-Tze, Jerika Sanderson, Leslie Xin, and Lulu Liu. “Quantum Interaction and Literacy in *Find Yourself*: VR Modelling of Social and Ethical Responsibility.” 2023 Meeting of 4S: Society for Social Studies of Science. 9 November 2023.",
       "VR application: Fan, Lai-Tze, Lulu Liu, and Leslie Xin. *Find Yourself.* Funded by a University of Waterloo Institute of Quantum Computing “Quantum Quest Seed Grant.” Unity. July 2022. Dr. Fan’s role: PI, lead researcher, consulting UX designer.",
       "Project coverage: Wynn, Gabriella. [“Diverse quantum research aims to improve the accessibility and understanding of complex quantum concepts.”](https://uwaterloo.ca/transformative-quantum-technologies/blog/diverse-quantum-research-aims-improve-accessibility-and) Transformative Quantum Technologies, University of Waterloo."
@@ -969,7 +983,7 @@ SITE.projects = [
     description: [
       "Dr. Fan was the Research Lead of Narrative Design and UX (user experience), as well as a Lead Grant Writer, for the [Breathing Games Commons](http://breathinggames.net/?q=en) (BG), an international non-profit initiative. BG builds open source tools and interactive digital games that foster healthy respiratory behaviours and treatments for diseases such as asthma and cystic fibrosis. Its major project included a series of smartphone games that help children with asthma better manage and live with their illness.",
       "BG’s goal is to make health technologies more available in homes, communities, and developing countries by making them locally and affordably reproducible, unlike solutions that are created in closed structures and protected by copyright. In addition, as BG’s tools collect data within the game, they gather vital information for health policy and research.",
-      "As a Lead Grant Writer, Dr. Fan helped to secure numerous sources of research funding, including the Canadian Institutes of Health Research’s (CIHR) Patient-Oriented Research Collaboration Grant (22,530 CAD)."
+      "As a Lead Grant Writer, Dr. Fan helped to secure numerous sources of research funding, including the Canadian Institutes of Health Research’s (CIHR) Patient-Oriented Research Collaboration Grant."
     ],
     outputs: [
       "Video game (mobile and computer): *Lung Launcher*, Breathing Games Commons. Funded by a CIHR Patient-Oriented Research Collaboration Grant. 2019.",
