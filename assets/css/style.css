@@ -703,6 +703,7 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 /* CV: students and trainees get a spaced dotted underline; Lab members' names link to their profiles. */
 .trainee { background-image: radial-gradient(circle, currentColor 1px, transparent 1.4px); background-repeat: repeat-x; background-position: 0 100%; background-size: 5px 3px; padding-bottom: 4px; }
 a.trainee:hover { color: var(--red); }
-.cv-key { color: var(--grey); font-style: italic; margin-top: 0.4rem; }
-.cv-key .trainee { font-style: italic; }
+.cv-key { margin-top: 1.4rem; padding-top: 0.9rem; border-top: 1px solid var(--pale); font-size: 0.85rem; color: var(--grey); line-height: 1.6; }
+.cv-key p { margin: 0 0 0.4rem; }
+.cv-key .trainee { color: var(--ink); }
 @media print { .trainee { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

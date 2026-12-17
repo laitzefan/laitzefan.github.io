@@ -27,7 +27,7 @@ SITE.cv = {
   lede: "",
   /* Students and trainees: their names get a dotted underline in the sections listed below.
      Add a "url" to link the name (for example, to a U&AI Lab profile). Write each way the name appears. */
-  traineeNote: "[[Names with a dotted underline]] are students and trainees supervised by Dr. Fan. Names of U&AI Lab members link to their Lab profiles.",
+  traineeNote: ["[[Dotted underline]]: student or trainee supervised by Dr. Fan.", "Names of U&AI Lab members link to their Lab profiles."],
   traineeSections: ["Research Funding", "Publications", "Research-Creation & Artistic Works", "Invited Talks – Solo", "Invited Talks – Panel, Roundtable, Lightning", "Conference Presentations", "Poster or Tool Presentations", "Guest Lectures & Colloquia", "Organized Conferences & Events", "Organized Conference Seminars"],
   trainees: [
     { names: ["Jin Sol Kim", "Kim, Jin Sol"], url: "https://uai-lab.github.io/person.html?id=jin-sol-kim" },
