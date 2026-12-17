@@ -28,6 +28,9 @@ SITE.site = {
   /* Project ids from research.js to show on the home page. */
   featuredProjects: ["unseen-hands", "critical-making-critical-design", "entwine", "decameron-collective"],
   labUrl: "https://uai-lab.github.io/",
+  /* Photo for the U&AI Lab card at the bottom of the home page. */
+  labImage: "assets/img/uai-lab-group.jpg",
+  labImageAlt: "Dr. Fan with U&AI Lab members and colleagues around a restaurant table",
   labBlurb: "Dr. Fan founded and directs the U&AI Lab (pronounced “you and AI”) at the University of Waterloo, which uncovers the biases and harms built into AI software, data, and hardware.",
   /* Footer links. A link with an empty url is hidden. */
   links: [

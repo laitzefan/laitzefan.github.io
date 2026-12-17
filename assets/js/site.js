@@ -246,17 +246,17 @@
     </section>
     ${upcoming.length ? `<section class="wrap sec" aria-labelledby="s-events">
       <h2 class="sec-title" id="s-events">Upcoming events</h2>
-      <ul class="grid g3">${upcoming.slice(0, 3).map((n) => newsCard(n, false, true)).join("")}</ul>
+      <ul class="grid g3 home-grid">${upcoming.slice(0, 3).map((n) => newsCard(n, false, true)).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
     </section>` : ""}
     ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
       <h2 class="sec-title" id="s-research">Research</h2>
-      <ul class="grid g4">${featured.map((p) => projectCard(p, true)).join("")}</ul>
+      <ul class="grid g4 home-grid">${featured.map((p) => projectCard(p, true)).join("")}</ul>
       ${arrow("research.html", "All research")}
     </section>` : ""}
     ${latest.length ? `<section class="wrap sec" aria-labelledby="s-news">
       <h2 class="sec-title" id="s-news">News</h2>
-      <ul class="grid g3">${latest.map((n) => newsCard(n, true)).join("")}</ul>
+      <ul class="grid g3 home-grid">${latest.map((n) => newsCard(n, true)).join("")}</ul>
       ${arrow("news.html", "All news and events")}
     </section>` : ""}
     ${S.labUrl ? `<section class="wrap sec" aria-labelledby="s-lab"><div class="promo">
@@ -265,7 +265,7 @@
         <p>${rich(S.labBlurb || "")}</p>
         <a class="arrow" href="${esc(S.labUrl)}"><span aria-hidden="true">➝</span> Visit the U&amp;AI Lab</a>
       </div>
-      <div class="img">${art("uai-lab-promo")}</div>
+      <div class="img">${S.labImage ? `<img src="${esc(S.labImage)}" alt="${esc(plain(S.labImageAlt || ""))}" loading="lazy">` : art("uai-lab-promo")}</div>
     </div></section>` : ""}`;
   };
 

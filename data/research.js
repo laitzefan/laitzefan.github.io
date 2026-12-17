@@ -577,8 +577,8 @@ SITE.projects = [
       "VR installation works: Fan, Lai-Tze. “0327” and “0328.” Still images. *Memory Eternal.* 2023.",
       "Award: Winner, 2023 Digital Humanities Awards, “Best Use of DH for Fun.” [Results](http://dhawards.org/dhawards2023/results/)",
       "Award: Shortlisted, 2023 New Media Writing Prize (UK), “Interactive Fiction.”",
-      "Exhibition: 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. 12–15 July 2023.",
-      "Roundtable: “Mourning, Memory, and Immersive Empathy in ‘Memory Eternal’ Вічная Пам’ять: Book of Mourning.” 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. July 2023.",
+      "Exhibition: The Decameron Collective. *Memory Eternal: The Book of Mourning*. 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. 12–15 July 2023.",
+      "Roundtable: The Decameron Collective. “Mourning, Memory, and Immersive Empathy in ‘Memory Eternal’ Вічная Пам’ять: Book of Mourning.” 2023 Meeting of the Electronic Literature Organization. Coimbra, Portugal. July 2023.",
       "Conference presentation: Tschofen, Monique, Jolene Armstrong, Caitlin Fisher, Kari Maaren, Siobhan O’Flynn, Izabella Pruska-Oldenhof, Kelly Egan, Angela Joosse, and Lai-Tze Fan. “Digital Humanities as Memory Work: *Memory Eternal* as a Virtual Site of Mourning.” 2024 Global Digital Humanities Symposium. 20 March 2024."
     ],
     links: [{ label: "Project page on the Decameron Collective site", url: "https://www.decameroncollective.com/memory-eternal-doc-2023" }]
@@ -608,9 +608,9 @@ SITE.projects = [
       "Digital installations: Fan, Lai-Tze, with Caitlin Fisher (“Pi” and “Theodore Edinburgh”), Jolene Armstrong (“Hospital Bag”), and Monique Tschofen (“The Dressmaker’s Daughter”). Film and animation. *Decameron 2.0.* 2022.",
       "Award: Honourable Mention, 2023 Robert Coover Award for a Work of Electronic Literature, Electronic Literature Organization.",
       "Journal article: Tschofen, Monique, Siobhan O’Flynn, Jolene Armstrong, Lai-Tze Fan, Caitlin Fisher, Izabella Pruska-Oldenhof, Angela Joosse, Kari Maaren, and Kelly Egan. [“A Research-co-Creation of Care: Feminist Speculation, Collaboration, and Curation in the *Decameron 2.0* Virtual Gallery.”](https://utppublishing.com/doi/10.3138/utq.93.04.06) *University of Toronto Quarterly* vol. 93, no. 4, 2025, pp. 612-52.",
-      "Exhibition: *Decameron 2.0 Virtual Gallery.* 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 29–31 May 2022.",
-      "Panel: “Speculative Archives and World Building: The Decameron 2.0.” 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 31 May 2022.",
-      "Panel: “Decameron 2.0.” Toronto Metropolitan University Centre for Digital Humanities. Toronto, Canada. 17 March 2022.",
+      "Exhibition: The Decameron Collective. *Decameron 2.0 Virtual Gallery.* 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 29–31 May 2022.",
+      "Panel: The Decameron Collective. “Speculative Archives and World Building: The Decameron 2.0.” 2022 Meeting of the Electronic Literature Organization. Lake Como, Italy. 31 May 2022.",
+      "Panel: The Decameron Collective. “Decameron 2.0.” Toronto Metropolitan University Centre for Digital Humanities. Toronto, Canada. 17 March 2022.",
       "Interview: [“In Conversation with the Decameron 2.0.”](http://electronicbookreview.com/essay/decameron-2-0/) *electronic book review*. 12 September 2021.",
       "Grant: Co-Applicant, “Decameron 2.0: Feminist Collaborative Digital Storytelling in the New Age of the Plague.” Athabasca University Special Research Opportunities Fund. 2021. PI: Jolene Armstrong."
     ],
@@ -841,9 +841,9 @@ SITE.projects = [
       "The Collective’s works include the virtual gallery [*Decameron 2.0*](project.html?id=decameron-2-0) (2022), the award-winning VR world [*Memory Eternal*](project.html?id=memory-eternal) (2023), and the augmented reality installation [*Metamorphoses: Love Letters to Shared Futures*](project.html?id=metamorphoses) (2025). See the Collective’s [website](https://www.decameroncollective.com/) for more of its created, creative, collaborative works."
     ],
     outputs: [
-      "Virtual art gallery: [*Decameron 2.0*](project.html?id=decameron-2-0). 2022–2023.",
-      "VR installation: [*Memory Eternal: The Book of Mourning*](project.html?id=memory-eternal). 2023.",
-      "AR installation: [*Metamorphoses: Love Letters to Shared Futures*](project.html?id=metamorphoses). 2025.",
+      "Virtual art gallery: The Decameron Collective. [*Decameron 2.0*](project.html?id=decameron-2-0). 2022–2023.",
+      "VR installation: The Decameron Collective. [*Memory Eternal: The Book of Mourning*](project.html?id=memory-eternal). 2023.",
+      "AR installation: The Decameron Collective. [*Metamorphoses: Love Letters to Shared Futures*](project.html?id=metamorphoses). 2025.",
       "Grant: Collaborator, “Digital Imaginations and the *Decameron* Storyworld (DIDS).” SSHRC Insight Development Grant. 2023–2025. PI: Jolene Armstrong.",
       "Workshop: Co-Host, “Create-a-Thon: Digital Story-Telling Practice and Creation as Feminist Collaboration and Care, with the Decameron Collective.” Digital Literature for Social Good Unconference, Electronic Literature Organization. January 2023."
     ],
