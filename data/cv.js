@@ -135,6 +135,7 @@ Canada Research Chair in Technology and Social Change.
 Total funding awarded: $27,538,666 CAD
 Total funding as Principal Investigator: $1,571,734 CAD
 † *Declined due to institution change and because funds were not transferable.*
+‡ *In-kind funds only.*
 
 ## Major Awards and Honours
 
@@ -664,7 +665,7 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **2026** Serinha Murgorgo, *Operationalising Responsible AI Principles in Organisations*. International visiting PhD Candidate from the Norwegian University of Science and Technology, Norway.
 - **2026** René González Medina, *The Configuration of Artificial Intelligence Policy in Chile*. International visiting PhD Candidate from Universidad Alberto Hurtado, Chile.
 - **2025–present** Yan Qiu, *Chinese Newcomers’ Digital Identities Under Siege in Canada: Algorithmic Misrepresentation, Societal Fragmentation, and the Crisis of Trust*. Department of Sociology and Legal Studies, University of Waterloo.
-- **2023–present** Jasmine Mattey, *“Dear Africa/You have many narratives”: Emerging Forms of E-Literature Beyond the South African Novel*. Department of Linguistic, Literary, and Aesthetic Studies, University of Bergen, Norway. Co-supervised with Jill Walker Rettberg and Tasnim Qutait (SOAS, UK). Funded by the Norway SFF Scheme.
+- **2023–present** Jasmine Mattey, “Dear Africa/You have many narratives”: *Emerging Forms of E-Literature Beyond the South African Novel*. Department of Linguistic, Literary, and Aesthetic Studies, University of Bergen, Norway. Co-supervised with Jill Walker Rettberg and Tasnim Qutait (SOAS, UK). Funded by the Norway SFF Scheme.
 - **2019–present** Rebecca Anderson, *Being There: Tracing Media and Modal Immersion through Aesthetics, Interface, and Embodiment*. Department of English, University of Waterloo. Co-supervised with CRC Ashley Rose Mehlenbacher. Funded by SSHRC and OGS.
 - **2021–2025** Dr. Jin Sol Kim, *Fade to White: Constructions of Racial Subjectivity in (Digital) Photography*. Department of English, University of Waterloo. Co-supervised with Aimée Morrison. Funded by SSHRC and OGS. Defended 20 October 2025.
 - **2019–2025** Dr. Kem-Laurin Lubin, *Ethotic Heuristics in Artificial Intelligence: A Rhetorical Framework for Guiding Responsible Data Design Praxis in Healthcare and Surveillance*. Department of English, University of Waterloo. Co-supervised with Randy Harris. Funded by OGS (part-time student; not eligible for SSHRC). Defended 21 November 2025.
