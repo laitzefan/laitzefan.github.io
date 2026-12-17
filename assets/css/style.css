@@ -722,3 +722,11 @@ a.trainee:hover { color: var(--red); }
 .arrow-list li.has-icon { padding-left: 0; }
 .arrow-list li.has-icon::before { content: none; }
 .ft-icon { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.17em; margin-right: 0.45em; }
+/* News and events: upcoming events use the Research page's sideways rows. In the compact list on narrow
+   screens, the location sits beside the picture and the summary is left out. */
+.news-row .type-top { justify-content: flex-end; min-height: 0; }
+@media (max-width: 34rem) {
+  .swipe-row > .card > div { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: 0.8rem; align-items: center; }
+  .swipe-row .card .sub { grid-column: 2; margin: 0; font-size: 0.85rem; }
+  .swipe-row .card .desc { display: none; }
+}
