@@ -265,7 +265,7 @@
         <p>${rich(S.labBlurb || "")}</p>
         <a class="arrow" href="${esc(S.labUrl)}"><span aria-hidden="true">➝</span> Visit the U&amp;AI Lab</a>
       </div>
-      <div class="img">${S.labImage ? `<img src="${esc(S.labImage)}" alt="${esc(plain(S.labImageAlt || ""))}" loading="lazy">` : art("uai-lab-promo")}</div>
+      <div class="img${S.labImage ? " photo" : ""}">${S.labImage ? `<img src="${esc(S.labImage)}" alt="${esc(plain(S.labImageAlt || ""))}" loading="lazy">` : art("uai-lab-promo")}</div>
     </div></section>` : ""}`;
   };
 

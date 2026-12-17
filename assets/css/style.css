@@ -684,3 +684,7 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .promo .img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .home-grid .card .t { font-size: 1.15rem; }
 @media (max-width: 40rem) { .home-grid .card .t { font-size: 1rem; } }
+/* The Lab photo on the home page: show its full height; if the frame is narrower than the photo, crop from the right. */
+.promo .img.photo { aspect-ratio: 2000 / 1020; }
+.promo .img.photo img { object-position: left center; }
+@media (max-width: 52rem) { .promo .img.photo { aspect-ratio: 16 / 9; } }
