@@ -702,7 +702,7 @@ SITE.projects = [
       "*Post-Digital* charts the history of the digital revolution and gauges its impact on contemporary literature, art, criticism, and theory.",
       "Collecting more than 20 years’ worth of major interventions from the pioneering journal *electronic book review*, this landmark 2-volume set contains close to 100 seminal articles from leading scholars, writers and digital artists, including Mark Amerika, Jan Baetens, Serge Bouchardon, Kiki Benzon, R. M. Berry, Anne Burdick, Stephen J. Burn, John Cayley, David Ciccoricco, Astrid Ensslin, David Golumbia, Paul Harris, N. Katherine Hayles, Matthew G. Kirschenbaum, Joseph McElroy, Brian McHale, Timothy Morton, Nick Montfort, Stuart Moulthrop, John Durham Peters, Scott Rettberg, Stephanie Strickland, Ronald Sukenick, Joseph Tabbi, Cary Wolfe, Laura Dassow Walls and Rob Wittig.",
       "*Post-Digital* also includes new essays chronicling the most recent, multimodal developments in the literary field, a series of introductions by several generations of *ebr* co-editors surveying the long history of thinking about the digital, and a comprehensive bibliography of further reading.",
-      "Dr. Fan wrote the collection’s [annotated bibliography](https://laitzefan.wordpress.com/wp-content/uploads/2020/08/fan-post-digital-debates-selective-annotated-bibliography.pdf), which is available for citation purposes."
+      "Dr. Fan wrote the collection’s [annotated bibliography](assets/docs/post-digital-selective-annotated-bibliography.pdf), which is available for citation purposes."
     ],
     outputs: [],
     links: []

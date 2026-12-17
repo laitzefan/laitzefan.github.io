@@ -24,8 +24,7 @@ SITE.resources = {
     { title: "How to Design Games that Promote Racial Equity", type: "Guide", year: "2021", description: "By Lai-Tze Fan, Kishonna L. Gray, and Aynur Kadir, in *electronic book review*, for the special issue “Critical Making, Critical Design.”", url: "https://electronicbookreview.com/essay/games-racial-equity/", license: "" }
   ],
   writing: [
-    /* This PDF is still on the old WordPress site. Copy it into assets/docs/ and change the url before that site closes. */
-    { title: "A Selective Annotated Bibliography for Further Reading", type: "Bibliography", year: "2020", description: "Written by Dr. Fan for *Post-Digital: Dialogues and Debates from electronic book review* (Bloomsbury Academic, 2020), and shared for citation purposes.", url: "https://laitzefan.wordpress.com/wp-content/uploads/2020/08/fan-post-digital-debates-selective-annotated-bibliography.pdf", license: "" },
+    { title: "A Selective Annotated Bibliography for Further Reading", type: "Bibliography", year: "2020", description: "Written by Dr. Fan for *Post-Digital: Dialogues and Debates from electronic book review* (Bloomsbury Academic, 2020), and shared for citation purposes.", url: "assets/docs/post-digital-selective-annotated-bibliography.pdf", license: "" },
     { title: "How to Succeed at Online Teaching and Virtual Education", type: "Guide", year: "2020", description: "By Rebecca Anderson and Lai-Tze Fan. Originally published in *Hook & Eye* (2020).", url: "assets/docs/how-to-succeed-at-online-teaching.pdf", license: "" },
     { title: "How to Write an Academic Cover Letter", type: "Guide", year: "2017", description: "By Lai-Tze Fan. Originally published in *Hook & Eye* (2017) and reprinted in 2018.", url: "assets/docs/how-to-write-an-academic-cover-letter.pdf", license: "" }
   ]
