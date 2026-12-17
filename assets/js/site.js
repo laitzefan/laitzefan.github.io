@@ -234,8 +234,6 @@
   pages.home = () => {
     setTitle("");
     const upcoming = D.news.filter(isUpcoming).sort((a, b) => parseDate(a.date) - parseDate(b.date));
-    const latest = D.news.filter((n) => !isUpcoming(n)).sort(byDateDesc).slice(0, 3);
-    const featured = list(S.featuredProjects).map((id) => projects.get(id)).filter(Boolean);
     return `
     <section class="wrap hero" aria-labelledby="intro-title">
       <div class="hero-text">
@@ -248,16 +246,6 @@
       <h2 class="sec-title" id="s-events">Upcoming events</h2>
       <ul class="grid g3 home-grid">${upcoming.slice(0, 3).map((n) => newsCard(n, false, true)).join("")}</ul>
       ${arrow("news.html#upcoming", "All events")}
-    </section>` : ""}
-    ${featured.length ? `<section class="wrap sec" aria-labelledby="s-research">
-      <h2 class="sec-title" id="s-research">Research</h2>
-      <ul class="grid g4 home-grid">${featured.map((p) => projectCard(p, true)).join("")}</ul>
-      ${arrow("research.html", "All research")}
-    </section>` : ""}
-    ${latest.length ? `<section class="wrap sec" aria-labelledby="s-news">
-      <h2 class="sec-title" id="s-news">News</h2>
-      <ul class="grid g3 home-grid">${latest.map((n) => newsCard(n, true)).join("")}</ul>
-      ${arrow("news.html", "All news and events")}
     </section>` : ""}
     ${S.labUrl ? `<section class="wrap sec" aria-labelledby="s-lab"><div class="promo">
       <div>

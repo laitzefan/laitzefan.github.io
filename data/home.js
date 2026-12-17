@@ -26,8 +26,6 @@ SITE.site = {
   headshot: "assets/img/lai-tze-fan-headshot.jpg",
   headshotAlt: "Portrait of Lai-Tze Fan",
   /* Project ids from research.js to show on the home page. */
-  /* Projects shown on the home page. Leave the list empty to hide the Research section. */
-  featuredProjects: [],
   labUrl: "https://uai-lab.github.io/",
   /* Photo for the U&AI Lab card at the bottom of the home page. */
   labImage: "assets/img/uai-lab-group.jpg",
