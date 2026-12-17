@@ -657,30 +657,30 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **2025–2026** Dr. Michael Iantorno, “Longplay: Cultivating Economically Sustainable Game Studios in Canada.” Departments of Sociology, Communication Arts, and English, University of Waterloo. Funded by the Baby Ghosts non-profit organization and the Mitacs Accelerate Research Program.
   - 2026–: Assistant Professor of Critical and Creative Industries, University College Dublin, Ireland.
 - **2024–2026** Dr. Paula Nuñez de Villavicencio, “Trust in Research Undertaken in Science and Technology.” Departments of English and Mechanical and Mechatronics Engineering, University of Waterloo. Funded by a Provost Interdisciplinary Scholar Fellowship.
-  - 2026–: Limited Term Appointment Assistant Professor of AI, Department of Communications, Wilfrid Laurier University, Canada.
+  - 2026–: Assistant Professor of AI, Department of Communications, Wilfrid Laurier University, Canada.
 
 ### Doctoral Supervision
 
-- **2026** Serinha Murgorgo, “Operationalising Responsible AI Principles in Organisations.” International visiting PhD Candidate from the Norwegian University of Science and Technology, Norway.
-- **2026** René González Medina, “The Configuration of Artificial Intelligence Policy in Chile.” International visiting PhD Candidate from Universidad Alberto Hurtado, Chile.
-- **2025–present** Yan Qiu, “Chinese Newcomers’ Digital Identities Under Siege in Canada: Algorithmic Misrepresentation, Societal Fragmentation, and the Crisis of Trust.” Department of Sociology and Legal Studies, University of Waterloo.
-- **2023–present** Jasmine Mattey, “‘Dear Africa/You have many narratives’: Emerging Forms of E-Literature Beyond the South African Novel.” Department of Linguistic, Literary, and Aesthetic Studies, University of Bergen, Norway. Co-supervised with Jill Walker Rettberg and Tasnim Qutait (SOAS, UK). Funded by the Norway SFF Scheme.
-- **2019–present** Rebecca Anderson, “Being There: Tracing Media and Modal Immersion through Aesthetics, Interface, and Embodiment.” Department of English, University of Waterloo. Co-supervised with CRC Ashley Rose Mehlenbacher. Funded by SSHRC and OGS.
-- **2021–2025** Dr. Jin Sol Kim, “Fade to White: Constructions of Racial Subjectivity in (Digital) Photography.” Department of English, University of Waterloo. Co-supervised with Aimée Morrison. Funded by SSHRC and OGS. Defended 20 October 2025.
-- **2019–2025** Dr. Kem-Laurin Lubin, “Ethotic Heuristics in Artificial Intelligence: A Rhetorical Framework for Guiding Responsible Data Design Praxis in Healthcare and Surveillance.” Department of English, University of Waterloo. Co-supervised with Randy Harris. Funded by OGS (part-time student; not eligible for SSHRC). Defended 21 November 2025.
+- **2026** Serinha Murgorgo, *Operationalising Responsible AI Principles in Organisations*. International visiting PhD Candidate from the Norwegian University of Science and Technology, Norway.
+- **2026** René González Medina, *The Configuration of Artificial Intelligence Policy in Chile*. International visiting PhD Candidate from Universidad Alberto Hurtado, Chile.
+- **2025–present** Yan Qiu, *Chinese Newcomers’ Digital Identities Under Siege in Canada: Algorithmic Misrepresentation, Societal Fragmentation, and the Crisis of Trust*. Department of Sociology and Legal Studies, University of Waterloo.
+- **2023–present** Jasmine Mattey, *“Dear Africa/You have many narratives”: Emerging Forms of E-Literature Beyond the South African Novel*. Department of Linguistic, Literary, and Aesthetic Studies, University of Bergen, Norway. Co-supervised with Jill Walker Rettberg and Tasnim Qutait (SOAS, UK). Funded by the Norway SFF Scheme.
+- **2019–present** Rebecca Anderson, *Being There: Tracing Media and Modal Immersion through Aesthetics, Interface, and Embodiment*. Department of English, University of Waterloo. Co-supervised with CRC Ashley Rose Mehlenbacher. Funded by SSHRC and OGS.
+- **2021–2025** Dr. Jin Sol Kim, *Fade to White: Constructions of Racial Subjectivity in (Digital) Photography*. Department of English, University of Waterloo. Co-supervised with Aimée Morrison. Funded by SSHRC and OGS. Defended 20 October 2025.
+- **2019–2025** Dr. Kem-Laurin Lubin, *Ethotic Heuristics in Artificial Intelligence: A Rhetorical Framework for Guiding Responsible Data Design Praxis in Healthcare and Surveillance*. Department of English, University of Waterloo. Co-supervised with Randy Harris. Funded by OGS (part-time student; not eligible for SSHRC). Defended 21 November 2025.
   - 2026–: Postdoctoral Fellow, Digital Policy Hub, Centre for International Governance Innovation, Canada.
 
 ### Doctoral Committees
 
-- **2025–present** Justin Lahey, “Addressing Demographic Bias in Facial Recognition Technology: A Framework Analysis of Key Epistemic Views.” Department of Sociology and Legal Studies, University of Waterloo.
-- **2022–present** Jessica K. Gill, “Mapping a History of #HighSchoolToo.” Department of Sociology and Legal Studies, University of Waterloo. Funded by OGS.
-- **2022–present** Stacey Colliver, “Democratizing Online Communities and Content Moderation.” Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS.
-- **2019–present** Jonathan Baltrusaitis, “Space, Time and Story: Cultural Memory in Civic Spaces and Narrative Opportunities of Locative Augmented Reality.” Department of English, University of Waterloo.
-- **2019–present** Alexander Fleck, “Blackbox Design and Consumer Electronics: Understanding Video Game Platforms through Community Engagement.” Department of English, University of Waterloo.
-- **2021–2025** Dr. Jerika Sanderson, “Investigating Representations of Biovalue in Science Journalism and Science Fiction.” Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 10 December 2025.
-- **2024–2025** Dr. Karmvir Padda, “Misogyny and Extremism Across Forums, Podcasts, and Manifestos: A Mixed-Methods Study.” Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS. Defended 1 December 2025.
-- **2016–2024** Dr. Kenneth Alba, “Literary Informatics.” Department of English, Boston University, United States. Funded by the MIT Funk Fellowship. Defended 2 December 2024.
-- **2020–2024** Dr. Shannon Lodoen, “Subjectivity Under the Smartphone: The Rhetorical Construction of Subjects through Digital Communications Technology.” Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 28 June 2024.
+- **2025–present** Justin Lahey, *Addressing Demographic Bias in Facial Recognition Technology: A Framework Analysis of Key Epistemic Views*. Department of Sociology and Legal Studies, University of Waterloo.
+- **2022–present** Jessica K. Gill, *Mapping a History of #HighSchoolToo*. Department of Sociology and Legal Studies, University of Waterloo. Funded by OGS.
+- **2022–present** Stacey Colliver, *Democratizing Online Communities and Content Moderation*. Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS.
+- **2019–present** Jonathan Baltrusaitis, *Space, Time and Story: Cultural Memory in Civic Spaces and Narrative Opportunities of Locative Augmented Reality*. Department of English, University of Waterloo.
+- **2019–present** Alexander Fleck, *Blackbox Design and Consumer Electronics: Understanding Video Game Platforms through Community Engagement*. Department of English, University of Waterloo.
+- **2021–2025** Dr. Jerika Sanderson, *Investigating Representations of Biovalue in Science Journalism and Science Fiction*. Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 10 December 2025.
+- **2024–2025** Dr. Karmvir Padda, *Misogyny and Extremism Across Forums, Podcasts, and Manifestos: A Mixed-Methods Study*. Department of Sociology and Legal Studies, University of Waterloo. Funded by SSHRC and OGS. Defended 1 December 2025.
+- **2016–2024** Dr. Kenneth Alba, *Literary Informatics*. Department of English, Boston University, United States. Funded by the MIT Funk Fellowship. Defended 2 December 2024.
+- **2020–2024** Dr. Shannon Lodoen, *Subjectivity Under the Smartphone: The Rhetorical Construction of Subjects through Digital Communications Technology*. Department of English, University of Waterloo. Funded by SSHRC and OGS. Defended 28 June 2024.
 
 ### Doctoral Area and Comprehensive Exams
 
@@ -728,22 +728,6 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **08/2017–present** Director of Communications, *electronic book review*
 - **08/2017–09/2020** Associate Editor, *electronic book review* (peer-reviewed, open-access journal)
 
-### Scholarly Review
-
-- **01/2026** Academic Funding Reviewer, NSERC Discovery Grant. 1 grant.
-- **11/2023** Peer-Review Reader, *Media+Environment* journal. 2 manuscripts.
-- **07/2023** Peer-Review Reader, *Surveillance & Society* journal. 1 manuscript.
-- **11/2022** Peer-Review Reader, *Feminist Media Studies* journal. 1 manuscript.
-- **2020** 2021 International Editorial Consultant, *Electronic Literature Collection 4*
-- **09/2019** Contributing Author, *Hook & Eye*
-- **06/2019–06/2020** Entry Curator and Author, *Electronic Literature Directory*
-- **05/2019** Peer-Review Reader, *Oxford Research Encyclopedia of Literature*. 1 manuscript.
-- **03/2019** Peer-Review Reader, *Behaviour & Information Technology* journal. 2 manuscripts.
-- **03/2019** Peer-Review Reader, *Media Theory* journal. 3 manuscripts.
-- **03/2018** Academic Funding Reviewer, The Education University of Hong Kong. 1 grant.
-- **01/2018** Peer-Review Reader, *Open Library of Humanities Journal*. 1 manuscript.
-- **06/2012–08/2016** Peer-Review Reader, *Inquire: Journal of Comparative Literature*. 6 manuscripts.
-
 ### Academic Committees and Delegations
 
 ### Professional
@@ -776,15 +760,23 @@ CONFERENCE PRESENTATIONS (total: 52) *(solo authored unless otherwise indicated)
 - **09/2017–08/2018** Undergraduate Directed Research Project Tutor, Department of Cultural Studies, Lingnan University.
 - **09/2017–08/2018** English Language Enhancement Programme and Curriculum Committee Member Lingnan University.
 - **09/2017–08/2018** Doctoral and M.Phil Student Admissions Panel Member, Department of Cultural Studies, Lingnan University.
-- **09/2012–09/2014** Communication and Culture Program Representative, Graduate Students’ Association, York University.
-- **01/2014–04/2014** Ph.D. Representative for Doctoral Admissions, Joint Graduate Program in Communcation and Culture. York and Toronto Metropolitan Universities.
-- **09/2013–04/2014** Ph.D. Representative to the Executive Committee, Joint Graduate Program in Communication and Culture. York and Toronto Metropolitan Universities.
 - **09/2012–09/2013** President, Communication and Culture Graduate Students’ Association, York and Toronto Metropolitan Universities.
-- **09/2011–09/2012** Ph.D. Internal Program Representative, Communication and Culture Graduate Students’ Association, York and Toronto Metropolitan Universities.
-- **09/2009–09/2010** English and Film Studies Program Representative, Board of Directors of the Graduate Students’ Association, Wilfrid Laurier University.
-- **09/2009–09/2010** Advocacy and Student Issues Committee, Graduate Students’ Association, Wilfrid Laurier University.
-- **09/2009–05/2010** Master’s Representative to the Department-in-Council, Department of English and Film Studies, Wilfrid Laurier University.
 
+### Scholarly Review
+
+- **01/2026** Academic Funding Reviewer, NSERC Discovery Grant.
+- **11/2023** Peer-Review Reader, *Media+Environment* journal.
+- **07/2023** Peer-Review Reader, *Surveillance & Society* journal.
+- **11/2022** Peer-Review Reader, *Feminist Media Studies* journal.
+- **2020** 2021 International Editorial Consultant, *Electronic Literature Collection 4*
+- **09/2019** Contributing Author, *Hook & Eye*
+- **06/2019–06/2020** Entry Curator and Author, *Electronic Literature Directory*
+- **05/2019** Peer-Review Reader, *Oxford Research Encyclopedia of Literature*.
+- **03/2019** Peer-Review Reader, *Behaviour & Information Technology* journal.
+- **03/2019** Peer-Review Reader, *Media Theory* journal.
+- **03/2018** Academic Funding Reviewer, The Education University of Hong Kong.
+- **01/2018** Peer-Review Reader, *Open Library of Humanities Journal*.
+- **06/2012–08/2016** Peer-Review Reader, *Inquire: Journal of Comparative Literature*.
 
 `
 };
