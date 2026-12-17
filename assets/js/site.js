@@ -196,6 +196,8 @@
   const renderCv = (src) => {
     const toc = [];
     let html = "", items = null, inSec = false, secItems = [];
+    const COUNT = "\u0000count\u0000";
+    const endSec = () => { if (inSec) { html = html.replace(COUNT, `(${secItems.length})`) + "</section>"; } };
     /* An entry ending in {{amount}} (or {{amount | second line}}) shows the amount in a right-hand column. */
     const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
     const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; secItems.push(...items); items = null; } };
@@ -205,11 +207,13 @@
       let m;
       if ((m = line.match(/^##\s+(.*)$/)) && !line.startsWith("###")) {
         close();
-        if (inSec) html += "</section>";
+        endSec();
         secItems = [];
-        const id = "cv-" + slug(m[1]);
-        toc.push([id, m[1]]);
-        html += `<section class="cv-sec" aria-labelledby="${id}"><h2 id="${id}">${mdInline(m[1])}</h2>`;
+        /* "## Title {{count}}" shows the number of entries in the section after its title. */
+        const counted = /\s*\{\{count\}\}$/.test(m[1]), title = m[1].replace(/\s*\{\{count\}\}$/, "");
+        const id = "cv-" + slug(title);
+        toc.push([id, title]);
+        html += `<section class="cv-sec" aria-labelledby="${id}"><h2 id="${id}">${mdInline(title)}${counted ? ` <span class="cv-count">${COUNT}</span>` : ""}</h2>`;
         inSec = true;
         return;
       }
@@ -236,7 +240,7 @@
       html += `<p class="cv-para">${mdInline(line.trim())}</p>`;
     });
     close();
-    if (inSec) html += "</section>";
+    endSec();
     return { html, toc };
   };
 

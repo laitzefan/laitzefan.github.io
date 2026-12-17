@@ -64,7 +64,7 @@ SITE.cv = {
 - **11/2024** Consultant, United Nations Development Programme (UNDP). *Focus:* Landscape Paper for the UNDP Strategic Plan (2026 – 2029)
 - **06/2024** AI Consultant, International Science Council (ISC) Global Science Policy Unit and United Nations Environment Programme (UNEP). *Focus:* UNEP-ISC Environmental Report
 
-## Research Funding
+## Research Funding {{count}}
 
 - **2026–2028** **PI** · University of Waterloo: Global Futures Fund {{183,662 CAD}}
 “TRuST and Innovation: A Collaborative Exchange for Infrastructures of Trust from Insight to Impact.” Co-PIs: Nobel Laureate Donna Strickland (Physics), Mary Wells (Dean of Engineering).
@@ -361,7 +361,7 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **01/2014–09/2014** Digital Archivist; Research Member, Modern Literature/Culture Research Centre (MLC), Toronto Metropolitan University, Canada. *Research foci:* digital archiving and database creation i) structuring the MLC Digital Image Archive Database ii) reorganizing the MLC periodical archive
 - **01/2012–04/2014** Research Member, Centre for Research on Language Contact, York University, Canada. *Research foci:* digital communication
 
-## Invited Talks – Solo
+## Invited Talks – Solo {{count}}
 
 - **07/2027** Keynote: “Research-Creation on/in/through AI.” Media Arts and Humanities Summer Intensive. Carleton University, Ottawa, Canada. 7 – 9 July 2027.
 - **06/2027** Plenary: TBA. Canadian Society for Digital Humanities. June 2027.
@@ -395,7 +395,7 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **02/2017** Lecture: “Digital Humanities: Who, How, What?” TAG Lab Cinq à Sept Speaker Series. Concordia University, Canada. 9 Feb 2017.
 - **01/2017** Lecture: “Reading in Between Media: The Intermedial—an Alternative Approach to Media History and Media Interactions.” Memorial University, Canada. 25 Jan 2017
 
-## Invited Talks – Panel, Roundtable, Lightning
+## Invited Talks – Panel, Roundtable, Lightning {{count}}
 
 - **11/2026** Panelist: “Show Your Work!” Panel: “Authorship and the Human.” Intelligence Humanities: Authorship, Auctoritas, and Generative AI. Northwestern University, Chicago, USA. 19 November 2026.
 - **11/2026** Panelist: “An Arts Lab in a STEM World.” Panel: “The Lab is Dead. Long Live the Lab!” Centre for Digital Humanities, Toronto Metropolitan University, Canada. 9 November 2026.
@@ -437,7 +437,7 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **06/2015** Roundtable speaker: “Spaces of Translation in the Digital Episteme: Digital Humanities Approaches to Literature, the Environment, and the Archive.” Glendon Translation Research Summer School. Glendon College, York University, Canada. 23 June 2015.
 - **05/2014** Roundtable speaker: “Comparative Media Studies and the Parameters of the Literary.” Roundtable: “Comparative Literature, Today and Tomorrow.” Canadian Comparative Literature Association. Congress 2014 of the Humanities and Social Sciences. St. Catharines, Canada. 25 May 2014.
 
-## Conference Presentations
+## Conference Presentations {{count}}
 
 *Solo-authored unless otherwise indicated.*
 
@@ -498,13 +498,13 @@ Total funding awarded: {{$27,527,316 CAD}}
   *Finalist in the University of Montréal English Graduate Students Society paper competition.*
 - **02/2010** “Cape and Masque: Variations of the Hero Myth in the Film Adaptation of *V for Vendetta*.” “Future Theory, Present Praxes” Interdisciplinary Graduate Conference, University of Guelph, Canada. 26 February 2010.
 
-## Poster or Tool Presentations
+## Poster or Tool Presentations {{count}}
 
 - **10/2026** Tool demonstration: Huang, Caroline, Haotian Mo, and Lai-Tze Fan. *Hands in the Stack: A VR Journey through AI’s Hardware Supply Chain*. 4S Conference “Making and Doing” event, Toronto, Canada, October 2026.
 - **06/2025** Poster: Kim, Jin Sol, Amanda Yu, Chloe Nguyen, and Lai-Tze Fan. “Analyzing Technosolutionism in Image-Based Synthetic Data Companies.” IEEE-ETHICS Conference, Northwestern University, USA. 8 June 2025.
 - **03/2017** Poster: Balli, Fabio and Lai-Tze Fan. “Health Education: Playing and Creating Games.” Department of Education Graduate Symposium, Concordia University, Canada.
 
-## Guest Lectures & Colloquia
+## Guest Lectures & Colloquia {{count}}
 
 - **02/2026** Guest lecture: “Critical Making and Research-Creation.” Course: “ENG 6819: Critical Making in Digital Humanities.” College of Arts and Humanities. University of Central Florida, USA. 04 February 2026. Virtual.
 - **03/2025** Guest lecture: “L’écriture créative à l’ère de l’intelligence artificielle.” Département Lettres modernes, cinéma et Occitan. Université de Toulouse, France. 25 March 2025.
@@ -590,19 +590,6 @@ Total funding awarded: {{$27,527,316 CAD}}
 - **03/2015** Co-Organizer with Nico Dicecco. “The Subject Beside Itself: Ecstasies of Juxtaposition” panel. 2015 Annual Meeting of the American Comparative Literature Association. 23 March 2015.
 - **03/2014** Co-Organizer with Nico Dicecco. “Approaches to Comparative Media and Digital Culture I, II” panel. 2014 Annual Meeting of the American Comparative Literature Association. 22 March 2014.
 - **04/2013** Organizer. “Reader Re-Orientation: The Navigation of Space in Multimodal Literature I, II, III” panel. 2013 Annual Meeting of the American Comparative Literature Association. 7 April 2013.
-
-## Training in Digital Media and the Digital Humanities
-
-- **10/2016–12/2016** Course: “Interactive Fiction and Game Writing” Quebec Writers’ Federation, Montréal, QC *Software programs:* Twine; Bitsy; Inkle
-- **11/2016** Workshop: “Libremapping: Open Source Video Mapping Software” Milieux Institute for Arts, Culture, and Technology, Concordia University *Software program:* MapMap
-- **10/2016** Workshop: “Cross-Species Game Design” ReFIG (Refiguring Innovation in Games); Milieux Institute for Arts, Culture, and Technology, Concordia University
-- **09/2016** Workshop: “Closed Loop 3D Printing” Milieux Institute for Arts, Culture, and Technology, Concordia University
-- **06/2016** Course: “Introduction to Electronic Literature” 2016 Digital Humanities Summer Institute, University of Victoria *Course hosted by the Electronic Literature Organization*
-- **05/2015** Workshop: “Voyant: Text Analysis Tools” Digital Humanities Summer Institute; Canadian Society for Digital Humanities. *Software program:* Voyant
-- **05/2014–08/2014** Creative Coding Collaborative Learning Seminar (online) School of Computer Science, University of Birmingham, United Kingdom *Selected for this seminar; seminar supported by the Google AnitaB.org Memorial Scholarship for Women in Technology. Programming language:* Processing
-- **06/2014–07/2014** FutureLearn Creative Coding MOOC (massive online coding course). Monash University, Australia *Programming language:* Processing
-- **05/2014** Workshop: “Game-Making Tools.” Dames Making Games, Toronto.
-- **04/2014** Workshop: “Playing with Twine: Hypertext and E-Poetry.” “E-Poetry, Performance, Play” Poetry Reading and Exhibition, York University *Software program:* Twine
 
 ## Courses Taught
 
