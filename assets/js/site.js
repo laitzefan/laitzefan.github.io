@@ -193,13 +193,33 @@
   };
   /* Block Markdown: ## and ### headings, "- " entries (a leading **date** goes in the left column),
      "  - " sub-entries, and lines straight after an entry that belong to it. */
+  /* Trainee names (SITE.cv.trainees) get a dotted underline; names with a Lab profile link to it.
+     Only text outside tags and outside existing links is changed, so escaping is unaffected. */
+  const traineeMarker = (list) => {
+    const all = list(D.cv.trainees).flatMap((t) => list(t.names).map((n) => [esc(n), t.url || ""])).sort((a, b) => b[0].length - a[0].length);
+    if (!all.length) return (h) => h;
+    const url = new Map(all);
+    const re = new RegExp(all.map(([n]) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "g");
+    const wrap = (n) => url.get(n)
+      ? `<a class="trainee" href="${esc(url.get(n))}">${n}<span class="visually-hidden"> (trainee; U&amp;AI Lab profile)</span></a>`
+      : `<span class="trainee">${n}<span class="visually-hidden"> (trainee)</span></span>`;
+    return (h) => { let inA = 0; return h.split(/(<[^>]+>)/).map((part) => {
+      if (part.startsWith("<")) { if (/^<a[\s>]/.test(part)) inA++; else if (part === "</a>") inA--; return part; }
+      return inA ? part : part.replace(re, wrap);
+    }).join(""); };
+  };
+
   const renderCv = (src) => {
     const toc = [];
+    const marked = new Set(list(D.cv.traineeSections));
+    const mark = traineeMarker(list);
+    let secTitle = "";
+    const md = (t, it) => it && it.mark ? mark(mdInline(t)) : mdInline(t);
     let html = "", items = null, inSec = false, secItems = [];
     const COUNT = "\u0000count\u0000";
     const endSec = () => { if (inSec) { html = html.replace(COUNT, `(${secItems.length})`) + "</section>"; } };
     /* An entry ending in {{amount}} (or {{amount | second line}}) shows the amount in a right-hand column. */
-    const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
+    const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${md(it.text, it)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${md(m.text || m, it)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${md(x, it)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
     const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; secItems.push(...items); items = null; } };
     String(src || "").split("\n").forEach((raw) => {
       const line = raw.replace(/\s+$/, "");
@@ -212,6 +232,7 @@
         /* "## Title {{count}}" shows the number of entries in the section after its title. */
         const counted = /\s*\{\{count\}\}$/.test(m[1]), title = m[1].replace(/\s*\{\{count\}\}$/, "");
         const id = "cv-" + slug(title);
+        secTitle = title;
         toc.push([id, title]);
         html += `<section class="cv-sec" aria-labelledby="${id}"><h2 id="${id}">${mdInline(title)}${counted ? ` <span class="cv-count">${COUNT}</span>` : ""}</h2>`;
         inSec = true;
@@ -222,7 +243,7 @@
         items = items || [];
         const d = m[1].match(/^\*\*([^*]+)\*\*\s*(.*)$/);
         const t = d ? d[2] : m[1], am = t.match(/^(.*?)\s*\{\{(.+)\}\}\s*$/);
-        items.push({ date: d ? d[1] : "", text: am ? am[1] : t, amt: am ? am[2] : "", more: [], subs: [] });
+        items.push({ date: d ? d[1] : "", text: am ? am[1] : t, amt: am ? am[2] : "", more: [], subs: [], mark: marked.has(secTitle) });
         return;
       }
       if ((m = line.match(/^\s+-\s+(.*)$/)) && items) { items[items.length - 1].subs.push(m[1]); return; }
@@ -441,7 +462,7 @@
     setTitle("CV");
     const C = D.cv;
     const { html, toc } = renderCv(C.text);
-    return head("Curriculum vitae", C.lede, "", C.updated ? `<p class="when">Updated <time datetime="${esc(String(C.updated).slice(0, 7))}">${esc(parseDate(C.updated).toLocaleDateString("en-CA", { month: "long", year: "numeric" }))}</time></p>` : "") +
+    return head("Curriculum vitae", C.lede, "", (C.updated ? `<p class="when">Updated <time datetime="${esc(String(C.updated).slice(0, 7))}">${esc(parseDate(C.updated).toLocaleDateString("en-CA", { month: "long", year: "numeric" }))}</time></p>` : "") + (C.traineeNote ? `<p class="cv-key">${mdInline(C.traineeNote).replace(/\[\[(.+?)\]\]/g, '<span class="trainee">$1</span>')}</p>` : "")) +
       `<div class="wrap cv-tools"><button type="button" class="pill" id="print-cv">Print or save as PDF</button></div>
       <div class="wrap cv-layout">
         ${toc.length ? `<nav class="cv-toc" aria-labelledby="cv-toc-title"><h2 id="cv-toc-title">On this page</h2><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${mdInline(t)}</a></li>`).join("")}</ol></nav>` : ""}

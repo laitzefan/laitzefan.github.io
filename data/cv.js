@@ -15,8 +15,9 @@
   - Do not type a backtick (`) or a backslash inside the text.
 
   Left out of this public version on purpose: grant applications still under review, referees’
-  contact details, teaching evaluation scores and class sizes, and names of supervised students.
+  contact details, and teaching evaluation scores and class sizes. Students named here have agreed.
   Update "updated" whenever you change the CV.
+  Trainee names are listed under "trainees" below the text settings.
 */
 
 window.SITE = window.SITE || {};
@@ -24,6 +25,29 @@ window.SITE = window.SITE || {};
 SITE.cv = {
   updated: "2026-12-17",
   lede: "",
+  /* Students and trainees: their names get a dotted underline in the sections listed below.
+     Add a "url" to link the name (for example, to a U&AI Lab profile). Write each way the name appears. */
+  traineeNote: "[[Names with a dotted underline]] are students and trainees supervised by Dr. Fan. Names of U&AI Lab members link to their Lab profiles.",
+  traineeSections: ["Research Funding", "Publications", "Research-Creation & Artistic Works", "Invited Talks – Solo", "Invited Talks – Panel, Roundtable, Lightning", "Conference Presentations", "Poster or Tool Presentations", "Guest Lectures & Colloquia", "Organized Conferences & Events", "Organized Conference Seminars"],
+  trainees: [
+    { names: ["Jin Sol Kim", "Kim, Jin Sol"], url: "https://uai-lab.github.io/person.html?id=jin-sol-kim" },
+    { names: ["Alisha Anat", "Anat, Alisha"], url: "https://uai-lab.github.io/person.html?id=alisha-anat" },
+    { names: ["Caroline Huang", "Huang, Caroline"], url: "https://uai-lab.github.io/person.html?id=caroline-huang" },
+    { names: ["Haotian Mo", "Mo, Haotian"], url: "https://uai-lab.github.io/person.html?id=haotian-mo" },
+    { names: ["Deacon Sham", "Sham, Deacon"], url: "https://uai-lab.github.io/person.html?id=deacon-sham" },
+    { names: ["Cecilia A.W. Martin", "Martin, Cecilia A.W."], url: "https://uai-lab.github.io/person.html?id=cecilia-martin" },
+    { names: ["Chloe Nguyen", "Nguyen, Chloe"], url: "https://uai-lab.github.io/person.html?id=chloe-nguyen" },
+    { names: ["Amanda Yu", "Yu, Amanda"], url: "https://uai-lab.github.io/person.html?id=amanda-yu" },
+    { names: ["Tatum Weicker", "Weicker, Tatum"], url: "https://uai-lab.github.io/person.html?id=tatum-weicker" },
+    { names: ["Hasti Atapour", "Atapour, Hasti"] },
+    { names: ["Hania Ahmed", "Ahmed, Hania"] },
+    { names: ["Jerika Sanderson", "Sanderson, Jerika"] },
+    { names: ["Leslie Xin", "Xin, Leslie"] },
+    { names: ["Lulu Liu", "Liu, Lulu"] },
+    { names: ["Kem-Laurin Lubin", "Lubin, Kem-Laurin"] },
+    { names: ["Neha Ravella", "Ravella, Neha"] },
+    { names: ["Sukhmani Mukkar", "Mukkar, Sukhmani"] }
+  ],
   text: `
 ## Professional Appointments
 
