@@ -195,10 +195,10 @@
      "  - " sub-entries, and lines straight after an entry that belong to it. */
   const renderCv = (src) => {
     const toc = [];
-    let html = "", items = null, inSec = false;
+    let html = "", items = null, inSec = false, secItems = [];
     /* An entry ending in {{amount}} (or {{amount | second line}}) shows the amount in a right-hand column. */
     const item = (it) => `<li class="${[it.date ? "" : "undated", it.amt ? "has-amt" : ""].join(" ").trim()}">${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div>${it.amt ? `<p class="cv-amt">${it.amt.split("|").map((x, i) => i ? `<span>${mdInline(x.trim())}</span>` : mdInline(x.trim())).join("")}</p>` : ""}</li>`;
-    const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; items = null; } };
+    const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; secItems.push(...items); items = null; } };
     String(src || "").split("\n").forEach((raw) => {
       const line = raw.replace(/\s+$/, "");
       if (!line.trim()) { close(); return; }
@@ -206,6 +206,7 @@
       if ((m = line.match(/^##\s+(.*)$/)) && !line.startsWith("###")) {
         close();
         if (inSec) html += "</section>";
+        secItems = [];
         const id = "cv-" + slug(m[1]);
         toc.push([id, m[1]]);
         html += `<section class="cv-sec" aria-labelledby="${id}"><h2 id="${id}">${mdInline(m[1])}</h2>`;
@@ -224,6 +225,12 @@
       /* A line indented under an entry (without a dash) shows as an indented note. */
       if (items && /^\s{2,}\S/.test(line)) { items[items.length - 1].more.push({ text: line.trim(), indent: true }); return; }
       if (items) { items[items.length - 1].more.push(line.trim()); return; }
+      /* {{grants}} on its own line counts this section's entries with an amount, and those where the role is PI. */
+      if (line.trim() === "{{grants}}") {
+        const g = secItems.filter((it) => it.amt), pi = g.filter((it) => /^\*\*PI\*\*/.test(it.text)).length;
+        html += `<p class="cv-total">${g.length} grants, including ${pi} as Principal Investigator</p>`;
+        return;
+      }
       /* A line on its own ending in {{amount}} (such as a funding total) is right-aligned with the amounts above. */
       if ((m = line.trim().match(/^(.*?)\s*\{\{(.+)\}\}$/))) { html += `<p class="cv-total">${mdInline(m[1])} ${mdInline(m[2].trim())}</p>`; return; }
       html += `<p class="cv-para">${mdInline(line.trim())}</p>`;

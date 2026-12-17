@@ -697,5 +697,5 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 @media (max-width: 36rem) { .cv-rows > li.has-amt { grid-template-columns: minmax(0, 1fr); } .cv-amt { text-align: left; } .cv-amt span { display: inline; margin-left: 0.4em; } }
 .cv-total { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; margin-bottom: 0.35rem; }
 .cv-rows + .cv-total { margin-top: 2rem; }
-.cv-total + .cv-total { margin-bottom: 1.5rem; }
+.cv-total + .cv-para { margin-top: 1.5rem; }
 @media (max-width: 36rem) { .cv-total { text-align: left; } }
