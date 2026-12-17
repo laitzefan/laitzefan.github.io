@@ -93,9 +93,6 @@ SITE.cv = {
 - **2023** **Co-Applicant** · SSHRC: Partnership Grant Stage 1 {{20,000 CAD}}
 “Revue 3.0: écrire, transmettre, découvrir.” Université de Montréal. First round of competition. PI: Marcello Vitali-Rosati (CRC Tier 2) (Littératures de langue française).
   *Completed.*
-- **2023** **Collaborator** · University of Strathclyde, Scotland: International Strategic Partners (ISPs) Fund {{7,020 GBP | ≈ 11,350 CAD}}
-“Regulating Digital Technologies: Law, Ethics, Democracy.” PI: Birgit Schippers (Law School).
-  *Completed.*
 - **2023–2028** **PI** · Ontario Research Fund: Research Infrastructure Fund {{89,154 CAD}}
 “Unseen-AI (U&AI) Lab.” Joint with CFI-JELF.
 - **2023–2028** **PI** · Canada Foundation for Innovation: John R. Evans Leaders Fund {{89,154 CAD}}
