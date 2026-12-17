@@ -710,3 +710,11 @@ a.trainee:hover { color: var(--red); }
 /* Lists dated by single years only (such as awards) get a narrower year column. */
 .cv-amts.cv-years > li { grid-template-columns: 4rem minmax(0, 1fr) minmax(7.5rem, auto); }
 @media (max-width: 36rem) { .cv-amts.cv-years > li { grid-template-columns: minmax(0, 1fr); } }
+/* Home: on wider screens the opening fills the first screen, with the whole portrait visible,
+   so the next section starts below the fold. Stacked (narrow) layouts keep their natural height. */
+@media (min-width: 48.01rem) {
+  .hero { padding-block: 2rem; }
+  .hero-photo img { width: auto; max-width: 100%; max-height: calc(100svh - 7.5rem - 4rem); margin-inline: auto; display: block; }
+  .hero-photo figcaption { text-align: center; }
+}
+@media (min-width: 48.01rem) and (orientation: landscape) { .hero { min-height: calc(100svh - 4.5rem); } }
