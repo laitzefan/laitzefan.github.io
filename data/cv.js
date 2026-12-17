@@ -75,21 +75,27 @@ SITE.cv = {
 - **2025–2030** **PI** · SSHRC: Insight Grant {{382,300 CAD}}
 “Interdisciplinary Approaches toward Responsible Facial Recognition AI: Developing Technical, Ethical, and Regulatory Recommendations for Policymaking in Canada.”
 - **2025–2026** **PI** · SSHRC: Connection Grant {{25,000 CAD}}
-“The Electronic Literature Organization @25 International Conference.” Completed.
+“The Electronic Literature Organization @25 International Conference.”
+  *Completed.*
 - **2025–2026** **PI** · University of Waterloo: Bob Harding and Lois Claxton Humanities and Social Sciences Endowment Fund {{7,000 CAD}}
-“Interdisciplinary Approaches toward Responsible Facial Recognition AI.” Completed.
+“Interdisciplinary Approaches toward Responsible Facial Recognition AI.”
+  *Completed.*
 - **2024–2025** **PI** · Waterloo.AI Data and Artificial Intelligence Institute: Nexus Seed Funding {{20,000 CAD}}
-“Can Facial Recognition Technologies be both Racially Diverse and Ethical?: Interdisciplinary Approaches to Data Collection and AI Design.” Completed.
+“Can Facial Recognition Technologies be both Racially Diverse and Ethical?: Interdisciplinary Approaches to Data Collection and AI Design.”
+  *Completed.*
 - **2024–2031** **Co-Applicant** · SSHRC: Partnership Grant Stage 2 {{2,500,000 CAD}}
 “Revue 3.0: écrire, transmettre, découvrir.” Université de Montréal. PI: Marcello Vitali-Rosati (CRC Tier 2) (Littératures de langue française).
 - **2024–2027** **Co-Applicant** · SSHRC: Partnership Development Grant {{200,000 CAD}}
 “Developing Scholarly Digital Feminist Networks in Canada: Resources, Toolkits, and Outreach (DigFemNet).” University of Waterloo. PIs: Shana MacDonald (Communication Arts) and Brianna Wiens (English).
 - **2023–2025** **Collaborator** · SSHRC: Insight Development Grant {{66,750 CAD}}
-“Digital Imaginations and the *Decameron* Storyworld (DIDS).” Athabasca University. PI: Jolene Armstrong (Comparative Literature and English). Completed.
+“Digital Imaginations and the *Decameron* Storyworld (DIDS).” Athabasca University. PI: Jolene Armstrong (Comparative Literature and English).
+  *Completed.*
 - **2023** **Co-Applicant** · SSHRC: Partnership Grant Stage 1 {{20,000 CAD}}
-“Revue 3.0: écrire, transmettre, découvrir.” Université de Montréal. First round of competition. PI: Marcello Vitali-Rosati (CRC Tier 2) (Littératures de langue française). Completed.
+“Revue 3.0: écrire, transmettre, découvrir.” Université de Montréal. First round of competition. PI: Marcello Vitali-Rosati (CRC Tier 2) (Littératures de langue française).
+  *Completed.*
 - **2023** **Collaborator** · University of Strathclyde, Scotland: International Strategic Partners (ISPs) Fund {{7,020 GBP | ≈ 11,350 CAD}}
-“Regulating Digital Technologies: Law, Ethics, Democracy.” PI: Birgit Schippers (Law School). Completed.
+“Regulating Digital Technologies: Law, Ethics, Democracy.” PI: Birgit Schippers (Law School).
+  *Completed.*
 - **2023–2028** **PI** · Ontario Research Fund: Research Infrastructure Fund {{89,154 CAD}}
 “Unseen-AI (U&AI) Lab.” Joint with CFI-JELF.
 - **2023–2028** **PI** · Canada Foundation for Innovation: John R. Evans Leaders Fund {{89,154 CAD}}
@@ -101,36 +107,49 @@ Canada Research Chair in Technology and Social Change.
 - **2022–2029** **Co-Applicant** · SSHRC: Partnership Grant Stage 2 {{2,493,075 CAD}}
 “Past Wrongs, Future Choices.” University of Victoria. PI: Jordan Stanger-Ross (History).
 - **2021** **Co-Applicant** · Athabasca University, Canada: Associate Vice President Research Special Research Opportunities Fund {{5,000 CAD}}
-“Decameron 2.0: Feminist Collaborative Digital Storytelling in the New Age of the Plague.” PI: Jolene Armstrong (English). Completed.
+“Decameron 2.0: Feminist Collaborative Digital Storytelling in the New Age of the Plague.” PI: Jolene Armstrong (English).
+  *Completed.*
 - **2021–2022** **PI** · SSHRC: Connection Grant {{41,210 CAD}}
-“Critical Making, Critical Design: Uncovering the Processes of Research-Creation Production through Open-Access Digital Publishing and Dissemination.” Completed.
+“Critical Making, Critical Design: Uncovering the Processes of Research-Creation Production through Open-Access Digital Publishing and Dissemination.”
+  *Completed.*
   *Application ranked first place in the national competition.*
 - **2021–2023** **PI** · University of Waterloo Transformative Quantum Technologies Program: Quantum Quest Seed Fund {{22,723 CAD}}
-“Using Interactive Digital Storytelling to Represent Transformative Quantum Technologies in Augmented/Extended Reality Environments.” Completed.
+“Using Interactive Digital Storytelling to Represent Transformative Quantum Technologies in Augmented/Extended Reality Environments.”
+  *Completed.*
 - **2020–2021** **PI** · University of Waterloo, Canada: Survey Research Centre {{4,000 CAD ‡}}
-“Understanding Public Attitudes toward Digital Knowledge Resources in a Data Survey of the Regional Municipality of Waterloo.” Completed.
+“Understanding Public Attitudes toward Digital Knowledge Resources in a Data Survey of the Regional Municipality of Waterloo.”
+  *Completed.*
 - **2020–2023** **PI** · SSHRC: Insight Development Grant {{45,231 CAD}}
-“Unseen Hands: A Material History of the Gendered Design of Technologies from Typewriters to AI Virtual Assistants.” Completed.
+“Unseen Hands: A Material History of the Gendered Design of Technologies from Typewriters to AI Virtual Assistants.”
+  *Completed.*
 - **2019–2020** **PI** · SSHRC: Explore Seed Grant (University of Waterloo) {{7,000 CAD}}
-“Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” Completed.
+“Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.”
+  *Completed.*
 - **2018–2020** **PI** · Hong Kong Research Grants Council: Early Career Grant {{300,000 HKD | ≈ 50,000 CAD}}
 “Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” †
 - **2017–2018** **PI** · Lingnan University, Hong Kong: Faculty Research Grant {{50,000 HKD | ≈ 8,500 CAD}}
 “Unseen Hands: A Material History of Women and Technoculture in 20th/21st C Writing Machines.” †
 - **2018** **PI** · Lingnan University, Hong Kong: Outcomes-Based Education Fund {{10,000 HKD | ≈ 1,800 CAD}}
-“Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.” Completed.
+“Digital Making & Practice: A Pedagogical Initiative for Long-Term Technological Training, Sustainability, & Impact.”
+  *Completed.*
 - **2017–2018** **Co-Applicant** · CIHR (Canadian Institutes of Health Research): Research Patient-Oriented Collaboration Grant {{22,530 CAD}}
-“The Right to Breathe Freely: Co-Creation of Free/Libre Play-Based Self-Management Mobile App and Home Flow Meter with Patients, Clinicians and Citizens to Foster Respiratory Health and Prevent Chronic Respiratory Diseases.” PI: Fabio Balli. Completed.
+“The Right to Breathe Freely: Co-Creation of Free/Libre Play-Based Self-Management Mobile App and Home Flow Meter with Patients, Clinicians and Citizens to Foster Respiratory Health and Prevent Chronic Respiratory Diseases.” PI: Fabio Balli.
+  *Completed.*
 - **2017** **Co-PI** · Concordia University, Canada: Alumni Association Fund {{1,000 CAD}}
-“Breathing Games: Respiratory Health Knowledge through Interactive Games and Storytelling.” PI: Fabio Balli. Completed.
+“Breathing Games: Respiratory Health Knowledge through Interactive Games and Storytelling.” PI: Fabio Balli.
+  *Completed.*
 - **2016–2017** **Co-PI** · Concordia University, Canada: Sustainability Action Fund {{7,800 CAD}}
-“Breathing Games: Accessible and Adaptable Respiratory Health Knowledge through Interactive Storytelling.” PI: Fabio Balli. Completed.
+“Breathing Games: Accessible and Adaptable Respiratory Health Knowledge through Interactive Storytelling.” PI: Fabio Balli.
+  *Completed.*
 - **2016–2017** **Co-Applicant** · Sainte-Justine University Hospital: Research Grant {{5,390 CAD}}
-“Breathing Games for Patients, Clinicians, and Citizens: Collaborative Respiratory Health Knowledge through Interactive Games and Storytelling.” PI: Fabio Balli. Completed.
+“Breathing Games for Patients, Clinicians, and Citizens: Collaborative Respiratory Health Knowledge through Interactive Games and Storytelling.” PI: Fabio Balli.
+  *Completed.*
 - **2016** **Collaborator** · Concordia University, Canada: Council of Student Life Fund {{4,500 CAD}}
-“Breathing Games: Respiratory Health Knowledge through Collaborative Design and Interactive Games.” PI: Fabio Balli. Completed.
+“Breathing Games: Respiratory Health Knowledge through Collaborative Design and Interactive Games.” PI: Fabio Balli.
+  *Completed.*
 - **2016** **Collaborator** · Concordia University, Canada: Graduate Community Fund {{3,000 CAD}}
-“Breathing Games: Respiratory Health Knowledge through Collaborative Design and Interactive Games and Storytelling.” PI: Fabio Balli. Completed.
+“Breathing Games: Respiratory Health Knowledge through Collaborative Design and Interactive Games and Storytelling.” PI: Fabio Balli.
+  *Completed.*
 
 Total funding awarded: $27,538,666 CAD
 Total funding as Principal Investigator: $1,571,734 CAD
