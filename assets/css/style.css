@@ -688,3 +688,4 @@ button.chip:hover, button.chip[aria-pressed="true"] { background: var(--ink); co
 .promo .img.photo { aspect-ratio: 2000 / 1020; }
 .promo .img.photo img { object-position: left center; }
 @media (max-width: 52rem) { .promo .img.photo { aspect-ratio: 16 / 9; } }
+.cv-note.cv-indent { padding-left: 1.5rem; }

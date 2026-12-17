@@ -39,12 +39,12 @@ SITE.cv = {
 
 ## Education
 
-Ph.D. Communication and Culture, York University & Toronto Metropolitan University, Canada.
-*Dissertation:* “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel” *(Supported by the Provost Dissertation Prize)*
-*Committee:* Monique Tschofen, Markus Reisenleitner, Caitlin Fisher *External Examiner:* Rita Raley (U California, Santa Barbara)
-Ph.D. Visiting Researcher (2015 – 2016), Johannes Gutenberg University of Mainz, Germany.
-M.A. English and Film Studies, Wilfrid Laurier University, Canada.
-B.A. English, Honours, York University, Canada.
+- Ph.D. Communication and Culture, York University & Toronto Metropolitan University, Canada.
+  *Dissertation:* “Pre | Digital Liminalities: A Hermeneutics of the Intermedial and Materiality in the Print Intermedial Novel” (Supported by the Provost Dissertation Prize)
+  *Committee:* Monique Tschofen, Markus Reisenleitner, Caitlin Fisher; *External Examiner:* Rita Raley (U California, Santa Barbara)
+- Ph.D. Visiting Researcher (2015 – 2016), Johannes Gutenberg University of Mainz, Germany.
+- M.A. English and Film Studies, Wilfrid Laurier University, Canada.
+- B.A. English, Honours, York University, Canada.
 
 ## Research Affiliations
 

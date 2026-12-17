@@ -196,7 +196,7 @@
   const renderCv = (src) => {
     const toc = [];
     let html = "", items = null, inSec = false;
-    const item = (it) => `<li${it.date ? "" : ' class="undated"'}>${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note">${mdInline(m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div></li>`;
+    const item = (it) => `<li${it.date ? "" : ' class="undated"'}>${it.date ? `<p class="k">${mdInline(it.date)}</p>` : ""}<div><p>${mdInline(it.text)}</p>${it.more.map((m) => `<p class="cv-note${m.indent ? " cv-indent" : ""}">${mdInline(m.text || m)}</p>`).join("")}${it.subs.length ? `<ul class="cv-sub">${it.subs.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : ""}</div></li>`;
     const close = () => { if (items) { html += `<ul class="rows cv-rows">${items.map(item).join("")}</ul>`; items = null; } };
     String(src || "").split("\n").forEach((raw) => {
       const line = raw.replace(/\s+$/, "");
@@ -219,6 +219,8 @@
         return;
       }
       if ((m = line.match(/^\s+-\s+(.*)$/)) && items) { items[items.length - 1].subs.push(m[1]); return; }
+      /* A line indented under an entry (without a dash) shows as an indented note. */
+      if (items && /^\s{2,}\S/.test(line)) { items[items.length - 1].more.push({ text: line.trim(), indent: true }); return; }
       if (items) { items[items.length - 1].more.push(line.trim()); return; }
       html += `<p class="cv-para">${mdInline(line.trim())}</p>`;
     });
