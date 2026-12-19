@@ -1152,8 +1152,8 @@ SITE.projects = [
     ledBy: "Marcel O’Gorman (Director; English) and Jennifer Whitson (Interim Director; Sociology and Legal Studies), University of Waterloo",
     role: "Inaugural member; Co-Organizer, Responsible AI Symposium",
     collaborators: "",
-    image: "assets/img/projects/arts-ai-task-force/main.jpg",
-    imageAlt: "Arts AI Task Force banner",
+    image: "assets/img/projects/arts-ai-task-force/arts-ai.jpg",
+    imageAlt: "Arts AI: Innovative. Responsible. Creative.",
     summary: "Responding to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts through programming, resources, events, and curriculum.",
     description: [
       "The [Arts AI Task Force](https://uwaterloo.ca/arts-ai/about-arts-ai/arts-ai-task-force) listens to the AI-related needs and concerns of the University of Waterloo’s Faculty of Arts and responds through new programming, resources, events, and curriculum. Dr. Fan joined as an inaugural member in 2025.",
