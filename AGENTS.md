@@ -9,8 +9,8 @@ Lai-Tze Fan’s personal academic website, served by GitHub Pages at https://lai
 ## Where things go
 
 - **Content changes go in the `data/` files only**: `home.js`, `biography.js`, `research.js`, `cv.js`, `resources.js`, `news.js`. Each sets one part of `window.SITE`. Do not hard-code content into HTML or JS.
-- `assets/js/site.js` builds every page from those files. Change it only for real layout or behaviour changes.
-- `assets/css/style.css` holds the design. Keep the existing design tokens and colour contrast. Site-specific styles go at the end, under “Additions for this site”.
+- `assets/js/pages.js` says which sections go on each page, and holds the menu. Change it only for real layout changes.
+- **The design is shared.** Styles, fonts, the header, footer, cards, scrolling rows, photo viewer, icons, and search come from https://github.com/uai-lab/site-template, which both this site and uai-lab.github.io load live. Change the design there, and it changes on both sites. `assets/css/theme.css` holds the few choices for this site only (text font, logo).
 - The `.html` files are near-identical shells that differ only in `data-page` and `<title>`. If you change one shell’s `<head>`, change all of them the same way.
 - Images go in `assets/img/`, with lowercase, hyphenated file names.
 
@@ -19,8 +19,8 @@ Lai-Tze Fan’s personal academic website, served by GitHub Pages at https://lai
 1. **Privacy.** Never add personal contact details (personal emails, phone numbers, home addresses), referees’ contact details, student names without their agreement, teaching evaluations, unpublished grant applications, or internal documents. The public email is Dr. Fan’s University of Waterloo address.
 2. **No secrets.** Never commit API keys, tokens, passwords, or `.env` files. This repo is public.
 3. **No tracking.** No analytics, cookies, trackers, or third-party scripts, fonts, or CDNs. The only exception is the click-to-load players on the News and events page, whose hosts are the only ones listed in `frame-src`.
-4. **Content-Security-Policy.** Every `.html` file has a CSP `<meta>` tag. Do not weaken it, and do not add inline `<script>` blocks or `on…=` event handlers.
-5. **Escape all content.** In `site.js`, wrap every value from the `data/` files or the URL in `esc()` (or `rich()`, `emph()`, `mdInline()`, which escape first) before inserting it into HTML.
+4. **Content-Security-Policy.** Every `.html` file has a CSP `<meta>` tag that only allows this site’s own files and the shared template (`https://uai-lab.github.io/site-template/`). Do not weaken it, and do not add inline `<script>` blocks or `on…=` event handlers.
+5. **Escape all content.** In `pages.js`, wrap every value from the `data/` files or the URL in `esc()` (or `rich()`, `emph()`, `mdInline()`, which escape first) before inserting it into HTML.
 6. **Accessibility (WCAG 2.1 AA).** One `h1` per page, semantic landmarks, visible focus, keyboard operation, `alt` text on meaningful images, AA contrast in light and dark mode, and reduced motion respected.
 7. **Relative links only** for pages and files on this site.
 8. **Keep it static.** No build system, framework, or dependencies.

@@ -2,7 +2,7 @@
 
 The academic website of Lai-Tze Fan, Canada Research Chair in Technology and Social Change at the University of Waterloo. It will be served by GitHub Pages at **https://laitzefan.github.io/**.
 
-It uses the same design, fonts, and approach as the [U&AI Lab website](https://uai-lab.github.io/): a static, accessible site with no build step. Every change pushed to `main` goes live within a minute or two.
+Its design comes from a [shared template](https://github.com/uai-lab/site-template) that this site and the [U&AI Lab website](https://uai-lab.github.io/) both load live: change the design there, and it changes on both sites. It is a static, accessible site with no build step. Every change pushed to `main` goes live within a minute or two.
 
 - Using an AI coding agent (Claude Code, Copilot, Cursor, etc.)? It should follow [AGENTS.md](AGENTS.md).
 
@@ -63,13 +63,12 @@ Then go to http://localhost:8000.
 index.html, biography.html, research.html, project.html, cv.html, resources.html,
 news.html, search.html, accessibility.html, 404.html
 data/*.js              all content
-assets/css/style.css   design (from the U&AI Lab site, plus additions at the end)
-assets/js/site.js      builds every page from the data files
-assets/js/art.js       generated placeholder artwork
+assets/css/theme.css   the few design choices for this site only (text font, logo)
+assets/js/pages.js     which sections go on each page, and the menu
 assets/img/            images and favicon
-assets/fonts/          Fraunces and Inter (SIL Open Font License)
+(shared design)        https://github.com/uai-lab/site-template
 ```
 
 ## Copyright
 
-© Lai-Tze Fan. The Fraunces and Inter fonts are licensed separately under the SIL Open Font License (`assets/fonts/`). Project images are from Dr. Fan’s earlier website.
+© Lai-Tze Fan. The Fraunces and Inter fonts are licensed separately under the SIL Open Font License (see the shared template). Project images are from Dr. Fan’s earlier website.

@@ -1,0 +1,3 @@
+/* Lai-Tze Fan: the few design choices that differ from the shared template
+   (https://github.com/uai-lab/site-template). Everything else is styled there. */
+:root { --font: "Inter", "Helvetica Neue", Arial, sans-serif; }
